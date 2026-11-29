@@ -76,10 +76,12 @@ export function ReviewRow({
             rel="noopener"
             className="group inline-flex flex-wrap items-center gap-x-3 gap-y-1 border-white/15 text-white sm:border-l sm:pl-6"
           >
+            {/* Label only on the homepage: the 4.5 / 16 figures sit on /reviews,
+                so they aren't read against Google's 5.0 here. */}
             <TrustpilotStar className="h-5 w-5" />
-            <span className="font-display text-2xl font-extrabold tracking-[-0.03em]">{TRUSTPILOT.score}</span>
-            <span className="text-sm font-semibold text-[#00B67A]">{TRUSTPILOT.label}</span>
-            <span className="text-sm text-navy-muted">{TRUSTPILOT.count} Trustpilot reviews</span>
+            <span className="text-sm text-white">
+              Rated <span className="font-semibold text-[#00B67A]">{TRUSTPILOT.label}</span> on Trustpilot
+            </span>
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
           {/* Arrows only when there are more cards than fit; with four cards and
