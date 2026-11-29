@@ -82,11 +82,11 @@ export default function AboutPage() {
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-lg)] shadow-[var(--shadow-md)] ring-1 ring-border-subtle md:aspect-auto md:h-[28rem]">
                 <Image
                   src="/images/jdh-van-about.jpg"
-                  alt="The JDH Gas Services van, showing 01444 670101 on the back doors"
+                  alt="Jamie Hannah, founder of JDH Gas Services, in uniform beside the JDH Gas Services van"
                   fill
                   priority
                   sizes="(max-width: 768px) 92vw, 50vw"
-                  className="object-cover object-[45%_72%]"
+                  className="object-cover object-[55%_68%]"
                 />
               </div>
             </div>
