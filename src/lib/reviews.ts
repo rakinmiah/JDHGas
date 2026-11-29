@@ -11,11 +11,6 @@ export const TRUSTPILOT = {
   count: 16,
 } as const;
 
-/** MyJobQuote profile: ID checked, insured and Gas Safe badges (29 Nov 2026). */
-export const MYJOBQUOTE = {
-  url: "https://www.myjobquote.co.uk/t/jdh-gas-services",
-} as const;
-
 export const GOOGLE_REVIEWS_URL =
   "https://www.google.com/search?q=JDH+Gas+Services+Burgess+Hill+reviews";
 

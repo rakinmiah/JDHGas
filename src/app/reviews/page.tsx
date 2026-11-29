@@ -6,9 +6,8 @@ import { Button } from "@/components/ui/Button";
 import { GoogleReviewsLink } from "@/components/ui/GoogleReviewsLink";
 import { Reveal } from "@/components/ui/Reveal";
 import { CtaBand } from "@/components/home/CtaBand";
-import { MyJobQuoteWidget } from "@/components/reviews/MyJobQuoteWidget";
 import { REVIEWS, SITE } from "@/lib/site";
-import { GOOGLE_REVIEWS_URL, MYJOBQUOTE, TRUSTPILOT } from "@/lib/reviews";
+import { GOOGLE_REVIEWS_URL, TRUSTPILOT } from "@/lib/reviews";
 import { getGoogleReviews } from "@/lib/google-reviews";
 
 export const metadata: Metadata = {
@@ -111,24 +110,6 @@ export default async function ReviewsPage() {
               </span>
               <span className="sr-only"> Read our Trustpilot reviews (opens in a new tab)</span>
             </a>
-            <a
-              href={MYJOBQUOTE.url}
-              target="_blank"
-              rel="noopener"
-              className="group mt-3 flex items-center justify-between gap-4 rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-5 shadow-[var(--shadow-sm)] transition-shadow hover:shadow-[var(--shadow-md)]"
-            >
-              <span className="flex items-center gap-3">
-                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-primary/10 text-primary">
-                  <ShieldCheck className="h-5 w-5" aria-hidden />
-                </span>
-                <span className="leading-tight">
-                  <span className="block font-display text-sm font-bold text-ink">MyJobQuote</span>
-                  <span className="text-sm text-muted">ID checked · Insured · Gas Safe verified</span>
-                </span>
-              </span>
-              <ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-0.5" aria-hidden />
-              <span className="sr-only"> View our MyJobQuote profile (opens in a new tab)</span>
-            </a>
           </div>
 
           {/* trust strip */}
@@ -197,28 +178,6 @@ export default async function ReviewsPage() {
                 </figure>
               </Reveal>
             ))}
-          </div>
-
-          {/* MyJobQuote reviews (their official widget) */}
-          <div className="mt-12 rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-6 shadow-[var(--shadow-sm)] md:p-8">
-            <div className="flex flex-wrap items-end justify-between gap-3">
-              <div>
-                <p className="eyebrow">Also reviewed on</p>
-                <h2 className="mt-1 font-display text-2xl font-bold text-ink">MyJobQuote</h2>
-              </div>
-              <a
-                href={MYJOBQUOTE.url}
-                target="_blank"
-                rel="noopener"
-                className="inline-flex items-center gap-1 text-sm font-semibold text-primary underline underline-offset-4"
-              >
-                View our profile <ArrowRight className="h-4 w-4" aria-hidden />
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            </div>
-            <div className="mt-6">
-              <MyJobQuoteWidget />
-            </div>
           </div>
 
           {/* Leave a review */}
