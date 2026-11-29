@@ -195,7 +195,7 @@ export default async function LocalTownPage({
                         </h3>
                         <p className="mt-3 leading-relaxed text-inverse/80">
                           You get a digital certificate by email, a free reminder when it&apos;s
-                          due, and I&apos;ll arrange access with your tenants. Send your postcode and
+                          due, and we&apos;ll arrange access with your tenants. Send your postcode and
                           how many gas appliances you have for a clear fixed price.
                         </p>
                         <Button
@@ -308,7 +308,7 @@ export default async function LocalTownPage({
         <div className="container-page">
           <p className="eyebrow">Also in {town.name}</p>
           <h2 id="also-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
-            The rest of what I do in {town.name}
+            The rest of what we do in {town.name}
           </h2>
           <Reveal as="ul" className="mt-8 grid gap-5 sm:grid-cols-3">
             {ALSO_SERVICES.map((svc) => {
@@ -348,13 +348,13 @@ export default async function LocalTownPage({
               Covering {town.name} ({town.postcode}) &amp; nearby
             </h2>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
-              I&apos;m based in Burgess Hill and cover {town.name} and the surrounding area,
-              including {town.nearby.join(", ")}. Not sure if I reach you? Send your postcode and
-              I&apos;ll let you know.
+              We&apos;re based in Burgess Hill and cover {town.name} and the surrounding area,
+              including {town.nearby.join(", ")}. Not sure if we reach you? Send your postcode and
+              we&apos;ll let you know.
             </p>
             <Button
               href={`${SITE.whatsappHref}?text=${encodeURIComponent(
-                `Hi Jamie, I'm in ${town.name} and my postcode is `,
+                `Hi JDH Gas, I'm in ${town.name} and my postcode is `,
               )}`}
               variant="whatsapp"
               className="mt-6"
@@ -378,7 +378,7 @@ export default async function LocalTownPage({
 
             {others.length > 0 && (
               <div className="mt-8">
-                <p className="text-sm font-semibold text-ink">Other areas I cover:</p>
+                <p className="text-sm font-semibold text-ink">Other areas we cover:</p>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {others.map((t) => (
                     <li key={t.slug}>

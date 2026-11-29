@@ -71,7 +71,7 @@ export function PostcodeChecker({
 
   const whatsappAsk = (prefix: string) =>
     `${SITE.whatsappHref}?text=${encodeURIComponent(
-      `Hi Jamie, do you cover my area? My postcode starts ${prefix}`,
+      `Hi JDH Gas, do you cover my area? My postcode starts ${prefix}`,
     )}`;
 
   const whatsAppCta = (prefix: string) => (

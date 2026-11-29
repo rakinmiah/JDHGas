@@ -59,7 +59,7 @@ export function SiteFooter() {
               JDH Gas Services
             </Link>
             <p className="mt-4 max-w-xs text-[14.5px] leading-relaxed text-navy-muted">
-              Boiler servicing, repairs and installs in {SITE.locality} and Mid Sussex.
+              Boiler servicing, repairs and maintenance in {SITE.locality} and Mid Sussex.
             </p>
             <ul className="mt-6 space-y-2 text-[14.5px]">
               <li>

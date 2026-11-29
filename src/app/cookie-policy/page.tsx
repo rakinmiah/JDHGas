@@ -15,7 +15,7 @@ export default function CookiePolicy() {
     <LegalShell title="Cookie Policy" href="/cookie-policy" updated="26 June 2026">
       <p>
         This website uses a small number of cookies (little files stored on your device) to help
-        the site work and to understand how it&apos;s used. I keep these to a minimum.
+        the site work and to understand how it&apos;s used. We keep these to a minimum.
       </p>
 
       <h2>Essential cookies</h2>
@@ -26,8 +26,8 @@ export default function CookiePolicy() {
 
       <h2>Analytics</h2>
       <p>
-        I use Google Analytics to collect anonymous statistics about how visitors use the site,
-        such as which pages are popular. This helps me improve the website.
+        We use Google Analytics to collect anonymous statistics about how visitors use the site,
+        such as which pages are popular. This helps us improve the website.
       </p>
       <p>
         No analytics cookies are set unless you accept them. If you decline, or before you&apos;ve
@@ -39,7 +39,7 @@ export default function CookiePolicy() {
 
       <h2>Session insights (Microsoft Clarity)</h2>
       <p>
-        If you accept, I also use <strong>Microsoft Clarity</strong> to understand how the site is
+        If you accept, we also use <strong>Microsoft Clarity</strong> to understand how the site is
         used, through aggregated heatmaps and anonymised session replays (such as general mouse
         movement, clicks and scrolling). This only runs after you accept — never beforehand. Clarity
         automatically masks text and form fields, so anything you type, including your name, phone
@@ -55,7 +55,7 @@ export default function CookiePolicy() {
 
       <h2>More information</h2>
       <p>
-        For more on how I handle your information, see our <a href="/privacy-policy">Privacy Policy</a>.
+        For more on how we handle your information, see our <a href="/privacy-policy">Privacy Policy</a>.
       </p>
     </LegalShell>
   );

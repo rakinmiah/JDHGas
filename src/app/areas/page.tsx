@@ -19,9 +19,9 @@ import { SITE } from "@/lib/site";
 import { getGoogleReviews } from "@/lib/google-reviews";
 
 export const metadata: Metadata = {
-  title: "Areas I Cover | JDH Gas Services, Burgess Hill",
+  title: "Areas We Cover | JDH Gas Services, Burgess Hill",
   description:
-    "Gas Safe engineer Jamie Hannah covers Burgess Hill, Mid Sussex and the coast: Haywards Heath, Hassocks, Hove, Lewes, Henfield and more. Find your town.",
+    "JDH Gas Services covers Burgess Hill, Mid Sussex and the coast: Haywards Heath, Hassocks, Hove, Lewes, Henfield and more. Find your town.",
   alternates: { canonical: "/areas" },
 };
 
@@ -60,14 +60,14 @@ export default async function AreasHub() {
         </div>
         <div className="container-page grid gap-8 pb-10 pt-4 md:grid-cols-[44fr_56fr] md:items-stretch md:gap-10 md:py-10 lg:gap-14">
           <div className="md:self-center">
-            <p className="eyebrow">Areas I cover</p>
+            <p className="eyebrow">Areas we cover</p>
             <h1 className="mt-2 font-display text-4xl font-extrabold tracking-tight md:text-5xl">
               Gas &amp; heating engineer across Mid Sussex &amp; the coast
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
-              I&apos;m Jamie Hannah, a Gas Safe registered engineer based in Burgess Hill, covering
+              We&apos;re JDH Gas Services, a Gas Safe registered business based in Burgess Hill, covering
               Mid Sussex and down to the coast for boiler servicing, landlord gas safety
-              certificates (CP12), repairs and installs. Pick your town, or check your postcode
+              certificates (CP12), repairs and maintenance. Pick your town, or check your postcode
               below.
             </p>
 
@@ -111,13 +111,13 @@ export default async function AreasHub() {
       {/* Postcode check + town cards */}
       <section className="section bg-surface" aria-labelledby="towns-h">
         <div className="container-page">
-          <p className="eyebrow">Towns I cover</p>
+          <p className="eyebrow">Towns we cover</p>
           <h2 id="towns-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
-            Do I cover you? Check your postcode
+            Do we cover you? Check your postcode
           </h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
             Type your postcode for an instant answer, or pick your town below. Each area page has
-            the services I offer there, real local reviews and how to book.
+            the services we offer there, real local reviews and how to book.
           </p>
           <div className="mt-6">
             <PostcodeChecker towns={checkerTowns} />
@@ -165,7 +165,7 @@ export default async function AreasHub() {
             <li>
               <a
                 href={`${SITE.whatsappHref}?text=${encodeURIComponent(
-                  "Hi Jamie, do you cover my area? My postcode is ",
+                  "Hi JDH Gas, do you cover my area? My postcode is ",
                 )}`}
                 target="_blank"
                 rel="noopener"
@@ -181,7 +181,7 @@ export default async function AreasHub() {
                     Somewhere nearby?
                   </h3>
                   <p className="mt-1.5 flex-1 text-sm leading-relaxed text-inverse/80">
-                    I cover more villages than fit on this page. Send your postcode and I&apos;ll
+                    We cover more villages than fit on this page. Send your postcode and we&apos;ll
                     tell you straight away.
                   </p>
                   <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-inverse">

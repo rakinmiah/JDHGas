@@ -70,7 +70,7 @@ export async function Hero({
         }`}
       >
         <span className={hl ? `${bar} max-lg:px-2.5 max-lg:pb-[0.14em] max-lg:pt-[0.04em]` : ""}>
-          Boiler servicing, repairs and new boilers across Mid Sussex.
+          Premium gas &amp; heating engineer in Burgess Hill.
         </span>
       </h1>
 
@@ -79,8 +79,8 @@ export async function Hero({
           hl ? "max-lg:hidden" : ov ? "max-lg:text-white/90" : ""
         }`}
       >
-        Gas Safe registered and based in {SITE.locality}. We also do landlord gas safety certificates and
-        gas hob fitting.
+        Expert boiler servicing and repairs, plus heat pumps, central heating and landlord gas safety
+        certificates, across Burgess Hill, Haywards Heath and Mid Sussex. Gas Safe registered.
       </p>
 
       <div

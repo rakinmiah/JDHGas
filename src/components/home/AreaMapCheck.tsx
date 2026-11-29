@@ -56,7 +56,7 @@ export function AreaMapCheck({
   const highlight =
     result?.kind === "covered" ? result.towns.map((t) => `/${t.slug}`) : [];
   const whatsapp = (prefix: string) =>
-    `${SITE.whatsappHref}?text=${encodeURIComponent(`Hi Jamie, do you cover my area? My postcode starts ${prefix}`)}`;
+    `${SITE.whatsappHref}?text=${encodeURIComponent(`Hi JDH Gas, do you cover my area? My postcode starts ${prefix}`)}`;
 
   const yes = <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-whatsapp" aria-hidden />;
   const link = "inline-flex items-center gap-1 text-sm font-semibold text-navy underline underline-offset-4 hover:text-action-text";

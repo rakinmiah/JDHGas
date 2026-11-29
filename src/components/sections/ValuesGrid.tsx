@@ -5,10 +5,10 @@ import { motion, useScroll, useMotionValueEvent, useReducedMotion } from "framer
 import { Clock, BadgePoundSterling, Sparkles, MessageSquare, type LucideIcon } from "lucide-react";
 
 const VALUES: { icon: LucideIcon; title: string; text: string }[] = [
-  { icon: Clock, title: "On time, every time", text: "When I say I'll be there, I'm there. No vague windows, no no-shows." },
+  { icon: Clock, title: "On time, every time", text: "When we say we'll be there, we're there. No vague windows, no no-shows." },
   { icon: BadgePoundSterling, title: "Honest pricing", text: "A fair price up front, and straight advice on what needs doing now and what can wait." },
-  { icon: Sparkles, title: "Clean and respectful", text: "I treat your home with care and leave it exactly as I found it." },
-  { icon: MessageSquare, title: "Honest advice", text: "I'll tell you what I've found and why it matters, in clear, everyday terms." },
+  { icon: Sparkles, title: "Clean and respectful", text: "We treat your home with care and leave it exactly as we found it." },
+  { icon: MessageSquare, title: "Honest advice", text: "We'll tell you what we've found and why it matters, in clear, everyday terms." },
 ];
 
 /**

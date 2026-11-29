@@ -40,16 +40,6 @@ export const HOME_SERVICES: HomeService[] = [
     img: { src: "/images/work/bosch-rafters-service.jpg", pos: "60% 40%", alt: "Working on an opened boiler in an airing cupboard" },
   },
   {
-    slug: "boiler-heating-installation",
-    name: "New boilers",
-    short: "New boilers",
-    line: "A straight swap or a full new system, with a fixed price before we start.",
-    checks: ["Advice on the right boiler for your home", "Old boiler removed and disposed of", "Chemical flush, filter and new controls"],
-    href: "/services/boiler-heating-installation",
-    action: { label: "Get a fixed quote", href: "/services/boiler-heating-installation" },
-    img: { src: "/images/home/vaillant-living-room.jpg", pos: "62% 45%", alt: "A wall-hung Vaillant boiler in a living room" },
-  },
-  {
     slug: "gas-safety-certificate",
     name: "Landlord certificates (CP12)",
     short: "Landlord CP12",
@@ -79,6 +69,16 @@ export const HOME_SERVICES: HomeService[] = [
     action: { label: "Hob fitting", href: "/services/gas-appliances" },
     img: { src: "/images/home/hob-job.jpg", pos: "30% 45%", alt: "A gas hob fitted into a kitchen worktop" },
   },
+  {
+    slug: "boiler-heating-installation",
+    name: "New boilers",
+    short: "New boilers",
+    line: "A straight swap or a full new system, with a fixed price before we start.",
+    checks: ["Advice on the right boiler for your home", "Old boiler removed and disposed of", "Chemical flush, filter and new controls"],
+    href: "/services/boiler-heating-installation",
+    action: { label: "Get a fixed quote", href: "/services/boiler-heating-installation" },
+    img: { src: "/images/home/vaillant-living-room.jpg", pos: "62% 45%", alt: "A wall-hung Vaillant boiler in a living room" },
+  },
 ];
 
-export const SERVICES_INTRO = "Based in Burgess Hill, we service, repair and fit boilers across Mid Sussex, on every major make.";
+export const SERVICES_INTRO = "Based in Burgess Hill, we service and repair boilers, heat pumps and heating systems across Mid Sussex, on every major make.";

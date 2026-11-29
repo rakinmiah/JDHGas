@@ -44,10 +44,10 @@ export const SITE = {
 /** WhatsApp links with a starter message, so a repair enquiry arrives with
  *  what Jamie needs to quote (a photo and the fault code). */
 export const WHATSAPP_REPAIR_HREF = `${SITE.whatsappHref}?text=${encodeURIComponent(
-  "Hi JDH Gas, my boiler or heating isn’t working. Here’s a photo of the boiler and any fault code:",
+  "Hi JDH Gas, our boiler or heating isn’t working. Here’s a photo of the boiler and any fault code:",
 )}`;
 export const WHATSAPP_PHOTO_HREF = `${SITE.whatsappHref}?text=${encodeURIComponent(
-  "Hi Jamie, here’s a photo of my boiler:",
+  "Hi JDH Gas, here’s a photo of my boiler:",
 )}`;
 
 // File-convention share images (app/opengraph-image.tsx + app/twitter-image.tsx),
@@ -77,11 +77,11 @@ export const SERVICES = [
     icon: "Flame",
   },
   {
-    title: "Boiler strip-down service",
+    title: "Heating system repairs",
     blurb:
-      "A deeper clean every four to five years, stripping the boiler down to clear what a standard service can't reach.",
-    href: "/services/boiler-strip-down-service",
-    icon: "Cog",
+      "Repairs for when your heating or hot water stops working, on boilers and full systems.",
+    href: "/services/boiler-repairs",
+    icon: "Wrench",
   },
   {
     title: "Landlord gas safety certificates",
@@ -91,18 +91,11 @@ export const SERVICES = [
     icon: "ClipboardCheck",
   },
   {
-    title: "Heating system repairs",
+    title: "Boiler strip-down service",
     blurb:
-      "Repairs for when your heating or hot water stops working, on boilers and full systems.",
-    href: "/services/boiler-repairs",
-    icon: "Wrench",
-  },
-  {
-    title: "Boiler & heating installation",
-    blurb:
-      "New boilers and full heating systems, fitted properly with a clear fixed quote.",
-    href: "/services/boiler-heating-installation",
-    icon: "Hammer",
+      "A deeper clean every four to five years, stripping the boiler down to clear what a standard service can't reach.",
+    href: "/services/boiler-strip-down-service",
+    icon: "Cog",
   },
   {
     title: "Gas hob installs",
@@ -110,6 +103,13 @@ export const SERVICES = [
       "Fitting and testing gas hobs and cookers safely.",
     href: "/services/gas-appliances",
     icon: "CookingPot",
+  },
+  {
+    title: "Boiler & heating installation",
+    blurb:
+      "New boilers and full heating systems, fitted properly with a clear fixed quote.",
+    href: "/services/boiler-heating-installation",
+    icon: "Hammer",
   },
 ] as const;
 

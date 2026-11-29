@@ -101,7 +101,9 @@ const lift =
    covers. Rows get bigger photos, their own sentence and a "how to start"
    link instead of an arrow. No intro sentence under the heading. */
 export function ServicesV1() {
-  const [lead, ...rest] = HOME_SERVICES;
+  // Maintenance first: new boilers keep their page (linked from the footer and
+  // menu) but don't get a homepage card.
+  const [lead, ...rest] = HOME_SERVICES.filter((s) => s.slug !== "boiler-heating-installation");
   return (
     <section aria-labelledby="services-h" className={`bg-sunken ${SECTION_Y}`}>
       <div className="container-page">
