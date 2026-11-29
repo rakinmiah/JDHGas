@@ -81,12 +81,12 @@ export default function AboutPage() {
               <p className="eyebrow mb-4 md:hidden">About</p>
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-lg)] shadow-[var(--shadow-md)] ring-1 ring-border-subtle md:aspect-auto md:h-[28rem]">
                 <Image
-                  src="/images/jdh-van-rear.jpg"
-                  alt="The JDH Gas Services van"
+                  src="/images/jdh-van-about.jpg"
+                  alt="The JDH Gas Services van, showing 01444 670101 on the back doors"
                   fill
                   priority
                   sizes="(max-width: 768px) 92vw, 50vw"
-                  className="object-cover object-[50%_62%]"
+                  className="object-cover object-[45%_72%]"
                 />
               </div>
             </div>
