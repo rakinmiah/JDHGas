@@ -110,7 +110,7 @@ export function ServicesV1() {
         <ServicesHead intro={false} />
         <div className={`${HEAD_GAP} grid gap-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:gap-8`}>
           <article className={`group relative flex flex-col overflow-hidden rounded-[6px] bg-navy ${lift}`}>
-            <ServicePhoto s={lead} sizes="(max-width: 1024px) 100vw, 560px" className="aspect-[16/10]" />
+            <ServicePhoto s={lead} sizes="(max-width: 1024px) 100vw, 560px" className="aspect-[4/5] sm:aspect-[4/3]" />
             <div className="flex flex-1 flex-col p-6 lg:p-8">
               <h3 className="font-display text-[1.75rem] font-extrabold leading-tight tracking-[-0.025em] text-white">
                 <Link href={lead.href} className="after:absolute after:inset-0 after:content-['']">
