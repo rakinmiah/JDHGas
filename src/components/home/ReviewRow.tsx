@@ -85,7 +85,7 @@ export function ReviewRow({
       {/* Full width: a small gutter each side, three cards across on desktop. */}
       <ul
         ref={row}
-        className={`${headGap} flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:scroll-px-6 sm:px-6 [&::-webkit-scrollbar]:hidden`}
+        className={`${headGap} relative flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:scroll-px-6 sm:px-6 [&::-webkit-scrollbar]:hidden`}
       >
         {reviews.map((r) => (
           <li key={r.name} className={`w-[85%] shrink-0 snap-start sm:w-[calc((100%-1rem)/2)] ${four ? "lg:w-[calc((100%-2rem)/3)] xl:w-[calc((100%-3rem)/4)]" : "lg:w-[calc((100%-2rem)/3)]"}`}>
