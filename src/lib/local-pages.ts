@@ -210,9 +210,10 @@ export const LOCAL_TOWNS: Town[] = [
     },
     blurb:
       "From the old village up to the seafront, covered alongside Hove on our coastal runs.",
-    photo: "/images/work/analyser-older-boiler.jpg",
+    photo: "/images/work/area-ideal-logic-cupboard.jpg",
     photoAlt:
-      "JDH Gas Services engineer covering Portslade, testing a boiler with a flue gas analyser",
+      "An Ideal Logic boiler looked after by JDH Gas Services, covering Portslade, with the JDH work mat below",
+    photoPosition: "50% 100%",
     reviews: [
       {
         name: "Emma Buckwell",
@@ -242,9 +243,10 @@ export const LOCAL_TOWNS: Town[] = [
     },
     blurb:
       "An easy run from Burgess Hill, from the High Street cottages to the newer closes.",
-    photo: "/images/work/boiler-inspection-close.jpg",
+    photo: "/images/work/area-worcester-kitchen-cupboard.jpg",
     photoAlt:
-      "JDH Gas Services engineer covering Hurstpierpoint, inspecting an open boiler during a service",
+      "A Worcester boiler serviced by JDH Gas Services, covering Hurstpierpoint, with the JDH work mat on the worktop",
+    photoPosition: "50% 100%",
     reviews: [
       {
         name: "Sarah Minnis",
