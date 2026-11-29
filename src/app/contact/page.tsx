@@ -13,7 +13,7 @@ import { getGoogleReviews } from "@/lib/google-reviews";
 export const metadata: Metadata = {
   title: "Contact | JDH Gas Services, Burgess Hill Gas Engineer",
   description:
-    `Call ${SITE.phoneDisplay}, WhatsApp or message Jamie at JDH Gas Services in Burgess Hill for boiler servicing, repairs and gas safety certificates.`,
+    `Call ${SITE.phoneDisplay}, WhatsApp or message JDH Gas Services in Burgess Hill for boiler servicing, repairs and gas safety certificates.`,
   alternates: { canonical: "/contact" },
 };
 
@@ -40,7 +40,7 @@ export default async function ContactPage() {
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[var(--radius-lg)] shadow-[var(--shadow-md)] ring-1 ring-border-subtle">
               <Image
                 src="/images/jdh-van.jpg"
-                alt="The JDH Gas Services van, with Jamie's phone number, email and website on the side"
+                alt="The JDH Gas Services van, with the phone number, email and website on the side"
                 fill
                 preload
                 sizes="(max-width: 768px) 92vw, 56vw"

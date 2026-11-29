@@ -354,7 +354,7 @@ export default async function LocalTownPage({
             </p>
             <Button
               href={`${SITE.whatsappHref}?text=${encodeURIComponent(
-                `Hi Jamie, I'm in ${town.name} and my postcode is `,
+                `Hi JDH Gas, I'm in ${town.name} and my postcode is `,
               )}`}
               variant="whatsapp"
               className="mt-6"

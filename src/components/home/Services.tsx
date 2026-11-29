@@ -7,7 +7,9 @@ import { SERVICES } from "@/lib/site";
 const ICONS = { Wrench, ClipboardCheck, CookingPot, Hammer, Cog } as const;
 
 export function Services() {
-  const [featured, ...rest] = SERVICES;
+  const [featured, ...others] = SERVICES;
+  // Maintenance first: installation keeps its own page but no homepage card.
+  const rest = others.filter((s) => s.href !== "/services/boiler-heating-installation");
 
   return (
     <section className="section bg-surface" aria-labelledby="services-h">
@@ -22,14 +24,14 @@ export function Services() {
         <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
           We're based in Burgess Hill and cover Mid Sussex for{" "}
           <Link href="/services/boiler-servicing" className="font-semibold text-primary hover:text-primary-hover">boiler servicing in Burgess Hill</Link>,{" "}
-          <Link href="/services/gas-safety-certificate" className="font-semibold text-primary hover:text-primary-hover">landlord gas safety certificates (CP12)</Link>,{" "}
           <Link href="/services/boiler-repairs" className="font-semibold text-primary hover:text-primary-hover">boiler and heating repairs</Link> and{" "}
+          <Link href="/services/gas-safety-certificate" className="font-semibold text-primary hover:text-primary-hover">landlord gas safety certificates (CP12)</Link>. When a repair no longer makes sense, we also handle{" "}
           <Link href="/services/boiler-heating-installation" className="font-semibold text-primary hover:text-primary-hover">new boiler installation</Link>.
         </p>
 
-        <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {/* Featured — boiler servicing: a wide ink banner carrying the booking hook */}
-          <Reveal as="li" className="sm:col-span-2 lg:col-span-3">
+          <Reveal as="li" className="sm:col-span-2 lg:col-span-4">
             <Link
               href={featured.href}
               className="group relative flex h-full flex-col gap-4 overflow-hidden rounded-[var(--radius-lg)] bg-ink p-6 text-inverse transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[var(--shadow-lg)] lg:flex-row lg:items-center lg:justify-between lg:gap-6 lg:p-8"

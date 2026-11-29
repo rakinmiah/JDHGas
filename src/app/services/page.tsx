@@ -62,7 +62,7 @@ export default async function ServicesHub() {
         intro="The gas and heating work we do as a Gas Safe registered business across Burgess Hill and Mid Sussex: boiler servicing, landlord gas safety certificates, heating repairs and gas hob installs. Pick a service to see what's involved."
         crumbs={[{ label: "Services", href: "/services" }]}
         image="/images/work/boiler-service-inspection.jpg"
-        imageAlt="Jamie Hannah, Gas Safe registered engineer, inspecting an open boiler during an annual service"
+        imageAlt="A JDH Gas Services engineer inspecting an open boiler during an annual service"
         rating={rating}
         reviewCount={count}
         reviews={reviews}

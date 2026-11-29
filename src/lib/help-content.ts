@@ -96,7 +96,7 @@ export const HELP_PAGES: HelpPage[] = [
         a: "Bleeding lets air out of the system, and the water that replaces the air lowers the overall pressure. That's expected. Just top back up to about 1.2 bar afterwards.",
       },
     ],
-    whatsappText: "Hi Jamie, my boiler keeps losing pressure. ",
+    whatsappText: "Hi JDH Gas, my boiler keeps losing pressure. ",
   },
   {
     slug: "no-hot-water",
@@ -147,7 +147,7 @@ export const HELP_PAGES: HelpPage[] = [
         a: "One reset is fine. If the fault comes back, repeated resets just stress the boiler and can hide what's actually wrong. Note the fault code and get it looked at.",
       },
     ],
-    whatsappText: "Hi Jamie, I've got no hot water. ",
+    whatsappText: "Hi JDH Gas, I've got no hot water. ",
   },
   {
     slug: "radiators-cold-at-bottom",
@@ -201,7 +201,7 @@ export const HELP_PAGES: HelpPage[] = [
         a: "Damaging. It wears the pump, blocks the boiler's heat exchanger, and shortens the boiler's life. Boiler warranties often expect the system to be kept clean too. Fixing it is cheaper than the parts it ruins.",
       },
     ],
-    whatsappText: "Hi Jamie, my radiators aren't heating properly. ",
+    whatsappText: "Hi JDH Gas, my radiators aren't heating properly. ",
   },
   {
     slug: "boiler-making-banging-noises",
@@ -257,7 +257,7 @@ export const HELP_PAGES: HelpPage[] = [
         a: "Usually, yes. Most noisy-boiler calls we attend would have been caught at a service before they got loud.",
       },
     ],
-    whatsappText: "Hi Jamie, my boiler is making a strange noise. ",
+    whatsappText: "Hi JDH Gas, my boiler is making a strange noise. ",
   },
   {
     slug: "boiler-leaking-water",
@@ -306,7 +306,7 @@ export const HELP_PAGES: HelpPage[] = [
         a: "We wouldn't. Water finds the electronics, and the fault behind the drip tends to grow. Switch off, send us a photo, and let's get it sorted properly.",
       },
     ],
-    whatsappText: "Hi Jamie, my boiler is leaking water. ",
+    whatsappText: "Hi JDH Gas, my boiler is leaking water. ",
   },
   {
     slug: "frozen-condensate-pipe",
@@ -351,7 +351,7 @@ export const HELP_PAGES: HelpPage[] = [
         a: "Note the fault code, try one reset, and if it comes back get in touch. Cold snaps also expose weak ignition parts and struggling pumps, so the code matters.",
       },
     ],
-    whatsappText: "Hi Jamie, I think my condensate pipe is frozen and the boiler has locked out. ",
+    whatsappText: "Hi JDH Gas, I think my condensate pipe is frozen and the boiler has locked out. ",
   },
   {
     slug: "vaillant-boiler-fault-codes",
@@ -431,7 +431,7 @@ export const HELP_PAGES: HelpPage[] = [
         a: "If it's in warranty, a manufacturer engineer may be your cheapest route and we'll tell you so. An annual service, which we can do, is usually what keeps that warranty valid in the first place.",
       },
     ],
-    whatsappText: "Hi Jamie, my Vaillant boiler is showing a fault code. ",
+    whatsappText: "Hi JDH Gas, my Vaillant boiler is showing a fault code. ",
   },
 ];
 

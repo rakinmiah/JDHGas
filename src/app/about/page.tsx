@@ -26,9 +26,9 @@ import { SERVICE_CONTENT } from "@/lib/services-content";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Jamie Hannah | JDH Gas Services, Burgess Hill",
+  title: "About JDH Gas Services | Gas & Heating, Burgess Hill",
   description:
-    "Meet Jamie Hannah, the Gas Safe registered engineer behind JDH Gas Services in Burgess Hill. Honest, careful work, prevention over cure.",
+    "JDH Gas Services is an independent, Gas Safe registered gas and heating business in Burgess Hill. Careful, honest work: prevention over cure.",
   alternates: { canonical: "/about" },
 };
 
@@ -81,12 +81,12 @@ export default function AboutPage() {
               <p className="eyebrow mb-4 md:hidden">About</p>
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-lg)] shadow-[var(--shadow-md)] ring-1 ring-border-subtle md:aspect-auto md:h-[28rem]">
                 <Image
-                  src="/images/jamie-van-wide.jpg"
-                  alt="Jamie Hannah, Gas Safe registered engineer and owner of JDH Gas Services, standing next to his JDH Gas van"
+                  src="/images/jdh-van-rear.jpg"
+                  alt="The JDH Gas Services van"
                   fill
                   priority
                   sizes="(max-width: 768px) 92vw, 50vw"
-                  className="object-cover object-[60%_75%]"
+                  className="object-cover object-[50%_62%]"
                 />
               </div>
             </div>
@@ -95,7 +95,7 @@ export default function AboutPage() {
           <div className="relative z-10 order-2 -mt-16 mx-auto w-full max-w-md rounded-[var(--radius-lg)] bg-surface p-6 shadow-[var(--shadow-lg)] md:order-1 md:mt-0 md:max-w-none md:self-center md:rounded-none md:bg-transparent md:p-0 md:shadow-none">
             <p className="eyebrow hidden md:block">About</p>
             <h1 className="font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-4xl md:mt-2 md:text-5xl">
-              Meet Jamie Hannah
+              About JDH Gas Services
             </h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-muted lg:text-lg">
               JDH Gas Services is an independent, Gas Safe registered gas and heating business,
@@ -164,7 +164,7 @@ export default function AboutPage() {
               <div className="relative mt-6 aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-lg)] shadow-[var(--shadow-md)] ring-1 ring-border-subtle lg:hidden">
                 <Image
                   src="/images/work/analyser-worcester.jpg"
-                  alt="Jamie using a flue gas analyser during a boiler service in Burgess Hill"
+                  alt="A JDH Gas Services engineer using a flue gas analyser during a boiler service"
                   fill
                   sizes="92vw"
                   className="object-cover"
@@ -188,7 +188,7 @@ export default function AboutPage() {
             <Reveal className="relative hidden aspect-[4/3] overflow-hidden rounded-[var(--radius-lg)] shadow-[var(--shadow-md)] ring-1 ring-border-subtle lg:block lg:sticky lg:top-24">
               <Image
                 src="/images/work/analyser-worcester.jpg"
-                alt="Jamie using a flue gas analyser during a boiler service in Burgess Hill"
+                alt="A JDH Gas Services engineer using a flue gas analyser during a boiler service"
                 fill
                 sizes="(max-width: 1024px) 100vw, 42vw"
                 className="object-cover"

@@ -48,11 +48,11 @@ export const SERVICES = [
     icon: "Flame",
   },
   {
-    title: "Boiler strip-down service",
+    title: "Heating system repairs",
     blurb:
-      "A deeper clean every four to five years, stripping the boiler down to clear what a standard service can't reach.",
-    href: "/services/boiler-strip-down-service",
-    icon: "Cog",
+      "Repairs for when your heating or hot water stops working, on boilers and full systems.",
+    href: "/services/boiler-repairs",
+    icon: "Wrench",
   },
   {
     title: "Landlord gas safety certificates",
@@ -62,18 +62,11 @@ export const SERVICES = [
     icon: "ClipboardCheck",
   },
   {
-    title: "Heating system repairs",
+    title: "Boiler strip-down service",
     blurb:
-      "Repairs for when your heating or hot water stops working, on boilers and full systems.",
-    href: "/services/boiler-repairs",
-    icon: "Wrench",
-  },
-  {
-    title: "Boiler & heating installation",
-    blurb:
-      "New boilers and full heating systems, fitted properly with a clear fixed quote.",
-    href: "/services/boiler-heating-installation",
-    icon: "Hammer",
+      "A deeper clean every four to five years, stripping the boiler down to clear what a standard service can't reach.",
+    href: "/services/boiler-strip-down-service",
+    icon: "Cog",
   },
   {
     title: "Gas hob installs",
@@ -82,15 +75,22 @@ export const SERVICES = [
     href: "/services/gas-appliances",
     icon: "CookingPot",
   },
+  {
+    title: "Boiler & heating installation",
+    blurb:
+      "New boilers and full heating systems, fitted properly with a clear fixed quote.",
+    href: "/services/boiler-heating-installation",
+    icon: "Hammer",
+  },
 ] as const;
 
 export const SERVICE_OPTIONS = [
   "Boiler servicing",
-  "Boiler strip-down service",
-  "Landlord gas safety certificate (CP12)",
   "Heating system repair",
-  "Boiler or heating installation",
+  "Landlord gas safety certificate (CP12)",
+  "Boiler strip-down service",
   "Gas hob install",
+  "Boiler or heating installation",
   "Something else",
 ] as const;
 
