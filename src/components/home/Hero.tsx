@@ -70,7 +70,7 @@ export async function Hero({
         }`}
       >
         <span className={hl ? `${bar} max-lg:px-2.5 max-lg:pb-[0.14em] max-lg:pt-[0.04em]` : ""}>
-          Premium gas &amp; heating engineer in Burgess Hill.
+          Premium gas &amp; heating experts in Burgess Hill.
         </span>
       </h1>
 
@@ -80,7 +80,8 @@ export async function Hero({
         }`}
       >
         Expert boiler servicing and repairs, plus heat pumps, central heating and landlord gas safety
-        certificates, across Burgess Hill, Haywards Heath and Mid Sussex. Gas Safe registered.
+        certificates, across Burgess Hill, Haywards Heath and Mid Sussex. A Gas Safe registered gas
+        engineering business.
       </p>
 
       <div
