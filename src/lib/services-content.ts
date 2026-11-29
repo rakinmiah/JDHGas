@@ -242,7 +242,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       },
       {
         heading: "Repair or replace? We'll tell you straight",
-        body: "Not every old boiler needs replacing. If yours can be repaired and it's worth it, we'll say so, rather than sell you one you don't need. And if a new boiler is the better value, we'll recommend what suits your home, not the priciest option. We're a Vaillant approved partner, trained on their current range, and we fit the other major makes too.",
+        body: "Not every old boiler needs replacing. If yours can be repaired and it's worth it, we'll say so, rather than sell you one you don't need. And if a new boiler is the better value, we'll recommend what suits your home, not the priciest option. We fit all the major makes, including Vaillant.",
       },
       {
         heading: "A clear quote, and a warranty that stays valid",

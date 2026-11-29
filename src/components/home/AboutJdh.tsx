@@ -11,7 +11,7 @@ import { HEAD_GAP, SECTION_Y } from "@/components/home/rhythm";
  * in the photo the live site used (jamie-with-van.jpg), named in a small
  * caption for trust. Copy is the business-voice version of what the site
  * already says (About page, old Meet Jamie block, FAQ). Facts are only ones
- * already published: Gas Safe 977838, Vaillant approved partner, the live
+ * already published: Gas Safe 977838, the live
  * Google rating, the makes we work on. No team, no years, no guarantees
  * (those claims are gated in site.ts).
  */
@@ -31,7 +31,6 @@ async function facts(): Promise<Fact[]> {
   const { rating, count } = await getGoogleReviews();
   return [
     { title: "Gas Safe registered", line: `Registration ${SITE.gasSafe}. Check it on the register`, href: SITE.registerUrl, external: true },
-    { title: "Vaillant approved partner", line: "Extra manufacturer training and backing on Vaillant boilers" },
     { title: `Rated ${rating} on Google`, line: `From ${count} customer reviews`, href: "/reviews" },
     { title: "Every major boiler make", line: "Worcester Bosch, Vaillant, Ideal, Baxi and Bosch" },
   ];
@@ -194,7 +193,7 @@ export async function AboutDeveloped() {
   // opens with it.
   const creds: { kind: "gas" | "vaillant" | "quote" | "local"; title: string; line: string; href?: string; external?: boolean }[] = [
     { kind: "gas", title: "Gas Safe registered", line: `Registration ${SITE.gasSafe}. Check it on the register`, href: SITE.registerUrl, external: true },
-    { kind: "vaillant", title: "Vaillant approved partner", line: "Extra manufacturer training and backing" },
+    { kind: "vaillant", title: "Every major boiler make", line: "Vaillant, Worcester Bosch, Ideal, Baxi and Bosch" },
     { kind: "quote", title: "Clear prices", line: "A clear quote before any extra work" },
     { kind: "local", title: `Based in ${SITE.locality}`, line: "Covering Mid Sussex and down to the coast" },
   ];

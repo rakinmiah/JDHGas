@@ -361,7 +361,7 @@ export const HELP_PAGES: HelpPage[] = [
       "What Vaillant fault codes F22, F23, F24, F27, F28, F29, F54 and F75 mean, which ones you can safely sort yourself, and when to call a Gas Safe engineer.",
     eyebrow: "Vaillant help",
     h1: "Vaillant fault codes explained",
-    lead: "We're a Vaillant approved partner and we work on these boilers most weeks, so these are the codes we get called about most. A couple you can safely sort yourself in ten minutes. The rest mean the boiler needs a professional, and repeated resets won't change that.",
+    lead: "We work on Vaillant boilers most weeks, so these are the codes we get called about most. A couple you can safely sort yourself in ten minutes. The rest mean the boiler needs a professional, and repeated resets won't change that.",
     causes: [
       {
         heading: "Before you do anything",
@@ -424,7 +424,7 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         q: "Do you only work on Vaillant boilers?",
-        a: "No, we work on all the major makes including Worcester Bosch, Ideal and Baxi. Vaillant approved partner just means extra manufacturer training and backing on that brand.",
+        a: "No, we work on all the major makes including Worcester Bosch, Ideal and Baxi.",
       },
       {
         q: "My Vaillant is under warranty. Should I still call you?",

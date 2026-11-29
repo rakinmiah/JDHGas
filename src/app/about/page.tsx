@@ -226,10 +226,10 @@ export default function AboutPage() {
             <span className="grid h-12 w-12 place-items-center rounded-[var(--radius-md)] bg-primary/10 text-primary">
               <GraduationCap className="h-6 w-6" aria-hidden />
             </span>
-            <h3 className="mt-4 font-display text-lg font-semibold">Vaillant approved partner</h3>
+            <h3 className="mt-4 font-display text-lg font-semibold">Vaillant and every major make</h3>
             <p className="mt-2 leading-relaxed text-muted">
-              We&apos;ve completed Vaillant&apos;s training course and we&apos;re an approved Vaillant
-              partner, so their boilers get worked on by someone trained on the current range.
+              We work on Vaillant boilers most weeks, alongside Worcester Bosch, Ideal, Baxi and Bosch,
+              so whatever is on your wall, it gets looked after properly.
             </p>
           </div>
         </Reveal>

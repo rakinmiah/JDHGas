@@ -4,10 +4,10 @@ import { SITE } from "@/lib/site";
 /**
  * Pimlico's accreditation row under the hero. JDH's one registration (Gas
  * Safe, shown as text: the official mark needs the licensed pack), the
- * Vaillant partnership, then the boiler makes worked on.
+ * the boiler makes worked on.
  */
 const MAKES = [
-  { name: "Vaillant approved partner", src: "/brands/vaillant.svg", h: "h-10" },
+  { name: "Vaillant", src: "/brands/vaillant.svg", h: "h-10" },
   { name: "Worcester Bosch", src: "/brands/worcester.png", h: "h-7" },
   { name: "Ideal Heating", src: "/brands/ideal.svg", h: "h-8" },
   { name: "Baxi", src: "/brands/baxi.svg", h: "h-6" },

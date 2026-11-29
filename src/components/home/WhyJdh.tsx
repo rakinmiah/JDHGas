@@ -29,8 +29,8 @@ export async function WhyJdh() {
     },
     {
       icon: BadgeCheck,
-      title: "Vaillant approved partner",
-      text: "Trained on the current Vaillant range, and we work on all the major makes.",
+      title: "Every major boiler make",
+      text: "Vaillant, Worcester Bosch, Ideal, Baxi and Bosch, serviced and repaired.",
     },
     {
       icon: Star,

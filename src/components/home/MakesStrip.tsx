@@ -2,7 +2,7 @@ type Make = { name: string; src: string; h: string; badge?: string };
 
 const MAKES: Make[] = [
   { name: "Worcester Bosch", src: "/brands/worcester.png", h: "h-7" },
-  { name: "Vaillant", src: "/brands/vaillant.svg", h: "h-[34px]", badge: "Approved partner" },
+  { name: "Vaillant", src: "/brands/vaillant.svg", h: "h-[34px]" },
   { name: "Ideal Heating", src: "/brands/ideal.svg", h: "h-8" },
   { name: "Baxi", src: "/brands/baxi.svg", h: "h-6" },
   { name: "Bosch", src: "/brands/bosch.svg", h: "h-6" },
@@ -12,7 +12,7 @@ const MAKES: Make[] = [
  * M2: the boiler makes, as one static row directly under the hero (Stripe's
  * logo row between two hairlines, without the marquee). Answers "will they
  * work on my boiler?" where the question comes up. Manufacturer marks show
- * the makes worked on; only the Vaillant partnership is an accreditation.
+ * the makes worked on.
  */
 export function MakesStrip() {
   return (
