@@ -96,7 +96,7 @@ export const LOCAL_TOWNS: Town[] = [
     photo: "/images/work/area-bosch-open-service.jpg",
     photoAlt:
       "A Bosch boiler opened up for a service by JDH Gas Services, covering Haywards Heath, with the JDH work mat below",
-    photoPosition: "50% 70%",
+    photoPosition: "50% 90%",
     reviews: [
       {
         name: "Clare O",
