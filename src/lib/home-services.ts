@@ -27,7 +27,7 @@ export const HOME_SERVICES: HomeService[] = [
     checks: ["Checked it's burning safely", "Gas pressure and controls tested", "A written record of the service"],
     href: "/services/boiler-servicing",
     action: { label: "Book a service online", href: BOOK_HREF },
-    img: { src: "/images/home/worcester-green-utility.jpg", pos: "68% 40%", alt: "A white Worcester Bosch boiler on a sage-green utility room wall" },
+    img: { src: "/images/work/worcester-greenstar-cupboard.jpg", pos: "50% 30%", alt: "A serviced Worcester Greenstar boiler with the JDH Gas Services service sticker" },
   },
   {
     slug: "boiler-repairs",
