@@ -93,9 +93,10 @@ export const LOCAL_TOWNS: Town[] = [
     },
     blurb:
       "Victorian terraces by the station, newer estates, and simple CP12s for the town's busy rental market.",
-    photo: "/images/work/service-combi-kitchen.jpg",
+    photo: "/images/work/area-bosch-open-service.jpg",
     photoAlt:
-      "JDH Gas Services engineer covering Haywards Heath, servicing a combi boiler",
+      "A Bosch boiler opened up for a service by JDH Gas Services, covering Haywards Heath, with the JDH work mat below",
+    photoPosition: "50% 70%",
     reviews: [
       {
         name: "Clare O",
@@ -135,9 +136,10 @@ export const LOCAL_TOWNS: Town[] = [
     },
     blurb:
       "One of our closest patches, only a quick trip from Burgess Hill, Stonepound to the Keymer side.",
-    photo: "/images/work/boiler-inspection-torch.jpg",
+    photo: "/images/work/area-worcester-greenstar.jpg",
     photoAlt:
-      "JDH Gas Services engineer covering Hassocks, inspecting an open boiler by torchlight during a service",
+      "A Worcester Greenstar boiler serviced by JDH Gas Services, covering Hassocks, with the JDH work mat below",
+    photoPosition: "50% 82%",
     reviews: [
       {
         name: "Ann Karlsson",
@@ -171,9 +173,10 @@ export const LOCAL_TOWNS: Town[] = [
     },
     blurb:
       "Mansion flats, Victorian conversions and family homes: the heart of our coastal patch.",
-    photo: "/images/work/boiler-service-close.jpg",
+    photo: "/images/work/area-glowworm-kitchen.jpg",
     photoAlt:
-      "JDH Gas Services engineer covering Hove, inspecting an open boiler during an annual service",
+      "A Glow-worm boiler looked after by JDH Gas Services, covering Hove, with the JDH work mat on the worktop",
+    photoPosition: "50% 78%",
     reviews: [
       {
         name: "Eros Negri",
