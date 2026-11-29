@@ -18,12 +18,12 @@ export async function Hero() {
             <p className="eyebrow mb-4 md:hidden">Burgess Hill &amp; Mid Sussex</p>
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-lg)] ring-1 ring-border-subtle md:aspect-[4/5] lg:absolute lg:inset-y-0 lg:left-auto lg:right-0 lg:aspect-auto lg:w-[54vw] lg:rounded-none lg:ring-0">
               <Image
-                src="/images/work/bosch-service.jpg"
-                alt="Jamie Hannah, Gas Safe registered engineer, servicing an open Bosch boiler in Burgess Hill"
+                src="/images/jdh-van-hero.jpg"
+                alt="JDH Gas Services van, ready for boiler servicing and repairs across Burgess Hill and Mid Sussex"
                 fill
                 priority
                 sizes="(max-width: 768px) 90vw, (max-width: 1024px) 46vw, 54vw"
-                className="object-cover object-[50%_32%]"
+                className="object-cover object-[45%_58%]"
               />
             </div>
           </div>
