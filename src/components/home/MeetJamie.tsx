@@ -54,9 +54,9 @@ export function MeetJamie() {
             Meet Jamie
           </h2>
           <p className="max-w-xl text-lg leading-relaxed text-muted md:mt-5">
-            I started JDH Gas Services to do the job properly, the way I&apos;d want it done in
-            my own home. I&apos;m Gas Safe registered, and I&apos;ll always explain what needs
-            doing in clear, everyday terms and treat your home like it&apos;s my own.
+            Jamie started JDH Gas Services to do the job properly, the way he&apos;d want it done in
+            his own home. We&apos;re Gas Safe registered, and we&apos;ll always explain what needs
+            doing in clear, everyday terms and treat your home like it&apos;s our own.
           </p>
 
           <blockquote className="mt-6 border-l-2 border-primary pl-4">
@@ -79,7 +79,7 @@ export function MeetJamie() {
             href="/about"
             className="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary-hover"
           >
-            More about me <ArrowRight className="h-4 w-4" aria-hidden />
+            More about us <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
         </Reveal>
       </div>

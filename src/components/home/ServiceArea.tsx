@@ -25,15 +25,15 @@ function ReachBox({ headingAs = "h3" }: { headingAs?: "h3" | "p" }) {
         <span className="grid h-10 w-10 place-items-center rounded-[var(--radius-md)] bg-white/10 text-flame">
           <MapPin className="h-5 w-5" aria-hidden />
         </span>
-        <Heading className="mt-4 font-display text-lg font-bold text-inverse">Not sure if I reach you?</Heading>
+        <Heading className="mt-4 font-display text-lg font-bold text-inverse">Not sure if we reach you?</Heading>
         <p className="mt-1.5 text-inverse/80">
-          Send me your postcode and I&apos;ll tell you if I cover you. No obligation.
+          Send us your postcode and we&apos;ll tell you if we cover you. No obligation.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
           <Button href={SITE.phoneHref} aria-label={`Call JDH Gas on ${SITE.phoneDisplay}`}>
             <Phone className="h-5 w-5" aria-hidden /> Call {SITE.phoneDisplay}
           </Button>
-          <Button href={SITE.whatsappHref} variant="whatsapp">WhatsApp me</Button>
+          <Button href={SITE.whatsappHref} variant="whatsapp">WhatsApp us</Button>
         </div>
       </div>
     </div>
@@ -51,7 +51,7 @@ export function ServiceArea() {
             Covering Burgess Hill, Mid Sussex &amp; the coast
           </h2>
           <p className="mt-4 max-w-xl text-lg text-muted">
-            I&apos;m based in Burgess Hill and cover Mid Sussex and down to the coast. Pick your
+            We&apos;re based in Burgess Hill and cover Mid Sussex and down to the coast. Pick your
             area for local details, reviews and how to book:
           </p>
 
@@ -72,7 +72,7 @@ export function ServiceArea() {
             href="/areas"
             className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary-hover"
           >
-            See all the areas I cover <ArrowRight className="h-4 w-4" aria-hidden />
+            See all the areas we cover <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
 
           <ul className="mt-6 grid max-w-md gap-x-5 gap-y-3 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">

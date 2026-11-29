@@ -98,8 +98,8 @@ export default function AboutPage() {
               Meet Jamie Hannah
             </h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-muted lg:text-lg">
-              I&apos;m the Gas Safe registered engineer behind JDH Gas Services, a local, independent
-              gas and heating engineer covering Burgess Hill and Mid Sussex.
+              JDH Gas Services is an independent, Gas Safe registered gas and heating business,
+              covering Burgess Hill and Mid Sussex.
             </p>
             <span className="mt-6 inline-flex items-center gap-2 rounded-[var(--radius-pill)] bg-ink px-4 py-2 text-sm font-semibold text-inverse">
               <ShieldCheck className="h-4 w-4 text-flame" aria-hidden /> Gas Safe Registered · {SITE.gasSafe}
@@ -136,7 +136,7 @@ export default function AboutPage() {
           <div>
             <p className="text-lg leading-relaxed text-inverse/85">
               A boiler can look like it&apos;s running fine while faults quietly build up out of
-              sight. I take the time to check things properly, catch problems early, and keep your
+              sight. We take the time to check things properly, catch problems early, and keep your
               home safe and warm, so a small fix today saves a cold-weather breakdown later.
             </p>
             <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2.5 text-sm font-medium text-inverse">
@@ -156,9 +156,9 @@ export default function AboutPage() {
         <div className="container-page">
           <div className="grid items-start gap-10 lg:grid-cols-[1fr_minmax(300px,42%)] lg:gap-14">
             <div className="max-w-xl">
-              <p className="eyebrow">My story</p>
+              <p className="eyebrow">Our story</p>
               <p className="mt-4 font-display text-2xl font-bold leading-[1.25] tracking-tight text-ink md:text-[2rem]">
-                I started JDH Gas to do gas work the way I&apos;d want it done in my own home:
+                Jamie Hannah started JDH Gas to do gas work the way he&apos;d want it done in his own home:
                 carefully, honestly, and explained clearly.
               </p>
               <div className="relative mt-6 aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-lg)] shadow-[var(--shadow-md)] ring-1 ring-border-subtle lg:hidden">
@@ -176,8 +176,8 @@ export default function AboutPage() {
                 </p>
                 <p>
                   Whether it&apos;s a quick service or a tricky repair, you get the same care and the
-                  same straight answers, and I&apos;ll always turn up when I say I will and leave your
-                  home exactly as I found it.
+                  same straight answers, and we&apos;ll always turn up when we say we will and leave your
+                  home exactly as we found it.
                 </p>
               </div>
               <div className="mt-8">
@@ -201,7 +201,7 @@ export default function AboutPage() {
       {/* Values */}
       <section className="section bg-sunken">
         <div className="container-page">
-          <p className="eyebrow">How I do things</p>
+          <p className="eyebrow">How we do things</p>
           <h2 className="mt-2 font-display text-2xl font-bold md:text-3xl">What you can expect</h2>
           <ValuesGrid />
         </div>
@@ -217,7 +217,7 @@ export default function AboutPage() {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-muted">
               Boilers change, and the best way to work on one properly is to learn it from the
-              people who build it. I keep my manufacturer training up to date, and I service and
+              people who build it. We keep our manufacturer training up to date, and we service and
               repair all the major makes.
             </p>
           </div>
@@ -228,7 +228,7 @@ export default function AboutPage() {
             </span>
             <h3 className="mt-4 font-display text-lg font-semibold">Vaillant approved partner</h3>
             <p className="mt-2 leading-relaxed text-muted">
-              I&apos;ve completed Vaillant&apos;s training course and I&apos;m an approved Vaillant
+              We&apos;ve completed Vaillant&apos;s training course and we&apos;re an approved Vaillant
               partner, so their boilers get worked on by someone trained on the current range.
             </p>
           </div>
@@ -237,11 +237,11 @@ export default function AboutPage() {
 
       <LogoStrip />
 
-      {/* What I do — service cards */}
+      {/* What we do — service cards */}
       <section className="section bg-surface">
         <div className="container-page">
-          <p className="eyebrow">What I do</p>
-          <h2 className="mt-2 font-display text-2xl font-bold md:text-3xl">How I can help</h2>
+          <p className="eyebrow">What we do</p>
+          <h2 className="mt-2 font-display text-2xl font-bold md:text-3xl">How we can help</h2>
           <Reveal as="ul" className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {SERVICE_CONTENT.map((s) => {
               const Icon = ICON_BY_SLUG[s.slug] ?? Flame;

@@ -183,7 +183,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               Not sure what&rsquo;s wrong yet?
             </h2>
             <p className="mt-2 max-w-2xl leading-relaxed text-muted">
-              My help guides cover the common faults, what is safe to check
+              Our help guides cover the common faults, what is safe to check
               yourself, and when to call.
             </p>
             <ul className="mt-5 flex flex-wrap gap-3">
@@ -238,16 +238,16 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </section>
       ))}
 
-      {/* Areas I cover — text + chips alongside the live coverage map */}
+      {/* Areas we cover — text + chips alongside the live coverage map */}
       <section className={`section ${areasTone}`} aria-labelledby="area-h">
         <Reveal className="container-page grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <p className="eyebrow">Service area</p>
             <h2 id="area-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
-              Areas I cover
+              Areas we cover
             </h2>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
-              I&apos;m based in Burgess Hill and cover Mid Sussex and down to the coast, including
+              We&apos;re based in Burgess Hill and cover Mid Sussex and down to the coast, including
               these areas.
             </p>
             <ul className="mt-6 flex flex-wrap gap-2">

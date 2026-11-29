@@ -44,7 +44,7 @@ export function CookieBanner() {
     >
       <div className="container-page flex flex-col gap-4 py-5 md:flex-row md:items-center md:justify-between md:gap-6">
         <p className="max-w-2xl text-sm leading-relaxed text-inverse/85">
-          I use Google Analytics cookies to see how the site is used and improve it. Nothing is set
+          We use Google Analytics cookies to see how the site is used and improve it. Nothing is set
           unless you accept. See the{" "}
           <Link href="/cookie-policy" className="font-semibold text-inverse underline underline-offset-2 hover:text-flame">
             cookie policy

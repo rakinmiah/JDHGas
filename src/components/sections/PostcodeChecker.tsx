@@ -103,13 +103,13 @@ export function PostcodeChecker({ towns }: { towns: TownRef[] }) {
             <>
               <p className="flex items-start gap-2.5 font-semibold text-ink">
                 <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-whatsapp" aria-hidden />
-                That&apos;s my home turf. I&apos;m based right there in Burgess Hill.
+                That&apos;s our home turf. We&apos;re based right there in Burgess Hill.
               </p>
               <Link
                 href="/services"
                 className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary-hover"
               >
-                See everything I do <ArrowRight className="h-4 w-4" aria-hidden />
+                See everything we do <ArrowRight className="h-4 w-4" aria-hidden />
               </Link>
             </>
           )}
@@ -118,7 +118,7 @@ export function PostcodeChecker({ towns }: { towns: TownRef[] }) {
             <>
               <p className="flex items-start gap-2.5 font-semibold text-ink">
                 <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-whatsapp" aria-hidden />
-                Yes, that&apos;s my patch.
+                Yes, that&apos;s our patch.
               </p>
               <div className="mt-3 flex flex-wrap gap-2.5">
                 {result.towns.map((t) => (
@@ -140,8 +140,8 @@ export function PostcodeChecker({ towns }: { towns: TownRef[] }) {
             <>
               <p className="flex items-start gap-2.5 font-semibold text-ink">
                 <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-whatsapp" aria-hidden />
-                Very likely. I&apos;m in the {result.prefix}&nbsp;villages all the time. Send it
-                over and I&apos;ll confirm.
+                Very likely. We&apos;re in the {result.prefix}&nbsp;villages all the time. Send it
+                over and we&apos;ll confirm.
               </p>
               {whatsAppCta(result.prefix)}
             </>
@@ -151,7 +151,7 @@ export function PostcodeChecker({ towns }: { towns: TownRef[] }) {
             <>
               <p className="flex items-start gap-2.5 font-semibold text-ink">
                 <HelpCircle className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden />
-                Send it to me and I&apos;ll tell you straight away, no obligation.
+                Send it to us and we&apos;ll tell you straight away, no obligation.
               </p>
               {whatsAppCta(result.prefix)}
             </>

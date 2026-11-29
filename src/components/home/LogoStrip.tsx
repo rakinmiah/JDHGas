@@ -34,7 +34,7 @@ export function LogoStrip({ compact = false }: { compact?: boolean } = {}) {
             compact ? "text-xl text-flame md:text-2xl" : "mt-2 text-2xl text-inverse md:text-3xl"
           }`}
         >
-          {compact ? "All the major makes, serviced & repaired" : "Whatever boiler you’ve got, I can fix it"}
+          {compact ? "All the major makes, serviced & repaired" : "Whatever boiler you’ve got, we can fix it"}
         </h2>
         <ul
           className={`flex flex-wrap items-center justify-center ${
@@ -70,7 +70,7 @@ export function LogoStrip({ compact = false }: { compact?: boolean } = {}) {
         </ul>
         {!compact && (
           <p className="mx-auto mt-9 max-w-md text-sm text-inverse/60">
-            Worcester Bosch, Vaillant, Ideal, Baxi and the rest. If it runs on gas, I can service or fix it.
+            Worcester Bosch, Vaillant, Ideal, Baxi and the rest. If it runs on gas, we can service or fix it.
           </p>
         )}
       </Reveal>

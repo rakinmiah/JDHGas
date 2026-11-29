@@ -28,14 +28,14 @@ export default function Terms() {
       <h2>Enquiries and quotes</h2>
       <p>
         Submitting an enquiry through this website does not create a contract. Any price given before
-        a visit is indicative; I&apos;ll confirm pricing and details with you directly before carrying
+        a visit is indicative; we&apos;ll confirm pricing and details with you directly before carrying
         out any work. The terms of the work itself are
         agreed between us at the time of booking.
       </p>
 
       <h2>Accuracy</h2>
       <p>
-        I aim to keep the information on this website accurate and up to date, but I can&apos;t
+        We aim to keep the information on this website accurate and up to date, but we can&apos;t
         guarantee it&apos;s complete or error-free. Information here is for general guidance and is not
         a substitute for professional advice for your specific situation.
       </p>
@@ -48,8 +48,8 @@ export default function Terms() {
 
       <h2>Liability</h2>
       <p>
-        Nothing in these terms limits my liability for anything that can&apos;t lawfully be limited.
-        Otherwise, I&apos;m not liable for any loss arising from your use of this website.
+        Nothing in these terms limits our liability for anything that can&apos;t lawfully be limited.
+        Otherwise, we&apos;re not liable for any loss arising from your use of this website.
       </p>
 
       <h2>Governing law</h2>

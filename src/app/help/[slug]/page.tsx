@@ -129,7 +129,7 @@ export default async function HelpPage({ params }: { params: Promise<{ slug: str
             <div className="relative">
               <BrandMark className="h-12 w-12" />
               <h2 id="call-h" className="mt-5 font-display text-2xl font-bold tracking-tight text-inverse md:text-3xl">
-                When to stop and call me
+                When to stop and call us
               </h2>
               <ul className="mt-5 space-y-3">
                 {p.stopAndCall.map((s) => (
@@ -140,8 +140,8 @@ export default async function HelpPage({ params }: { params: Promise<{ slug: str
                 ))}
               </ul>
               <p className="mt-6 leading-relaxed text-inverse/85">
-                I&rsquo;m Jamie, a Gas Safe registered engineer (No. {SITE.gasSafe}) in Burgess Hill.
-                I handle{" "}
+                We&rsquo;re JDH Gas Services, Gas Safe registered (No. {SITE.gasSafe}) in Burgess Hill.
+                We handle{" "}
                 <Link href="/services/boiler-repairs" className="font-semibold text-inverse underline decoration-flame underline-offset-4 hover:decoration-2">
                   boiler and heating repairs in Burgess Hill
                 </Link>{" "}
@@ -149,7 +149,7 @@ export default async function HelpPage({ params }: { params: Promise<{ slug: str
               </p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <Button href={whatsappLink} variant="whatsapp" className="flex-1 sm:flex-none">
-                  WhatsApp me a photo
+                  WhatsApp us a photo
                 </Button>
                 <Button
                   href={SITE.phoneHref}

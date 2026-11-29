@@ -59,7 +59,7 @@ export default async function ServicesHub() {
       <PageHero
         eyebrow="Services"
         title="Gas & heating services in Burgess Hill"
-        intro="The gas and heating work I do as a Gas Safe registered engineer across Burgess Hill and Mid Sussex: boiler servicing, landlord gas safety certificates, heating repairs and gas hob installs. Pick a service to see what's involved."
+        intro="The gas and heating work we do as a Gas Safe registered business across Burgess Hill and Mid Sussex: boiler servicing, landlord gas safety certificates, heating repairs and gas hob installs. Pick a service to see what's involved."
         crumbs={[{ label: "Services", href: "/services" }]}
         image="/images/work/boiler-service-inspection.jpg"
         imageAlt="Jamie Hannah, Gas Safe registered engineer, inspecting an open boiler during an annual service"
@@ -138,7 +138,7 @@ export default async function ServicesHub() {
       <section className="section bg-sunken" aria-labelledby="areas-h">
         <Reveal className="container-page grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <p className="eyebrow">Areas I cover</p>
+            <p className="eyebrow">Areas we cover</p>
             <h2 id="areas-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
               Gas &amp; heating services near you
             </h2>
@@ -164,7 +164,7 @@ export default async function ServicesHub() {
                 href="/areas"
                 className="inline-flex items-center gap-1.5 font-semibold text-primary hover:text-primary-hover"
               >
-                See all the areas I cover
+                See all the areas we cover
                 <ArrowRight className="h-4 w-4" aria-hidden />
               </Link>
             </p>

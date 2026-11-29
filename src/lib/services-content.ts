@@ -35,14 +35,14 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     metaTitle: "Boiler Service in Burgess Hill | JDH Gas Services",
     metaDescription:
       "Annual boiler servicing in Burgess Hill by a Gas Safe registered engineer. Thorough safety & efficiency checks. Book your annual service today.",
-    lead: "A boiler service is an annual safety and efficiency check carried out by a Gas Safe registered engineer. I inspect and test your boiler's key components, check it's burning safely, and flag anything that needs attention, so small issues are caught before they become breakdowns.",
+    lead: "A boiler service is an annual safety and efficiency check carried out by a Gas Safe registered engineer. We inspect and test your boiler's key components, check it's burning safely, and flag anything that needs attention, so small issues are caught before they become breakdowns.",
     image: "/images/work/bosch-service.jpg",
     imageAlt: "Jamie servicing the internals of a boiler during an annual service in Burgess Hill",
     serviceType: "Boiler Servicing",
     blocks: [
       {
         heading: "What's included in your service",
-        body: "Every service is done by the book, with no rushing and no skipped steps. I take my time and explain anything I find in clear, everyday terms.",
+        body: "Every service is done by the book, with no rushing and no skipped steps. We take our time and explain anything we find in clear, everyday terms.",
         bullets: [
           "Full visual inspection of the boiler and its installation",
           "Flue gas analysis and combustion readings to confirm it's burning safely",
@@ -58,11 +58,11 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       },
     ],
     faqs: [
-      { q: "How much is a boiler service?", a: "It depends on your boiler and what it needs, so call or WhatsApp and I'll give you a clear price before booking. It's a full Gas Safe check. If anything needs repairing, I'll always give you a clear quote before doing any extra work." },
-      { q: "How long does a boiler service take?", a: "A standard boiler service usually takes 30–60 minutes, depending on the make and how accessible the boiler is. I won't rush it. A proper service is worth doing well." },
+      { q: "How much is a boiler service?", a: "It depends on your boiler and what it needs, so call or WhatsApp and we'll give you a clear price before booking. It's a full Gas Safe check. If anything needs repairing, we'll always give you a clear quote before doing any extra work." },
+      { q: "How long does a boiler service take?", a: "A standard boiler service usually takes 30–60 minutes, depending on the make and how accessible the boiler is. We won't rush it. A proper service is worth doing well." },
       { q: "How often should a boiler be serviced?", a: "Once every 12 months by a Gas Safe registered engineer. It keeps the boiler safe and efficient, and most manufacturer warranties require an annual service to stay valid." },
-      { q: "Do I need a service to keep my warranty valid?", a: "In most cases yes. Boiler manufacturers usually require proof of an annual service to honour the warranty. I'll leave you with a record of the work either way." },
-      { q: "What is a strip-down service?", a: "It's a deeper clean that goes further than the annual service. I open the boiler up, clean the heat exchanger and burner properly and replace the seals and electrodes that wear with heat. It's usually worth doing every four to five years alongside your annual service." },
+      { q: "Do I need a service to keep my warranty valid?", a: "In most cases yes. Boiler manufacturers usually require proof of an annual service to honour the warranty. We'll leave you with a record of the work either way." },
+      { q: "What is a strip-down service?", a: "It's a deeper clean that goes further than the annual service. We open the boiler up, clean the heat exchanger and burner properly and replace the seals and electrodes that wear with heat. It's usually worth doing every four to five years alongside your annual service." },
     ],
   },
   {
@@ -73,7 +73,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     metaTitle: "Boiler Strip-Down Service in Burgess Hill | JDH Gas Services",
     metaDescription:
       "A full boiler strip-down service in Burgess Hill by Gas Safe engineer Jamie Hannah. Deep clean of the heat exchanger and burner, with worn seals and electrodes replaced.",
-    lead: "A strip-down service goes further than an annual service. I take the boiler apart, clean the heat exchanger and burner properly, and replace the seals and electrodes that wear down with heat over the years. It's usually recommended every four to five years as per manufacturer's instructions, alongside your annual service, to keep an older boiler running efficiently and prolong its life.",
+    lead: "A strip-down service goes further than an annual service. We take the boiler apart, clean the heat exchanger and burner properly, and replace the seals and electrodes that wear down with heat over the years. It's usually recommended every four to five years as per manufacturer's instructions, alongside your annual service, to keep an older boiler running efficiently and prolong its life.",
     image: "/images/work/strip-down-service.jpg",
     imageAlt:
       "Jamie Hannah, Gas Safe registered engineer, cleaning the internals of a stripped-down boiler",
@@ -81,7 +81,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     blocks: [
       {
         heading: "How it differs from your annual service",
-        body: "Your annual service is a safety and efficiency check: I inspect, test and take readings to catch problems early. A strip-down goes further. I open the boiler up, clean the parts a standard service can't reach, and replace the consumables that wear out with heat. You still need the annual service every 12 months. This sits alongside it, every four or five years.",
+        body: "Your annual service is a safety and efficiency check: we inspect, test and take readings to catch problems early. A strip-down goes further. We open the boiler up, clean the parts a standard service can't reach, and replace the consumables that wear out with heat. You still need the annual service every 12 months. This sits alongside it, every four or five years.",
       },
       {
         heading: "What's involved",
@@ -125,15 +125,15 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       },
       {
         heading: "Booking it in",
-        body: "The easiest way is alongside your annual service, so it's one visit. Late summer and autumn are ideal, before the heating goes on for winter. Not sure if yours is due? Send me the make, model and rough age and I'll give you an honest answer.",
+        body: "The easiest way is alongside your annual service, so it's one visit. Late summer and autumn are ideal, before the heating goes on for winter. Not sure if yours is due? Send us the make, model and rough age and we'll give you an honest answer.",
       },
     ],
     faqs: [
       { q: "Do I still need an annual service if I've had a strip-down?", a: "Yes. Your boiler still needs a Gas Safe service every 12 months, and most manufacturer warranties depend on it. A strip-down is extra care every few years, not a replacement for the annual check." },
-      { q: "Will a strip-down fix a noisy boiler?", a: "Often, yes. Banging and kettling noises are usually caused by buildup on the heat exchanger, and cleaning it properly clears that. Sometimes the noise is coming from sludge in the wider system instead, which needs a different fix. I'll check before recommending anything." },
-      { q: "How do I know if my boiler needs one?", a: "Age is the main thing. If it's four or five years old or more and has never had one, it's worth considering, especially if you've noticed noises, slower heating or rising bills. Send me the make and model and I'll tell you straight." },
-      { q: "Is it worth doing on an older boiler?", a: "Not always, and I'd rather be honest about it. If a boiler is near the end of its life or parts are getting hard to find, you may be better putting the money towards a replacement. I'll give you my honest view before you commit to anything." },
-      { q: "What's the difference between this and a powerflush?", a: "A strip-down cleans the boiler itself. A powerflush cleans the pipework and radiators, clearing sludge out of the wider system. They fix different problems, and a boiler that keeps struggling sometimes needs the system looking at rather than the boiler. I'll tell you which one you actually need." },
+      { q: "Will a strip-down fix a noisy boiler?", a: "Often, yes. Banging and kettling noises are usually caused by buildup on the heat exchanger, and cleaning it properly clears that. Sometimes the noise is coming from sludge in the wider system instead, which needs a different fix. We'll check before recommending anything." },
+      { q: "How do I know if my boiler needs one?", a: "Age is the main thing. If it's four or five years old or more and has never had one, it's worth considering, especially if you've noticed noises, slower heating or rising bills. Send us the make and model and we'll tell you straight." },
+      { q: "Is it worth doing on an older boiler?", a: "Not always, and we'd rather be honest about it. If a boiler is near the end of its life or parts are getting hard to find, you may be better putting the money towards a replacement. We'll give you our honest view before you commit to anything." },
+      { q: "What's the difference between this and a powerflush?", a: "A strip-down cleans the boiler itself. A powerflush cleans the pipework and radiators, clearing sludge out of the wider system. They fix different problems, and a boiler that keeps struggling sometimes needs the system looking at rather than the boiler. We'll tell you which one you actually need." },
     ],
   },
   {
@@ -144,7 +144,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     metaTitle: "Landlord Gas Safety Certificate, Burgess Hill | JDH",
     metaDescription:
       "Landlord CP12 gas safety certificates in Burgess Hill from a Gas Safe engineer. Legal annual checks, fast turnaround, digital copy. Book today.",
-    lead: "A CP12, the Landlord Gas Safety Certificate, is a legal requirement. UK landlords must have every gas appliance, pipe and flue in a rented property checked every 12 months by a Gas Safe registered engineer. I carry out CP12 checks across Burgess Hill and Mid Sussex, with a digital certificate sent straight to you.",
+    lead: "A CP12, the Landlord Gas Safety Certificate, is a legal requirement. UK landlords must have every gas appliance, pipe and flue in a rented property checked every 12 months by a Gas Safe registered engineer. We carry out CP12 checks across Burgess Hill and Mid Sussex, with a digital certificate sent straight to you.",
     image: "/images/work/manometer.jpg",
     imageAlt: "Gas pressure test being carried out as part of a landlord gas safety check in Burgess Hill",
     serviceType: "Gas Safety Certificate (CP12)",
@@ -160,11 +160,11 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       },
       {
         heading: "For landlords and letting agents",
-        body: "One property or a whole portfolio, I make CP12s straightforward: a digital certificate by email, a reminder when your next one is due, and I'm happy to liaise directly with tenants or your agent to arrange access.",
+        body: "One property or a whole portfolio, we make CP12s straightforward: a digital certificate by email, a reminder when your next one is due, and we're happy to liaise directly with tenants or your agent to arrange access.",
       },
       {
         heading: "Homeowners",
-        body: "You don't legally need a CP12 if you own your home, but an annual gas safety check is a sensible way to be sure your appliances are safe. Just ask and I'll sort it.",
+        body: "You don't legally need a CP12 if you own your home, but an annual gas safety check is a sensible way to be sure your appliances are safe. Just ask and we'll sort it.",
       },
     ],
     faqs: [
@@ -172,7 +172,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       { q: "How long is a gas safety certificate valid?", a: "A CP12 is valid for 12 months and must be renewed annually. You must give tenants a copy within 28 days of the check, and keep records for at least two years." },
       { q: "Do homeowners need a gas safety certificate?", a: "No. A CP12 is a legal requirement only for landlords. Homeowners aren't required to have one, but an annual gas safety check is still well worth having." },
       { q: "What does a CP12 cover?", a: "It covers all fixed gas appliances (boiler, cooker, fire), the gas pipework and the flues, checking they're safe, correctly installed and burning properly." },
-      { q: "How much is a landlord gas safety certificate?", a: "It depends on how many gas appliances need checking. Send me your postcode and the number of appliances and I'll give you a clear price." },
+      { q: "How much is a landlord gas safety certificate?", a: "It depends on how many gas appliances need checking. Send us your postcode and the number of appliances and we'll give you a clear price." },
     ],
   },
   {
@@ -183,13 +183,13 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     metaTitle: "Boiler Repair in Burgess Hill | JDH Gas Services",
     metaDescription:
       "Fast, reliable boiler & heating repairs in Burgess Hill from Gas Safe engineer Jamie Hannah. All major brands fixed. Call or WhatsApp for a quick response.",
-    lead: "If your boiler's stopped, your heating's gone cold or you've lost hot water, I carry out fast, reliable repairs on boilers and full heating systems, on every major make. Tell me what's happening (a photo of the boiler and any fault code helps) and I'll get you booked in quickly and give you an honest answer on what it needs.",
+    lead: "If your boiler's stopped, your heating's gone cold or you've lost hot water, we carry out fast, reliable repairs on boilers and full heating systems, on every major make. Tell us what's happening (a photo of the boiler and any fault code helps) and we'll get you booked in quickly and give you an honest answer on what it needs.",
     image: "/images/work/analyser-worcester.jpg",
     imageAlt: "Diagnosing a boiler fault with a flue gas analyser during a repair in Burgess Hill",
     serviceType: "Heating System & Boiler Repair",
     blocks: [
       {
-        heading: "Common problems I fix",
+        heading: "Common problems we fix",
         bullets: [
           "No hot water or heating",
           "Boiler losing pressure or leaking",
@@ -200,19 +200,19 @@ export const SERVICE_CONTENT: ServiceContent[] = [
         ],
       },
       {
-        heading: "Repair or replace? I'll tell you straight",
-        body: "Not every fault is worth fixing on an old boiler, and not every old boiler needs replacing. I'll give you honest advice on whether a repair makes sense or whether your money is better spent elsewhere. No pressure, no upsell.",
+        heading: "Repair or replace? We'll tell you straight",
+        body: "Not every fault is worth fixing on an old boiler, and not every old boiler needs replacing. We'll give you honest advice on whether a repair makes sense or whether your money is better spent elsewhere. No pressure, no upsell.",
       },
       {
         heading: "Response times",
-        body: "I work Monday to Friday and prioritise breakdowns where I can, often getting to you the same or next day. I can sometimes fit in evenings or weekends too (just ask), and I'll always be upfront about when I can get there.",
+        body: "We work Monday to Friday and prioritise breakdowns where we can, often getting to you the same or next day. We can sometimes fit in evenings or weekends too (just ask), and we'll always be upfront about when we can get there.",
       },
     ],
     faqs: [
-      { q: "Why won't my boiler fire up?", a: "Common causes are low pressure, a tripped lockout/fault code, a frozen condensate pipe in winter, or a faulty component like the ignition or fan. Send me the make and any fault code and I'll know where to start." },
+      { q: "Why won't my boiler fire up?", a: "Common causes are low pressure, a tripped lockout/fault code, a frozen condensate pipe in winter, or a faulty component like the ignition or fan. Send us the make and any fault code and we'll know where to start." },
       { q: "Why is my boiler losing pressure?", a: "Usually a small leak somewhere in the system or a failed expansion vessel. If you're topping it up often, it's worth getting looked at before it causes bigger problems." },
-      { q: "Should I repair or replace my boiler?", a: "It depends on the boiler's age, the fault and the repair cost. As a rough guide, if a boiler is over ~12 years old and facing an expensive repair, replacement is often the better value, but I'll give you honest advice for your situation." },
-      { q: "Do you repair all makes of boiler?", a: "Yes.I work on all the major makes including Worcester Bosch, Vaillant, Ideal, Baxi and Bosch." },
+      { q: "Should I repair or replace my boiler?", a: "It depends on the boiler's age, the fault and the repair cost. As a rough guide, if a boiler is over ~12 years old and facing an expensive repair, replacement is often the better value, but we'll give you honest advice for your situation." },
+      { q: "Do you repair all makes of boiler?", a: "Yes. We work on all the major makes including Worcester Bosch, Vaillant, Ideal, Baxi and Bosch." },
     ],
   },
   {
@@ -223,7 +223,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     metaTitle: "Boiler Installation in Burgess Hill | JDH Gas Services",
     metaDescription:
       "New boiler & heating installation in Burgess Hill by Gas Safe engineer Jamie Hannah. Honest advice, a clear fixed quote and a tidy install. Get a free quote.",
-    lead: "From a like-for-like boiler swap to a full new heating system, fitted properly. I specialise in Glow-worm, Vaillant, Ideal and Worcester Bosch, and I'll help you choose the right boiler for your home and budget, with honest advice and a clear, fixed quote before any work starts.",
+    lead: "From a like-for-like boiler swap to a full new heating system, fitted properly. We specialise in Glow-worm, Vaillant, Ideal and Worcester Bosch, and we'll help you choose the right boiler for your home and budget, with honest advice and a clear, fixed quote before any work starts.",
     image: "/images/work/ideal-install.jpg",
     imageAlt: "A new boiler freshly installed by JDH Gas in Burgess Hill",
     serviceType: "Boiler Installation",
@@ -241,22 +241,22 @@ export const SERVICE_CONTENT: ServiceContent[] = [
         ],
       },
       {
-        heading: "Repair or replace? I'll tell you straight",
-        body: "Not every old boiler needs replacing. If yours can be repaired and it's worth it, I'll say so, rather than sell you one you don't need. And if a new boiler is the better value, I'll recommend what suits your home, not the priciest option. I'm a Vaillant approved partner, trained on their current range, and I fit the other major makes too.",
+        heading: "Repair or replace? We'll tell you straight",
+        body: "Not every old boiler needs replacing. If yours can be repaired and it's worth it, we'll say so, rather than sell you one you don't need. And if a new boiler is the better value, we'll recommend what suits your home, not the priciest option. We're a Vaillant approved partner, trained on their current range, and we fit the other major makes too.",
       },
       {
         heading: "A clear quote, and a warranty that stays valid",
-        body: "No surprises. After a quick visit or a few photos, you get a written, fixed quote covering the boiler, parts and labour. And because I'm Gas Safe registered, I register every installation, so your manufacturer's warranty stays valid.",
+        body: "No surprises. After a quick visit or a few photos, you get a written, fixed quote covering the boiler, parts and labour. And because we're Gas Safe registered, we register every installation, so your manufacturer's warranty stays valid.",
       },
     ],
     faqs: [
-      { q: "How much does a new boiler cost?", a: "It depends on the boiler and your home, so I give every customer a clear, fixed quote first, with no obligation. Send me a few photos or book a quick visit and I'll price it up properly." },
-      { q: "How long does a boiler installation take?", a: "A straightforward combi swap is usually a day. A bigger job, like moving the boiler or upgrading the system, can take two to three. I'll always tell you what to expect up front." },
-      { q: "Do you do like-for-like boiler swaps?", a: "Yes. If you're happy with where your boiler is and just want it replaced with a similar model, a like-for-like swap is usually the quickest and most cost-effective option, often done in a day. I'll tell you if a different setup would suit you better." },
-      { q: "Which boiler should I get?", a: "It depends on your home and how you use hot water. Combis suit smaller homes with one bathroom; system boilers suit larger homes with higher demand. I'll recommend what genuinely fits, not the priciest option." },
-      { q: "Which boiler brands do you install?", a: "I specialise in Glow-worm, Vaillant, Ideal and Worcester Bosch boilers. They're reliable, well-supported and come with strong manufacturer warranties. If you've got a preference, just ask." },
-      { q: "Do you remove the old boiler?", a: "Yes. I safely disconnect, remove and dispose of your old boiler as part of the job, and leave everything clean and tidy." },
-      { q: "Will my new boiler be under warranty?", a: "Yes. New boilers come with a manufacturer's warranty, and because I'm Gas Safe registered I register the installation so your warranty stays valid. You'll get all the paperwork." },
+      { q: "How much does a new boiler cost?", a: "It depends on the boiler and your home, so we give every customer a clear, fixed quote first, with no obligation. Send us a few photos or book a quick visit and we'll price it up properly." },
+      { q: "How long does a boiler installation take?", a: "A straightforward combi swap is usually a day. A bigger job, like moving the boiler or upgrading the system, can take two to three. We'll always tell you what to expect up front." },
+      { q: "Do you do like-for-like boiler swaps?", a: "Yes. If you're happy with where your boiler is and just want it replaced with a similar model, a like-for-like swap is usually the quickest and most cost-effective option, often done in a day. We'll tell you if a different setup would suit you better." },
+      { q: "Which boiler should I get?", a: "It depends on your home and how you use hot water. Combis suit smaller homes with one bathroom; system boilers suit larger homes with higher demand. We'll recommend what genuinely fits, not the priciest option." },
+      { q: "Which boiler brands do you install?", a: "We specialise in Glow-worm, Vaillant, Ideal and Worcester Bosch boilers. They're reliable, well-supported and come with strong manufacturer warranties. If you've got a preference, just ask." },
+      { q: "Do you remove the old boiler?", a: "Yes. We safely disconnect, remove and dispose of your old boiler as part of the job, and leave everything clean and tidy." },
+      { q: "Will my new boiler be under warranty?", a: "Yes. New boilers come with a manufacturer's warranty, and because we're Gas Safe registered we register the installation so your warranty stays valid. You'll get all the paperwork." },
     ],
   },
   {
@@ -267,13 +267,13 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     metaTitle: "Gas Hob & Cooker Fitting Burgess Hill | JDH Gas",
     metaDescription:
       "Gas Safe hob & cooker installation in Burgess Hill. Safe fitting, removal and tightness testing of gas appliances by Jamie Hannah. Get in touch.",
-    lead: "By law, gas hobs and cookers must be installed by a Gas Safe registered engineer. I fit new gas hobs and cookers, safely remove old ones, and tightness-test the connection so you know it's safe to use. Happy to fit an appliance you've already bought. Just send me the details.",
+    lead: "By law, gas hobs and cookers must be installed by a Gas Safe registered engineer. We fit new gas hobs and cookers, safely remove old ones, and tightness-test the connection so you know it's safe to use. Happy to fit an appliance you've already bought. Just send us the details.",
     image: "/images/work/gas-hob.jpg",
     imageAlt: "Newly installed gas hob safety-checked and tested by JDH Gas in Burgess Hill",
     serviceType: "Gas Appliance Installation",
     blocks: [
       {
-        heading: "What I do",
+        heading: "What we do",
         bullets: [
           "Install new gas hobs and cookers",
           "Safely disconnect and remove old appliances",
@@ -284,13 +284,13 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       },
       {
         heading: "Bought your own appliance?",
-        body: "No problem. If you've ordered a new hob or cooker, I can fit it for you. Send me the make and model and a photo of where it's going, and I'll let you know what's involved.",
+        body: "No problem. If you've ordered a new hob or cooker, we can fit it for you. Send us the make and model and a photo of where it's going, and we'll let you know what's involved.",
       },
     ],
     faqs: [
-      { q: "Do I need a Gas Safe engineer to fit a gas hob?", a: "Yes.it's a legal requirement that any gas appliance is installed by a Gas Safe registered engineer. Fitting one yourself or using an unregistered installer is unsafe and illegal." },
-      { q: "Can you fit a gas hob I've already bought?", a: "Absolutely. Send me the make and model and a photo of the space, and I'll confirm what's needed and give you a price." },
-      { q: "Do you remove the old appliance?", a: "Yes.I'll safely disconnect and remove your old hob or cooker as part of the job." },
+      { q: "Do I need a Gas Safe engineer to fit a gas hob?", a: "Yes, it's a legal requirement that any gas appliance is installed by a Gas Safe registered engineer. Fitting one yourself or using an unregistered installer is unsafe and illegal." },
+      { q: "Can you fit a gas hob I've already bought?", a: "Absolutely. Send us the make and model and a photo of the space, and we'll confirm what's needed and give you a price." },
+      { q: "Do you remove the old appliance?", a: "Yes. We'll safely disconnect and remove your old hob or cooker as part of the job." },
     ],
   },
 ];

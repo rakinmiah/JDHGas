@@ -14,7 +14,7 @@ export function ContactSection({ town }: { town?: string } = {}) {
             {town ? `Get a free quote in ${town}` : "Get a free quote for the job"}
           </h2>
           <p className="mt-4 max-w-md text-lg leading-relaxed text-inverse/80">
-            Send me a few details, and a photo of the boiler if you can. I&apos;ll get back to you
+            Send us a few details, and a photo of the boiler if you can. We&apos;ll get back to you
             quickly with a clear, no-obligation quote and honest advice.
           </p>
 

@@ -59,11 +59,11 @@ export default async function ReviewsPage() {
             <div>
               <p className="eyebrow">Reviews</p>
               <h1 className="mt-2 font-display text-4xl font-extrabold tracking-tight md:text-5xl">
-                What my customers say
+                What our customers say
               </h1>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
-                I&apos;m proud of the work I do for homeowners and landlords across Burgess Hill and
-                Mid Sussex. Here are some of the {count} reviews left on my Google profile.
+                We&apos;re proud of the work we do for homeowners and landlords across Burgess Hill and
+                Mid Sussex. Here are some of the {count} reviews left on our Google profile.
               </p>
               <div className="mt-6">
                 <Button href={GOOGLE_REVIEWS_URL}>
@@ -162,7 +162,7 @@ export default async function ReviewsPage() {
           {/* Leave a review */}
           <div className="mt-12 flex flex-col items-start gap-4 rounded-[var(--radius-lg)] border border-border-subtle bg-sunken p-6 sm:flex-row sm:items-center sm:justify-between md:p-8">
             <div>
-              <p className="font-display text-lg font-bold text-ink">Worked with me recently?</p>
+              <p className="font-display text-lg font-bold text-ink">Worked with us recently?</p>
               <p className="mt-1 text-muted">A quick Google review really helps a local business like mine.</p>
             </div>
             <Button href={GOOGLE_REVIEWS_URL} variant="secondary" className="shrink-0">

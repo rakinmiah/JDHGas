@@ -56,7 +56,7 @@ export const HELP_PAGES: HelpPage[] = [
       "Why your boiler keeps losing pressure, how to safely top it back up to 1 to 1.5 bar, and when a pressure drop means a leak that needs a Gas Safe engineer.",
     eyebrow: "Boiler help",
     h1: "Boiler losing pressure?",
-    lead: "A boiler that keeps dropping below 1 bar usually has a small leak somewhere in the system. Topping it up is safe to do yourself, and I'll show you how. But if you're topping up more than once a month or so, something is letting water out and it needs finding.",
+    lead: "A boiler that keeps dropping below 1 bar usually has a small leak somewhere in the system. Topping it up is safe to do yourself, and we'll show you how. But if you're topping up more than once a month or so, something is letting water out and it needs finding.",
     causes: [
       {
         heading: "What the pressure gauge is telling you",
@@ -114,7 +114,7 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         heading: "No heating and no hot water at all",
-        body: "If the boiler is dead or locked out, work through the checks below before assuming the worst. Power, gas, pressure and a frozen condensate pipe in winter cover most of it. If the boiler is on but locked out with a fault code, note the code down before you reset: it tells me a lot before I arrive.",
+        body: "If the boiler is dead or locked out, work through the checks below before assuming the worst. Power, gas, pressure and a frozen condensate pipe in winter cover most of it. If the boiler is on but locked out with a fault code, note the code down before you reset: it tells us a lot before we arrive.",
       },
     ],
     checksHeading: "Worth checking before you call",
@@ -122,8 +122,8 @@ export const HELP_PAGES: HelpPage[] = [
       "Power: is the boiler display on? Check the fused spur switch next to the boiler and your consumer unit for a tripped breaker.",
       "Gas: do the hob or other gas appliances work? If you're on a prepayment meter, check there's credit.",
       "Controls: check the room thermostat has battery and is turned up, and that the timer or programmer hasn't lost its schedule after a power cut.",
-      "Pressure: if the gauge is below about 0.5 bar, top it up to around 1.2 bar. My boiler losing pressure guide walks you through it.",
-      "In freezing weather: a frozen condensate pipe locks most modern boilers out. See my frozen condensate pipe guide, it's a two-minute fix.",
+      "Pressure: if the gauge is below about 0.5 bar, top it up to around 1.2 bar. Our boiler losing pressure guide walks you through it.",
+      "In freezing weather: a frozen condensate pipe locks most modern boilers out. See our frozen condensate pipe guide, it's a two-minute fix.",
       "One reset: if there's a fault code, reset the boiler once. If the code comes straight back, stop there and note it down.",
     ],
     stopAndCall: [
@@ -190,11 +190,11 @@ export const HELP_PAGES: HelpPage[] = [
     faqs: [
       {
         q: "Do I need a power flush or a chemical flush?",
-        a: "Depends how bad the sludge is and how the system is put together. A chemical clean sorts lighter cases. Heavier blockages need a power flush. I'll say which yours actually needs after a look, and fit a magnetic filter so you don't pay for this twice.",
+        a: "Depends how bad the sludge is and how the system is put together. A chemical clean sorts lighter cases. Heavier blockages need a power flush. We'll say which yours actually needs after a look, and fit a magnetic filter so you don't pay for this twice.",
       },
       {
         q: "How much does it cost to fix radiators cold at the bottom?",
-        a: "It varies with system size and how blocked things are, so I don't quote without seeing it. Message me a photo and a rough idea of your setup and I'll give you a straight price before any work.",
+        a: "It varies with system size and how blocked things are, so we don't quote without seeing it. Message us a photo and a rough idea of your setup and we'll give you a straight price before any work.",
       },
       {
         q: "Is sludge actually damaging or just annoying?",
@@ -233,7 +233,7 @@ export const HELP_PAGES: HelpPage[] = [
     checksHeading: "Safe things to check first",
     checks: [
       "Check the pressure gauge. Low pressure causes odd noises, and topping up to about 1.2 bar is a safe DIY job.",
-      "Bleed any gurgling radiators. My radiator guide covers it step by step.",
+      "Bleed any gurgling radiators. Our radiator guide covers it step by step.",
       "In freezing weather, look at the white plastic condensate pipe outside for ice. A frozen one causes gurgling and lockouts.",
       "Note when the noise happens: on startup, when hot water runs, or constantly. That detail helps the diagnosis more than you'd think.",
     ],
@@ -254,7 +254,7 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         q: "Will an annual service catch these noises early?",
-        a: "Usually, yes. Most noisy-boiler calls I attend would have been caught at a service before they got loud.",
+        a: "Usually, yes. Most noisy-boiler calls we attend would have been caught at a service before they got loud.",
       },
     ],
     whatsappText: "Hi Jamie, my boiler is making a strange noise. ",
@@ -267,7 +267,7 @@ export const HELP_PAGES: HelpPage[] = [
       "A leaking boiler wants attention the same day. What to switch off, what the leak usually is, and why you shouldn't run a boiler that's dripping.",
     eyebrow: "Boiler help",
     h1: "Boiler leaking water?",
-    lead: "Water where it shouldn't be is the one boiler problem I would ask you not to leave. Water and the electrics inside a boiler are a bad mix, and a small drip can be hiding a bigger fault. The good news: most leaks come down to replaceable parts rather than the end of the boiler.",
+    lead: "Water where it shouldn't be is the one boiler problem we would ask you not to leave. Water and the electrics inside a boiler are a bad mix, and a small drip can be hiding a bigger fault. The good news: most leaks come down to replaceable parts rather than the end of the boiler.",
     causes: [
       {
         heading: "Where boiler leaks come from",
@@ -283,8 +283,8 @@ export const HELP_PAGES: HelpPage[] = [
       "Check the pressure gauge. If it's well above 2.5 bar, the relief valve may be dumping the excess. Don't add more water.",
       "Switch the boiler off at its fused spur if water is dripping onto or near it.",
       "If the leak is strong, close the service valves on the pipes under the boiler if you can see them. Turn off the cold main if it keeps coming.",
-      "Put something down to protect the floor and take a photo of where it's coming from. A photo saves me guesswork and you money.",
-      "Message or call me with the photo. Leaks go to the top of my list.",
+      "Put something down to protect the floor and take a photo of where it's coming from. A photo saves us guesswork and you money.",
+      "Message or call us with the photo. Leaks go to the top of our list.",
     ],
     stopAndCall: [
       "Any leak from the boiler itself, even a slow drip, is a reason to call.",
@@ -303,7 +303,7 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         q: "Can I keep using the heating with a small drip?",
-        a: "I wouldn't. Water finds the electronics, and the fault behind the drip tends to grow. Switch off, send me a photo, and let's get it sorted properly.",
+        a: "We wouldn't. Water finds the electronics, and the fault behind the drip tends to grow. Switch off, send us a photo, and let's get it sorted properly.",
       },
     ],
     whatsappText: "Hi Jamie, my boiler is leaking water. ",
@@ -316,7 +316,7 @@ export const HELP_PAGES: HelpPage[] = [
       "Boiler locked out in freezing weather with a gurgle and a fault code? The outside condensate pipe is probably frozen. How to thaw it safely and stop it recurring.",
     eyebrow: "Winter help",
     h1: "Boiler stopped in cold weather? Check the condensate pipe",
-    lead: "Every cold snap, this is the fault I get called about most. Modern boilers drain a little acidic water through a plastic pipe, and where that pipe runs outside it can freeze solid. The boiler senses the blockage and shuts down to protect itself. The fix is usually a jug of warm water.",
+    lead: "Every cold snap, this is the fault we get called about most. Modern boilers drain a little acidic water through a plastic pipe, and where that pipe runs outside it can freeze solid. The boiler senses the blockage and shuts down to protect itself. The fix is usually a jug of warm water.",
     causes: [
       {
         heading: "How to know this is your problem",
@@ -327,9 +327,9 @@ export const HELP_PAGES: HelpPage[] = [
     checks: [
       "Boil the kettle, then let it sit a couple of minutes. You want warm to hot water, never boiling, which can crack the plastic.",
       "Pour it slowly along the outside pipe, concentrating on the end, any bends, and anywhere it looks frosted. A hot water bottle held on the pipe works too.",
-      "Never use a blowtorch or heat gun, and don't climb for a high pipe. If you can't reach it safely from the ground, leave it for me.",
+      "Never use a blowtorch or heat gun, and don't climb for a high pipe. If you can't reach it safely from the ground, leave it for us.",
       "Once thawed, reset the boiler. It should fire up normally.",
-      "If it refreezes the same week, the pipe needs insulating or rerouting. That's a small, permanent fix I can do.",
+      "If it refreezes the same week, the pipe needs insulating or rerouting. That's a small, permanent fix we can do.",
     ],
     stopAndCall: [
       "The boiler won't reset after thawing, or shows a different fault code.",
@@ -344,7 +344,7 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         q: "How do I stop the condensate pipe freezing again?",
-        a: "Foam pipe insulation on the outside run helps a lot, and increasing the pipe's fall or diameter, or rerouting it to an inside drain, sorts stubborn cases. I fit lagging in minutes on a service visit.",
+        a: "Foam pipe insulation on the outside run helps a lot, and increasing the pipe's fall or diameter, or rerouting it to an inside drain, sorts stubborn cases. We fit lagging in minutes on a service visit.",
       },
       {
         q: "My boiler locked out in the cold but the pipe isn't frozen. Now what?",
@@ -361,7 +361,7 @@ export const HELP_PAGES: HelpPage[] = [
       "What Vaillant fault codes F22, F23, F24, F27, F28, F29, F54 and F75 mean, which ones you can safely sort yourself, and when to call a Gas Safe engineer.",
     eyebrow: "Vaillant help",
     h1: "Vaillant fault codes explained",
-    lead: "I'm a Vaillant approved partner and I work on these boilers most weeks, so these are the codes I get called about most. A couple you can safely sort yourself in ten minutes. The rest mean the boiler needs a professional, and repeated resets won't change that.",
+    lead: "We're a Vaillant approved partner and we work on these boilers most weeks, so these are the codes we get called about most. A couple you can safely sort yourself in ten minutes. The rest mean the boiler needs a professional, and repeated resets won't change that.",
     causes: [
       {
         heading: "Before you do anything",
@@ -373,7 +373,7 @@ export const HELP_PAGES: HelpPage[] = [
       {
         code: "F22",
         meaning: "Low water pressure. The system has dropped below about 0.5 bar.",
-        advice: "Safe to sort yourself: top the system up to around 1.2 bar using the filling loop. My boiler losing pressure guide walks through it. If F22 keeps returning, there's a leak to find.",
+        advice: "Safe to sort yourself: top the system up to around 1.2 bar using the filling loop. Our boiler losing pressure guide walks through it. If F22 keeps returning, there's a leak to find.",
       },
       {
         code: "F23",
@@ -383,7 +383,7 @@ export const HELP_PAGES: HelpPage[] = [
       {
         code: "F24",
         meaning: "Temperature rising too fast, again usually circulation or a blockage.",
-        advice: "Same family as F23. Check the pressure is around 1.2 bar, then it's one for me.",
+        advice: "Same family as F23. Check the pressure is around 1.2 bar, then it's one for us.",
       },
       {
         code: "F27",
@@ -414,7 +414,7 @@ export const HELP_PAGES: HelpPage[] = [
     stopAndCall: [
       "Any code that comes back after one reset.",
       "F27, F54, or anything gas-related. These are never DIY.",
-      "Codes you don't see listed here: message me the code and I'll tell you what it means.",
+      "Codes you don't see listed here: message us the code and we'll tell you what it means.",
       "A boiler locking out repeatedly with no code at all.",
     ],
     faqs: [
@@ -424,11 +424,11 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         q: "Do you only work on Vaillant boilers?",
-        a: "No, I work on all the major makes including Worcester Bosch, Ideal and Baxi. Vaillant approved partner just means extra manufacturer training and backing on that brand.",
+        a: "No, we work on all the major makes including Worcester Bosch, Ideal and Baxi. Vaillant approved partner just means extra manufacturer training and backing on that brand.",
       },
       {
         q: "My Vaillant is under warranty. Should I still call you?",
-        a: "If it's in warranty, a manufacturer engineer may be your cheapest route and I'll tell you so. An annual service, which I can do, is usually what keeps that warranty valid in the first place.",
+        a: "If it's in warranty, a manufacturer engineer may be your cheapest route and we'll tell you so. An annual service, which we can do, is usually what keeps that warranty valid in the first place.",
       },
     ],
     whatsappText: "Hi Jamie, my Vaillant boiler is showing a fault code. ",

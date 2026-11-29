@@ -196,7 +196,7 @@ export const REVIEWS = [
 export const FAQS = [
   {
     q: "How much is a boiler service?",
-    a: "It depends on your boiler and what it needs, so just call or WhatsApp and I'll give you a clear price before booking. It's a full Gas Safe check, and the same goes for repairs or a gas safety certificate: a clear quote first.",
+    a: "It depends on your boiler and what it needs, so just call or WhatsApp and we'll give you a clear price before booking. It's a full Gas Safe check, and the same goes for repairs or a gas safety certificate: a clear quote first.",
   },
   {
     q: "Do I really need my boiler serviced every year?",
@@ -204,14 +204,14 @@ export const FAQS = [
   },
   {
     q: "What is a CP12 / landlord gas safety certificate?",
-    a: "A CP12 is the Landlord Gas Safety Certificate. By law, landlords must have every gas appliance, pipe and flue in a rented property checked every 12 months by a Gas Safe registered engineer. I provide CP12s across Mid Sussex, and homeowners can have a gas safety check too.",
+    a: "A CP12 is the Landlord Gas Safety Certificate. By law, landlords must have every gas appliance, pipe and flue in a rented property checked every 12 months by a Gas Safe registered engineer. We provide CP12s across Mid Sussex, and homeowners can have a gas safety check too.",
   },
   {
     q: "Which areas do you cover?",
-    a: "I'm based in Burgess Hill and cover Mid Sussex and down to the coast, including Haywards Heath, Hassocks, Cuckfield, Hove, Portslade and Lancing. Not sure if I reach you? Just ask.",
+    a: "We're based in Burgess Hill and cover Mid Sussex and down to the coast, including Haywards Heath, Hassocks, Cuckfield, Hove, Portslade and Lancing. Not sure if we reach you? Just ask.",
   },
   {
     q: "How do I book?",
-    a: `Call ${SITE.phoneDisplay}, WhatsApp, or send a quick message and I'll get back to you. I work Monday to Friday and will always confirm a time that suits you.`,
+    a: `Call ${SITE.phoneDisplay}, WhatsApp, or send a quick message and we'll get back to you. We work Monday to Friday and will always confirm a time that suits you.`,
   },
 ] as const;

@@ -199,7 +199,7 @@ export function SiteHeader() {
                 rel="noopener"
                 className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[var(--radius-pill)] bg-whatsapp px-5 text-base font-semibold text-white"
               >
-                <WhatsAppGlyph className="h-5 w-5" /> WhatsApp me
+                <WhatsAppGlyph className="h-5 w-5" /> WhatsApp us
               </a>
             </div>
           </div>

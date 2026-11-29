@@ -12,13 +12,13 @@ export default function PrivacyPolicy() {
   return (
     <LegalShell title="Privacy Policy" href="/privacy-policy" updated="18 November 2026">
       <p>
-        This privacy policy explains how <strong>JDH Gas Services</strong> (&ldquo;I&rdquo;, &ldquo;me&rdquo;, &ldquo;my&rdquo;)
+        This privacy policy explains how <strong>JDH Gas Services</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;)
         collects and uses your personal information when you use this website or get in touch. JDH
         Gas Services is a sole trader based in Burgess Hill, West Sussex.
       </p>
 
-      <h2>What information I collect</h2>
-      <p>When you submit an enquiry through this website, I collect the information you provide, which may include:</p>
+      <h2>What information we collect</h2>
+      <p>When you submit an enquiry through this website, we collect the information you provide, which may include:</p>
       <ul>
         <li>Your name</li>
         <li>Your phone number</li>
@@ -27,24 +27,24 @@ export default function PrivacyPolicy() {
         <li>The service you&apos;re interested in and any message or photo you choose to send</li>
       </ul>
 
-      <h2>How I use it</h2>
+      <h2>How we use it</h2>
       <p>
-        I use this information solely to respond to your enquiry, arrange and carry out work, and
-        keep a record of the jobs I&apos;ve done. I will not use your details for marketing without
-        your consent, and I will never sell your information to anyone.
+        We use this information solely to respond to your enquiry, arrange and carry out work, and
+        keep a record of the jobs we&apos;ve done. We will not use your details for marketing without
+        your consent, and we will never sell your information to anyone.
       </p>
 
       <h2>Lawful basis</h2>
       <p>
-        I process your information on the basis of your <strong>consent</strong> (which you give when
-        submitting the form) and my <strong>legitimate interest</strong> in responding to and
+        We process your information on the basis of your <strong>consent</strong> (which you give when
+        submitting the form) and our <strong>legitimate interest</strong> in responding to and
         carrying out the work you&apos;ve asked about.
       </p>
 
-      <h2>Who I share it with</h2>
+      <h2>Who we share it with</h2>
       <p>Your information is handled by a small number of trusted service providers that help run this website:</p>
       <ul>
-        <li><strong>Resend</strong>: delivers enquiry emails to me.</li>
+        <li><strong>Resend</strong>: delivers enquiry emails to us.</li>
         <li><strong>Vercel</strong>: hosts this website.</li>
         <li><strong>QuoteLion (GrowthLion, a trading name of Off The Tools Ltd)</strong>: runs the online booking calendar on the booking page (/book). If you book a boiler service there, the details you enter are collected and processed by them to arrange your visit.</li>
         <li><strong>CARTO and OpenStreetMap</strong>: supply the background images on our coverage maps. Your browser fetches them directly, so they receive your IP address, as any website you load does. They don&apos;t set cookies.</li>
@@ -52,18 +52,18 @@ export default function PrivacyPolicy() {
         <li><strong>Microsoft Clarity</strong>: provides anonymised heatmaps and session insights, only if you accept. It masks all text and form fields, so nothing you type is recorded, and it does not identify you.</li>
       </ul>
 
-      <h2>How long I keep it</h2>
+      <h2>How long we keep it</h2>
       <p>
-        I keep enquiry and job records only for as long as needed to provide my service and to meet
-        legal obligations (for example, gas safety records). You can ask me to delete your
+        We keep enquiry and job records only for as long as needed to provide our service and to meet
+        legal obligations (for example, gas safety records). You can ask us to delete your
         information at any time.
       </p>
 
       <h2>Your rights</h2>
       <p>
-        Under UK data protection law you have the right to access the information I hold about you,
-        ask me to correct or delete it, or object to how I use it. To exercise any of these rights,
-        contact me at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. If you&apos;re unhappy with how
+        Under UK data protection law you have the right to access the information we hold about you,
+        ask us to correct or delete it, or object to how we use it. To exercise any of these rights,
+        contact us at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. If you&apos;re unhappy with how
         your data has been handled, you can complain to the Information Commissioner&apos;s Office
         (ICO) at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.
       </p>

@@ -162,11 +162,11 @@ export function HomeEnquiryForm() {
         );
         setStep(firstStep);
       } else {
-        setFormError(json.error || "Something went wrong. Please call or WhatsApp me.");
+        setFormError(json.error || "Something went wrong. Please call or WhatsApp us.");
         setStatus("error");
       }
     } catch {
-      setFormError(`Something went wrong sending that. Please call me on ${SITE.phoneDisplay} or WhatsApp me.`);
+      setFormError(`Something went wrong sending that. Please call us on ${SITE.phoneDisplay} or WhatsApp us.`);
       setStatus("error");
     }
   }
@@ -177,7 +177,7 @@ export function HomeEnquiryForm() {
         <CheckCircle2 className="mx-auto h-12 w-12 text-whatsapp" aria-hidden />
         <h3 className="mt-4 font-display text-2xl font-bold">Thanks, your quote request is in.</h3>
         <p className="mx-auto mt-2 max-w-md text-muted">
-          I&apos;ll get back to you shortly with a price. Need me sooner? Call{" "}
+          We&apos;ll get back to you shortly with a price. Need us sooner? Call{" "}
           <a href={SITE.phoneHref} className="font-semibold text-primary">{SITE.phoneDisplay}</a>.
         </p>
       </div>
