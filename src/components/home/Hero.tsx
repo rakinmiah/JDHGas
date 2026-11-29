@@ -80,7 +80,7 @@ export async function Hero({
         }`}
       >
         Expert boiler servicing and repairs, plus heat pumps, central heating and landlord gas safety
-        certificates, across Burgess Hill, Haywards Heath and Mid Sussex. A Gas Safe registered gas
+        certificates, across Burgess Hill, Hassocks, Haywards Heath and Mid Sussex. A Gas Safe registered gas
         engineering business.
       </p>
 
