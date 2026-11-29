@@ -27,7 +27,7 @@ export const HOME_SERVICES: HomeService[] = [
     checks: ["Checked it's burning safely", "Gas pressure and controls tested", "A written record of the service"],
     href: "/services/boiler-servicing",
     action: { label: "Book a service online", href: BOOK_HREF },
-    img: { src: "/images/work/boiler-inspection-torch.jpg", pos: "60% 45%", alt: "Inspecting an opened boiler by torchlight, with the JDH Gas Services mat below" },
+    img: { src: "/images/home/worcester-black-kitchen.jpg", pos: "60% 35%", alt: "A black Worcester Bosch boiler on a kitchen wall" },
   },
   {
     slug: "boiler-repairs",
@@ -37,7 +37,7 @@ export const HOME_SERVICES: HomeService[] = [
     checks: ["No hot water or heating", "Losing pressure or leaking", "Fault codes and lock-outs"],
     href: "/services/boiler-repairs",
     action: { label: "Faults we fix", href: "/services/boiler-repairs" },
-    img: { src: "/images/work/bosch-rafters-service.jpg", pos: "60% 40%", alt: "Working on an opened boiler in an airing cupboard" },
+    img: { src: "/images/home/vaillant-controls.jpg", pos: "42% 58%", alt: "Adjusting the heating temperature on a Vaillant ecoTEC plus boiler display" },
   },
   {
     slug: "gas-safety-certificate",
@@ -47,7 +47,7 @@ export const HOME_SERVICES: HomeService[] = [
     checks: ["Appliances, pipework and flues checked", "Certificate sent digitally", "A copy for your tenants"],
     href: "/services/gas-safety-certificate",
     action: { label: "For landlords", href: "/services/gas-safety-certificate" },
-    img: null,
+    img: { src: "/images/home/vaillant-living-room.jpg", pos: "70% 45%", alt: "A wall-hung Vaillant boiler in a living room" },
   },
   {
     slug: "boiler-strip-down-service",
