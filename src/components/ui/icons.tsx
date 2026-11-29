@@ -35,3 +35,12 @@ export function InstagramGlyph({ className }: { className?: string }) {
     </svg>
   );
 }
+
+/** Trustpilot-green star mark, used beside the Trustpilot name and score. */
+export function TrustpilotStar({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" aria-hidden>
+      <path fill="#00B67A" d="m12 2 2.94 6.96 7.52.62-5.71 4.94 1.73 7.36L12 17.98l-6.48 3.9 1.73-7.36L1.54 9.58l7.52-.62L12 2Z" />
+    </svg>
+  );
+}

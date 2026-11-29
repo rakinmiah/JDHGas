@@ -1,4 +1,16 @@
 /** Public Google reviews listing for JDH Gas — shown wherever reviews appear. */
+/**
+ * Trustpilot profile (claimed Oct 2026). Figures read from the public profile
+ * on 29 Nov 2026; update them by hand when the score or count changes, or swap
+ * for Trustpilot's official TrustBox widget once the business unit ID is known.
+ */
+export const TRUSTPILOT = {
+  url: "https://uk.trustpilot.com/review/jdhgas.co.uk",
+  score: "4.5",
+  label: "Excellent",
+  count: 16,
+} as const;
+
 export const GOOGLE_REVIEWS_URL =
   "https://www.google.com/search?q=JDH+Gas+Services+Burgess+Hill+reviews";
 

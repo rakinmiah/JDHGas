@@ -2,7 +2,8 @@
 
 import { useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight, Star } from "lucide-react";
-import { GoogleG } from "@/components/ui/icons";
+import { GoogleG, TrustpilotStar } from "@/components/ui/icons";
+import { TRUSTPILOT } from "@/lib/reviews";
 
 type R = { name: string; text: string; photo: string };
 
@@ -67,6 +68,18 @@ export function ReviewRow({
             <span className="inline-flex items-center gap-1 text-sm font-semibold underline underline-offset-4">
               Read them all <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
             </span>
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          <a
+            href={TRUSTPILOT.url}
+            target="_blank"
+            rel="noopener"
+            className="group inline-flex flex-wrap items-center gap-x-3 gap-y-1 border-white/15 text-white sm:border-l sm:pl-6"
+          >
+            <TrustpilotStar className="h-5 w-5" />
+            <span className="font-display text-2xl font-extrabold tracking-[-0.03em]">{TRUSTPILOT.score}</span>
+            <span className="text-sm font-semibold text-[#00B67A]">{TRUSTPILOT.label}</span>
+            <span className="text-sm text-navy-muted">{TRUSTPILOT.count} Trustpilot reviews</span>
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
           {/* Arrows only when there are more cards than fit; with four cards and

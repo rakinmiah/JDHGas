@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { Star, ArrowRight, Quote, ShieldCheck, MapPin, BadgeCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { GoogleG } from "@/components/ui/icons";
+import { GoogleG, TrustpilotStar } from "@/components/ui/icons";
 import { Button } from "@/components/ui/Button";
 import { GoogleReviewsLink } from "@/components/ui/GoogleReviewsLink";
 import { Reveal } from "@/components/ui/Reveal";
 import { CtaBand } from "@/components/home/CtaBand";
 import { REVIEWS, SITE } from "@/lib/site";
-import { GOOGLE_REVIEWS_URL } from "@/lib/reviews";
+import { GOOGLE_REVIEWS_URL, TRUSTPILOT } from "@/lib/reviews";
 import { getGoogleReviews } from "@/lib/google-reviews";
 
 export const metadata: Metadata = {
@@ -89,6 +89,27 @@ export default async function ReviewsPage() {
                 </p>
               </div>
             </div>
+            <a
+              href={TRUSTPILOT.url}
+              target="_blank"
+              rel="noopener"
+              className="group mt-4 flex items-center justify-between gap-4 rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-5 shadow-[var(--shadow-sm)] transition-shadow hover:shadow-[var(--shadow-md)]"
+            >
+              <span className="flex items-center gap-3">
+                <TrustpilotStar className="h-8 w-8 shrink-0" />
+                <span className="leading-tight">
+                  <span className="block font-display text-sm font-bold text-ink">Trustpilot</span>
+                  <span className="text-sm text-muted">
+                    <span className="font-semibold text-[#00865A]">{TRUSTPILOT.label}</span> · {TRUSTPILOT.count} reviews
+                  </span>
+                </span>
+              </span>
+              <span className="flex items-center gap-2">
+                <span className="font-display text-3xl font-extrabold leading-none text-ink">{TRUSTPILOT.score}</span>
+                <ArrowRight className="h-5 w-5 text-primary transition-transform group-hover:translate-x-0.5" aria-hidden />
+              </span>
+              <span className="sr-only"> Read our Trustpilot reviews (opens in a new tab)</span>
+            </a>
           </div>
 
           {/* trust strip */}
