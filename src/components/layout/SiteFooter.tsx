@@ -85,6 +85,9 @@ export function SiteFooter() {
                 <a href={SITE.instagram} target="_blank" rel="noopener" className="text-white/85 hover:text-white hover:underline hover:underline-offset-4">
                   Instagram<span className="sr-only"> (opens in a new tab)</span>
                 </a>
+                <a href={SITE.facebook} target="_blank" rel="noopener" className="text-white/85 hover:text-white hover:underline hover:underline-offset-4">
+                  Facebook<span className="sr-only"> (opens in a new tab)</span>
+                </a>
               </li>
             </ul>
           </div>

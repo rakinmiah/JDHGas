@@ -14,6 +14,7 @@ export const SITE = {
   email: "info@jdhgas.co.uk",
   gasSafe: "977838",
   instagram: "https://www.instagram.com/jdhgasservices/",
+  facebook: "https://www.facebook.com/JDHGasServices/",
   locality: "Burgess Hill",
   region: "West Sussex",
   postcodeArea: "RH15",
