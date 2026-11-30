@@ -5,7 +5,7 @@ const MAKES: Make[] = [
   { name: "Vaillant", src: "/brands/vaillant.svg", h: "h-[34px]" },
   { name: "Ideal Heating", src: "/brands/ideal.svg", h: "h-8" },
   { name: "Baxi", src: "/brands/baxi.svg", h: "h-6" },
-  { name: "Bosch", src: "/brands/bosch.svg", h: "h-6" },
+  { name: "Glow-worm", src: "/brands/glowworm.png", h: "h-5" },
 ];
 
 /**

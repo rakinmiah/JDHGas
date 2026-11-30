@@ -8,7 +8,7 @@ const LOGOS: Logo[] = [
   { name: "Vaillant", src: "/brands/vaillant.svg", h: "h-10 md:h-11", ratio: 35 / 48, hLight: "h-11 md:h-[3.25rem]" },
   { name: "Ideal Heating", src: "/brands/ideal.svg", h: "h-9 md:h-10", ratio: 204.1 / 107.3 },
   { name: "Baxi", src: "/brands/baxi.svg", h: "h-6 md:h-7", ratio: 300 / 100 },
-  { name: "Bosch", src: "/brands/bosch.svg", h: "h-6 md:h-7", ratio: 433 / 97 },
+  { name: "Glow-worm", src: "/brands/glowworm.png", h: "h-[1.35rem] md:h-[1.6rem]", ratio: 1558 / 258 },
 ];
 
 /**
@@ -104,7 +104,7 @@ const SMALL_H: Record<string, string> = {
   Vaillant: "h-8",
   "Ideal Heating": "h-7",
   Baxi: "h-[1.15rem]",
-  Bosch: "h-[1.15rem]",
+  "Glow-worm": "h-[1rem]",
 };
 
 export function BrandMarks({

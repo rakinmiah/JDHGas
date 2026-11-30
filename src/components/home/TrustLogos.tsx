@@ -11,7 +11,7 @@ const MAKES = [
   { name: "Worcester Bosch", src: "/brands/worcester.png", h: "h-7" },
   { name: "Ideal Heating", src: "/brands/ideal.svg", h: "h-8" },
   { name: "Baxi", src: "/brands/baxi.svg", h: "h-6" },
-  { name: "Bosch", src: "/brands/bosch.svg", h: "h-6" },
+  { name: "Glow-worm", src: "/brands/glowworm.png", h: "h-5" },
 ];
 
 export function TrustLogos() {
