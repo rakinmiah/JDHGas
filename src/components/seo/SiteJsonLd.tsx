@@ -1,5 +1,8 @@
 import { SITE } from "@/lib/site";
 import { getGoogleReviews } from "@/lib/google-reviews";
+import { LOCAL_TOWNS } from "@/lib/local-pages";
+import { HOME_SERVICES } from "@/lib/home-services";
+import { TRUSTPILOT } from "@/lib/reviews";
 
 export async function SiteJsonLd() {
   const { rating, count } = await getGoogleReviews();
@@ -14,15 +17,21 @@ export async function SiteJsonLd() {
     telephone: SITE.phoneHref.replace("tel:", ""),
     email: SITE.email,
     priceRange: "££",
+    // Every town with a live page, plus home and the wider area, so AI
+    // answers and Google read the same coverage the site shows (30 Nov 2026).
     areaServed: [
-      "Burgess Hill",
-      "Haywards Heath",
-      "Hassocks",
-      "Cuckfield",
-      "Hove",
-      "Portslade",
-      "Lancing",
-    ].map((name) => ({ "@type": "City", name })),
+      ...["Burgess Hill", ...LOCAL_TOWNS.map((t) => t.name)].map((name) => ({ "@type": "City", name })),
+      { "@type": "AdministrativeArea", name: "Mid Sussex" },
+    ],
+    // What we do, without prices (Jamie quotes on enquiry).
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Gas and heating services",
+      itemListElement: HOME_SERVICES.map((s) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: s.name, description: s.line, url: `${SITE.url}${s.href}` },
+      })),
+    },
     address: {
       "@type": "PostalAddress",
       addressLocality: "Burgess Hill",
@@ -53,7 +62,7 @@ export async function SiteJsonLd() {
         identifier: SITE.gasSafe,
       },
     },
-    sameAs: [SITE.instagram],
+    sameAs: [SITE.instagram, TRUSTPILOT.url],
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: rating,
