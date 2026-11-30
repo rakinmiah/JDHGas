@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { Star, ArrowRight, Quote, ShieldCheck, MapPin, BadgeCheck, Clock, Sparkles, MessageCircle, Search } from "lucide-react";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { GoogleG, TrustpilotStar } from "@/components/ui/icons";
@@ -30,11 +31,13 @@ function Stars({ size = "h-4 w-4", className = "" }: { size?: string; className?
   );
 }
 
-function Avatar({ initial, color }: { initial: string; color: string }) {
+/** Initials in brand navy (white on the navy featured card) for a consistent look. */
+function Avatar({ initial, inverse = false }: { initial: string; color?: string; inverse?: boolean }) {
   return (
     <span
-      style={{ backgroundColor: color }}
-      className="grid h-10 w-10 shrink-0 place-items-center rounded-full font-display text-sm font-bold text-white"
+      className={`grid h-10 w-10 shrink-0 place-items-center rounded-full font-display text-sm font-bold ${
+        inverse ? "bg-white text-ink" : "bg-ink text-white"
+      }`}
       aria-hidden
     >
       {initial}
@@ -61,6 +64,14 @@ const THEMES = [
 
 /** Towns with customer-confirmed reviews on their page (see local-pages.ts). */
 const REVIEWED_TOWNS = LOCAL_TOWNS.filter((t) => (t.reviews?.length ?? 0) > 0);
+
+/** Jamie's own job photos (no locations claimed). */
+const JOBS = [
+  { src: "/images/work/area-bosch-open-service.jpg", pos: "50% 60%", caption: "Bosch boiler, opened up for a full service", alt: "A Bosch boiler opened up for a service by JDH Gas Services, with the JDH work mat below" },
+  { src: "/images/work/area-ideal-logic-cupboard.jpg", pos: "50% 55%", caption: "Ideal Logic combi, serviced and tidy", alt: "A serviced Ideal Logic boiler in a kitchen cupboard, with the JDH work mat below" },
+  { src: "/images/work/area-worcester-kitchen-cupboard.jpg", pos: "50% 50%", caption: "Worcester boiler, checked and tested", alt: "A Worcester boiler in a kitchen cupboard, with the JDH work mat on the worktop" },
+  { src: "/images/work/area-glowworm-kitchen.jpg", pos: "50% 55%", caption: "Glow-worm boiler, service complete", alt: "A Glow-worm boiler on a tiled kitchen wall, with the JDH work mat on the worktop" },
+];
 
 export default async function ReviewsPage() {
   const { rating, count } = await getGoogleReviews();
@@ -145,16 +156,22 @@ export default async function ReviewsPage() {
           <h2 id="themes-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
             What customers mention most
           </h2>
-          <div className="mt-10 grid gap-px overflow-hidden rounded-[var(--radius-lg)] border border-border-subtle bg-border-subtle sm:grid-cols-2 lg:grid-cols-4">
-            {THEMES.map((t, i) => (
-              <Reveal key={t.title} delay={i * 0.05} as="figure" className="flex flex-col bg-surface p-7">
-                <t.icon className="h-6 w-6 text-action-text" aria-hidden />
-                <p className="mt-5 font-display text-xl font-bold text-ink">{t.title}</p>
-                <blockquote className="mt-3 leading-relaxed text-muted">&ldquo;&hellip;{t.quote}&hellip;&rdquo;</blockquote>
-                <figcaption className="mt-auto pt-5 text-sm font-semibold text-ink">{t.name}</figcaption>
-              </Reveal>
+          {/* Swipe row on phones; joined grid from sm up */}
+          <ul className="relative -mx-5 mt-10 flex snap-x snap-mandatory scroll-px-5 gap-3 overflow-x-auto px-5 pb-3 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-px sm:overflow-hidden sm:rounded-[var(--radius-lg)] sm:border sm:border-border-subtle sm:bg-border-subtle sm:px-0 sm:pb-0 lg:grid-cols-4">
+            {THEMES.map((t) => (
+              <li
+                key={t.title}
+                className="flex w-[78%] shrink-0 snap-start flex-col rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-7 sm:w-auto sm:rounded-none sm:border-0"
+              >
+                <figure className="flex h-full flex-col">
+                  <t.icon className="h-6 w-6 text-action-text" aria-hidden />
+                  <p className="mt-5 font-display text-xl font-bold text-ink">{t.title}</p>
+                  <blockquote className="mt-3 leading-relaxed text-muted">&ldquo;&hellip;{t.quote}&hellip;&rdquo;</blockquote>
+                  <figcaption className="mt-auto pt-5 text-sm font-semibold text-ink">{t.name}</figcaption>
+                </figure>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
@@ -173,7 +190,7 @@ export default async function ReviewsPage() {
               &ldquo;{featured.text}&rdquo;
             </blockquote>
             <figcaption className="mt-6 flex items-center gap-3">
-              <Avatar initial={featured.initial} color={featured.color} />
+              <Avatar initial={featured.initial} inverse />
               <span>
                 <span className="block text-sm font-semibold text-inverse">{featured.name}</span>
                 <span className="flex items-center gap-1.5 text-xs text-inverse/65">
@@ -201,7 +218,7 @@ export default async function ReviewsPage() {
                   <span className="sr-only">Rated 5 out of 5.</span>
                   <blockquote className="mt-5 text-[1.0625rem] leading-relaxed text-text">&ldquo;{r.text}&rdquo;</blockquote>
                   <figcaption className="mt-5 flex items-center gap-3">
-                    <Avatar initial={r.initial} color={r.color} />
+                    <Avatar initial={r.initial} />
                     <span>
                       <span className="block text-sm font-semibold text-ink">{r.name}</span>
                       <span className="flex items-center gap-1.5 text-xs text-muted">
@@ -224,8 +241,38 @@ export default async function ReviewsPage() {
         </div>
       </section>
 
+      {/* Recent jobs: Jamie's own photos (mats show the 01444 number) */}
+      <section className="section bg-surface" aria-labelledby="jobs-h">
+        <div className="container-page">
+          <p className="eyebrow">Our work</p>
+          <h2 id="jobs-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">Recent jobs</h2>
+          <p className="mt-2 max-w-xl text-muted">
+            Serviced, tested and left tidy. Every one of these is our own work, not a stock photo.
+          </p>
+          <ul className="relative -mx-5 mt-8 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-3 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4">
+            {JOBS.map((j) => (
+              <li key={j.src} className="w-[78%] shrink-0 snap-start sm:w-auto">
+                <figure>
+                  <div className="relative aspect-[4/5] overflow-hidden rounded-[var(--radius-lg)] bg-sunken">
+                    <Image
+                      src={j.src}
+                      alt={j.alt}
+                      fill
+                      sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 78vw"
+                      className="object-cover"
+                      style={{ objectPosition: j.pos }}
+                    />
+                  </div>
+                  <figcaption className="mt-3 text-sm font-semibold text-ink">{j.caption}</figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* Reviews by area */}
-      <section className="section bg-surface" aria-labelledby="areas-reviews-h">
+      <section className="section bg-sunken" aria-labelledby="areas-reviews-h">
         <div className="container-page">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
