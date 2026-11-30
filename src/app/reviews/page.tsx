@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Star, ArrowRight, Quote, ShieldCheck, MapPin, BadgeCheck } from "lucide-react";
+import Link from "next/link";
+import { Star, ArrowRight, Quote, ShieldCheck, MapPin, BadgeCheck, Clock, Sparkles, MessageCircle, Search } from "lucide-react";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { GoogleG, TrustpilotStar } from "@/components/ui/icons";
 import { Button } from "@/components/ui/Button";
@@ -8,6 +9,8 @@ import { Reveal } from "@/components/ui/Reveal";
 import { CtaBand } from "@/components/home/CtaBand";
 import { REVIEWS, SITE } from "@/lib/site";
 import { GOOGLE_REVIEWS_URL, TRUSTPILOT } from "@/lib/reviews";
+import { LOCAL_TOWNS } from "@/lib/local-pages";
+import { BOOK_HREF } from "@/lib/booking";
 import { getGoogleReviews } from "@/lib/google-reviews";
 
 export const metadata: Metadata = {
@@ -45,6 +48,20 @@ const TRUST = [
   { icon: MapPin, text: "Burgess Hill & Mid Sussex" },
 ];
 
+/**
+ * What customers mention most. Each quote is an exact phrase from that
+ * customer's Google review in REVIEWS (site.ts): never reword them.
+ */
+const THEMES = [
+  { icon: Clock, title: "On time", quote: "on time, super polite with real professionalism", name: "Josh Cuthbert" },
+  { icon: Sparkles, title: "Clean and tidy", quote: "even left everything clean and tidy afterwards", name: "Max" },
+  { icon: MessageCircle, title: "Explains everything", quote: "He carefully explained everything", name: "Eros Negri" },
+  { icon: Search, title: "Thorough", quote: "He also spotted another issue that hadn't been noticed by other engineers", name: "Mortimer Mouse" },
+];
+
+/** Towns with customer-confirmed reviews on their page (see local-pages.ts). */
+const REVIEWED_TOWNS = LOCAL_TOWNS.filter((t) => (t.reviews?.length ?? 0) > 0);
+
 export default async function ReviewsPage() {
   const { rating, count } = await getGoogleReviews();
   const [featured, ...rest] = REVIEWS;
@@ -65,51 +82,55 @@ export default async function ReviewsPage() {
                 We&apos;re proud of the work we do for homeowners and landlords across Burgess Hill and
                 Mid Sussex. Here are some of the {count} reviews left on our Google profile.
               </p>
-              <div className="mt-6">
-                <Button href={GOOGLE_REVIEWS_URL}>
-                  Read all on Google <ArrowRight className="h-5 w-5" aria-hidden />
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Button href={BOOK_HREF}>
+                  Book a boiler service <ArrowRight className="h-5 w-5" aria-hidden />
+                </Button>
+                <Button href={GOOGLE_REVIEWS_URL} variant="secondary">
+                  Read all on Google
                 </Button>
               </div>
             </div>
 
-            <div className="relative overflow-hidden rounded-[var(--radius-lg)] bg-ink p-8 text-inverse shadow-[var(--shadow-md)]">
+            {/* One rating panel: Google first, Trustpilot underneath */}
+            <div className="relative overflow-hidden rounded-[var(--radius-lg)] bg-ink text-inverse shadow-[var(--shadow-md)]">
               <div
                 aria-hidden
                 className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-primary/25 blur-3xl"
               />
-              <div className="relative flex flex-col items-center text-center">
-                <span className="inline-flex items-center gap-2 rounded-[var(--radius-pill)] bg-white/10 px-3 py-1.5">
+              <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener" className="relative block p-7 text-inverse">
+                <span className="flex items-center gap-2">
                   <GoogleG className="h-5 w-5" />
-                  <span className="font-display text-sm font-bold text-inverse">Google Reviews</span>
+                  <span className="font-display text-sm font-bold">Google reviews</span>
                 </span>
-                <p className="mt-5 font-display text-6xl font-extrabold leading-none text-inverse">{rating}</p>
-                <Stars size="h-6 w-6" className="mt-4 justify-center" />
-                <p className="mt-4 text-inverse/80">
-                  Based on <span className="font-semibold text-inverse">{count} reviews</span>
-                </p>
-              </div>
-            </div>
-            <a
-              href={TRUSTPILOT.url}
-              target="_blank"
-              rel="noopener"
-              className="group mt-4 flex items-center justify-between gap-4 rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-5 shadow-[var(--shadow-sm)] transition-shadow hover:shadow-[var(--shadow-md)]"
-            >
-              <span className="flex items-center gap-3">
-                <TrustpilotStar className="h-8 w-8 shrink-0" />
-                <span className="leading-tight">
-                  <span className="block font-display text-sm font-bold text-ink">Trustpilot</span>
-                  <span className="text-sm text-muted">
-                    <span className="font-semibold text-[#00865A]">{TRUSTPILOT.label}</span> · {TRUSTPILOT.count} reviews
+                <span className="mt-4 flex items-end gap-4">
+                  <span className="font-display text-6xl font-extrabold leading-none">{rating}</span>
+                  <span className="pb-1">
+                    <Stars size="h-5 w-5" />
+                    <span className="mt-1.5 block text-sm text-inverse/80">
+                      Based on <span className="font-semibold text-inverse">{count} reviews</span>
+                    </span>
                   </span>
                 </span>
-              </span>
-              <span className="flex items-center gap-2">
-                <span className="font-display text-3xl font-extrabold leading-none text-ink">{TRUSTPILOT.score}</span>
-                <ArrowRight className="h-5 w-5 text-primary transition-transform group-hover:translate-x-0.5" aria-hidden />
-              </span>
-              <span className="sr-only"> Read our Trustpilot reviews (opens in a new tab)</span>
-            </a>
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+              <a
+                href={TRUSTPILOT.url}
+                target="_blank"
+                rel="noopener"
+                className="group relative flex items-center justify-between gap-4 border-t border-white/10 px-7 py-5 text-inverse transition-colors hover:bg-white/5"
+              >
+                <span className="flex items-center gap-3">
+                  <TrustpilotStar className="h-6 w-6 shrink-0" />
+                  <span className="text-sm">
+                    <span className="font-semibold text-[#00B67A]">{TRUSTPILOT.label}</span> on Trustpilot
+                    <span className="text-inverse/70"> · {TRUSTPILOT.score} from {TRUSTPILOT.count} reviews</span>
+                  </span>
+                </span>
+                <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
           </div>
 
           {/* trust strip */}
@@ -124,13 +145,42 @@ export default async function ReviewsPage() {
         </div>
       </section>
 
+      {/* What customers mention most */}
+      <section className="section bg-surface" aria-labelledby="themes-h">
+        <div className="container-page">
+          <p className="eyebrow">In their words</p>
+          <h2 id="themes-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
+            What customers mention most
+          </h2>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {THEMES.map((t, i) => (
+              <Reveal
+                key={t.title}
+                delay={i * 0.05}
+                as="figure"
+                className="flex flex-col rounded-[var(--radius-lg)] border border-border-subtle bg-sunken p-6"
+              >
+                <span className="grid h-11 w-11 place-items-center rounded-full bg-primary/10 text-primary">
+                  <t.icon className="h-5 w-5" aria-hidden />
+                </span>
+                <p className="mt-4 font-display text-lg font-bold text-ink">{t.title}</p>
+                <blockquote className="mt-2 leading-relaxed text-text">&ldquo;&hellip;{t.quote}&hellip;&rdquo;</blockquote>
+                <figcaption className="mt-auto pt-4 text-xs font-semibold uppercase tracking-[0.12em] text-muted">
+                  {t.name} · Google review
+                </figcaption>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Featured review + masonry */}
-      <section className="section bg-surface">
+      <section className="section bg-sunken">
         <div className="container-page">
           {/* Featured */}
           <Reveal
             as="figure"
-            className="relative overflow-hidden rounded-[var(--radius-lg)] border border-border-subtle bg-sunken p-8 md:p-10"
+            className="relative overflow-hidden rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-8 md:p-10"
           >
             <Quote className="absolute right-6 top-6 h-12 w-12 text-primary/15" aria-hidden />
             <Stars size="h-5 w-5" />
@@ -180,20 +230,58 @@ export default async function ReviewsPage() {
             ))}
           </div>
 
-          {/* Leave a review */}
-          <div className="mt-12 flex flex-col items-start gap-4 rounded-[var(--radius-lg)] border border-border-subtle bg-sunken p-6 sm:flex-row sm:items-center sm:justify-between md:p-8">
-            <div>
-              <p className="font-display text-lg font-bold text-ink">Worked with us recently?</p>
-              <p className="mt-1 text-muted">A quick Google review really helps a local business like ours.</p>
-            </div>
-            <Button href={GOOGLE_REVIEWS_URL} variant="secondary" className="shrink-0">
-              Leave a review <ArrowRight className="h-5 w-5" aria-hidden />
-            </Button>
-          </div>
+          <p className="mt-10 text-center text-sm text-muted">
+            Worked with us recently?{" "}
+            <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener" className="font-semibold text-primary underline underline-offset-4">
+              Leave us a Google review
+            </a>
+            <span className="sr-only"> (opens in a new tab)</span>
+          </p>
         </div>
       </section>
 
-      <CtaBand />
+      {/* Reviews by area */}
+      <section className="section bg-surface" aria-labelledby="areas-reviews-h">
+        <div className="container-page">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="eyebrow">Near you</p>
+              <h2 id="areas-reviews-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
+                Reviews from your area
+              </h2>
+              <p className="mt-2 max-w-xl text-muted">
+                Customers across Mid Sussex and the coast. Pick your town to read reviews from your neighbours.
+              </p>
+            </div>
+            <Link href="/areas" className="inline-flex items-center gap-1 text-sm font-semibold text-primary underline underline-offset-4">
+              All areas we cover <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {REVIEWED_TOWNS.map((t) => (
+              <li key={t.slug}>
+                <Link
+                  href={`/${t.slug}#local-reviews-h`}
+                  className="group flex items-center justify-between gap-3 rounded-[var(--radius-lg)] border border-border-subtle bg-surface px-5 py-4 shadow-[var(--shadow-sm)] transition-[border-color,box-shadow] hover:border-primary hover:shadow-[var(--shadow-md)]"
+                >
+                  <span className="flex items-center gap-3">
+                    <MapPin className="h-5 w-5 shrink-0 text-primary" aria-hidden />
+                    <span>
+                      <span className="block font-semibold text-ink">{t.name}</span>
+                      <span className="text-xs text-muted">
+                        {t.reviews!.length} {t.reviews!.length === 1 ? "review" : "reviews"}
+                      </span>
+                    </span>
+                  </span>
+                  <ArrowRight className="h-4 w-4 text-primary transition-transform group-hover:translate-x-0.5" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <CtaBand showBook />
     </>
   );
 }

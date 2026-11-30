@@ -1,8 +1,9 @@
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { SITE } from "@/lib/site";
+import { BOOK_HREF } from "@/lib/booking";
 
-export function CtaBand() {
+export function CtaBand({ showBook = false }: { showBook?: boolean } = {}) {
   return (
     <section className="bg-ink text-inverse" aria-labelledby="cta-h">
       <div className="container-page py-16 text-center md:py-20">
@@ -14,6 +15,7 @@ export function CtaBand() {
           price.
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
+          {showBook && <Button href={BOOK_HREF}>Book a boiler service online</Button>}
           <Button href={SITE.phoneHref} aria-label={`Call JDH Gas on ${SITE.phoneDisplay}`}>
             <Phone className="h-5 w-5" aria-hidden /> Call {SITE.phoneDisplay}
           </Button>
