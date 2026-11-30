@@ -30,7 +30,7 @@ export async function WhyJdh() {
     {
       icon: BadgeCheck,
       title: "Every major boiler make",
-      text: "Vaillant, Worcester Bosch, Ideal, Baxi and Bosch, serviced and repaired.",
+      text: "Vaillant, Worcester Bosch, Ideal, Baxi and Glow-worm, serviced and repaired.",
     },
     {
       icon: Star,

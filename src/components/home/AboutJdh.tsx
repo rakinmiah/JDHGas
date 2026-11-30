@@ -32,7 +32,7 @@ async function facts(): Promise<Fact[]> {
   return [
     { title: "Gas Safe registered", line: `Registration ${SITE.gasSafe}. Check it on the register`, href: SITE.registerUrl, external: true },
     { title: `Rated ${rating} on Google`, line: `From ${count} customer reviews`, href: "/reviews" },
-    { title: "Every major boiler make", line: "Worcester Bosch, Vaillant, Ideal, Baxi and Bosch" },
+    { title: "Every major boiler make", line: "Worcester Bosch, Vaillant, Ideal, Baxi and Glow-worm" },
   ];
 }
 
@@ -193,7 +193,7 @@ export async function AboutDeveloped() {
   // opens with it.
   const creds: { kind: "gas" | "vaillant" | "quote" | "local"; title: string; line: string; href?: string; external?: boolean }[] = [
     { kind: "gas", title: "Gas Safe registered", line: `Registration ${SITE.gasSafe}. Check it on the register`, href: SITE.registerUrl, external: true },
-    { kind: "vaillant", title: "Every major boiler make", line: "Vaillant, Worcester Bosch, Ideal, Baxi and Bosch" },
+    { kind: "vaillant", title: "Every major boiler make", line: "Vaillant, Worcester Bosch, Ideal, Baxi and Glow-worm" },
     { kind: "quote", title: "Clear prices", line: "A clear quote before any extra work" },
     { kind: "local", title: `Based in ${SITE.locality}`, line: "Covering Mid Sussex and down to the coast" },
   ];

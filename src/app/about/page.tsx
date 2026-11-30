@@ -228,7 +228,7 @@ export default function AboutPage() {
             </span>
             <h3 className="mt-4 font-display text-lg font-semibold">Vaillant and every major make</h3>
             <p className="mt-2 leading-relaxed text-muted">
-              We work on Vaillant boilers most weeks, alongside Worcester Bosch, Ideal, Baxi and Bosch,
+              We work on Vaillant boilers most weeks, alongside Worcester Bosch, Ideal, Baxi and Glow-worm,
               so whatever is on your wall, it gets looked after properly.
             </p>
           </div>
