@@ -11,6 +11,9 @@ export const TRUSTPILOT = {
   count: 16,
 } as const;
 
+/** Where to send customers to leave a review (ReviewLion, from GrowthLion). */
+export const LEAVE_REVIEW_URL = "https://reviewlion.co.uk/review/jdhgasservices";
+
 export const GOOGLE_REVIEWS_URL =
   "https://www.google.com/search?q=JDH+Gas+Services+Burgess+Hill+reviews";
 

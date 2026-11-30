@@ -8,7 +8,7 @@ import { GoogleReviewsLink } from "@/components/ui/GoogleReviewsLink";
 import { Reveal } from "@/components/ui/Reveal";
 import { CtaBand } from "@/components/home/CtaBand";
 import { REVIEWS, SITE } from "@/lib/site";
-import { GOOGLE_REVIEWS_URL, TRUSTPILOT } from "@/lib/reviews";
+import { GOOGLE_REVIEWS_URL, LEAVE_REVIEW_URL, TRUSTPILOT } from "@/lib/reviews";
 import { LOCAL_TOWNS } from "@/lib/local-pages";
 import { BOOK_HREF } from "@/lib/booking";
 import { getGoogleReviews } from "@/lib/google-reviews";
@@ -232,8 +232,8 @@ export default async function ReviewsPage() {
 
           <p className="mt-10 text-center text-sm text-muted">
             Worked with us recently?{" "}
-            <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener" className="font-semibold text-primary underline underline-offset-4">
-              Leave us a Google review
+            <a href={LEAVE_REVIEW_URL} target="_blank" rel="noopener" className="font-semibold text-primary underline underline-offset-4">
+              Leave us a review
             </a>
             <span className="sr-only"> (opens in a new tab)</span>
           </p>
