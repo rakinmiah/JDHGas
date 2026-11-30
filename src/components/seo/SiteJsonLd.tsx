@@ -62,7 +62,7 @@ export async function SiteJsonLd() {
         identifier: SITE.gasSafe,
       },
     },
-    sameAs: [SITE.instagram, TRUSTPILOT.url],
+    sameAs: [SITE.instagram, SITE.facebook, TRUSTPILOT.url],
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: rating,
