@@ -68,49 +68,41 @@ export default async function ReviewsPage() {
 
   return (
     <>
-      {/* Hero — copy + ink rating panel */}
-      <section className="border-b border-border-subtle bg-sunken">
-        <div className="container-page py-10 md:py-14">
-          <Breadcrumbs items={[{ label: "Reviews", href: "/reviews" }]} />
-          <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_minmax(300px,400px)] lg:items-center lg:gap-14">
+      {/* Hero: dark, rating-led */}
+      <section className="relative isolate overflow-hidden bg-ink text-inverse">
+        <div className="container-page py-12 md:py-20">
+          <Breadcrumbs inverse items={[{ label: "Reviews", href: "/reviews" }]} />
+          <div className="mt-8 grid gap-12 lg:grid-cols-[1fr_minmax(320px,420px)] lg:items-center lg:gap-16">
             <div>
-              <p className="eyebrow">Reviews</p>
-              <h1 className="mt-2 font-display text-4xl font-extrabold tracking-tight md:text-5xl">
-                What our customers say
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-action">Reviews</p>
+              <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight text-inverse md:text-6xl">
+                Trusted across Mid&nbsp;Sussex
               </h1>
-              <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
-                We&apos;re proud of the work we do for homeowners and landlords across Burgess Hill and
-                Mid Sussex. Here are some of the {count} reviews left on our Google profile.
+              <p className="mt-5 max-w-xl text-lg leading-relaxed text-inverse/75">
+                Homeowners and landlords from Burgess Hill to the coast, in their own words. Every
+                review here is copied exactly from Google.
               </p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Button href={BOOK_HREF}>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link href={BOOK_HREF} className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[4px] bg-action px-5 text-base font-bold text-navy transition-colors hover:bg-action-hover">
                   Book a boiler service <ArrowRight className="h-5 w-5" aria-hidden />
-                </Button>
-                <Button href={GOOGLE_REVIEWS_URL} variant="secondary">
+                </Link>
+                <Button href={GOOGLE_REVIEWS_URL} variant="ghostInverse">
                   Read all on Google
                 </Button>
               </div>
             </div>
 
-            {/* One rating panel: Google first, Trustpilot underneath */}
-            <div className="relative overflow-hidden rounded-[var(--radius-lg)] bg-ink text-inverse shadow-[var(--shadow-md)]">
-              <div
-                aria-hidden
-                className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-primary/25 blur-3xl"
-              />
-              <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener" className="relative block p-7 text-inverse">
-                <span className="flex items-center gap-2">
-                  <GoogleG className="h-5 w-5" />
-                  <span className="font-display text-sm font-bold">Google reviews</span>
+            <div className="rounded-[var(--radius-lg)] border border-white/10 bg-white/[0.04]">
+              <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener" className="block p-8 text-inverse">
+                <span className="flex items-center gap-2 text-sm font-semibold text-inverse/80">
+                  <GoogleG className="h-5 w-5" /> Google reviews
                 </span>
-                <span className="mt-4 flex items-end gap-4">
-                  <span className="font-display text-6xl font-extrabold leading-none">{rating}</span>
-                  <span className="pb-1">
-                    <Stars size="h-5 w-5" />
-                    <span className="mt-1.5 block text-sm text-inverse/80">
-                      Based on <span className="font-semibold text-inverse">{count} reviews</span>
-                    </span>
-                  </span>
+                <span className="mt-5 block font-display text-7xl font-extrabold leading-none tracking-tight md:text-8xl">
+                  {rating}
+                </span>
+                <Stars size="h-6 w-6" className="mt-4" />
+                <span className="mt-3 block text-inverse/75">
+                  From <span className="font-semibold text-inverse">{count} reviews</span>
                 </span>
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
@@ -118,13 +110,15 @@ export default async function ReviewsPage() {
                 href={TRUSTPILOT.url}
                 target="_blank"
                 rel="noopener"
-                className="group relative flex items-center justify-between gap-4 border-t border-white/10 px-7 py-5 text-inverse transition-colors hover:bg-white/5"
+                className="group flex items-center justify-between gap-4 border-t border-white/10 px-8 py-5 text-inverse transition-colors hover:bg-white/[0.04]"
               >
                 <span className="flex items-center gap-3">
                   <TrustpilotStar className="h-6 w-6 shrink-0" />
-                  <span className="text-sm">
-                    <span className="font-semibold text-[#00B67A]">{TRUSTPILOT.label}</span> on Trustpilot
-                    <span className="text-inverse/70"> · {TRUSTPILOT.score} from {TRUSTPILOT.count} reviews</span>
+                  <span className="leading-tight">
+                    <span className="block text-sm font-semibold text-[#00B67A]">{TRUSTPILOT.label} on Trustpilot</span>
+                    <span className="text-xs text-inverse/65">
+                      {TRUSTPILOT.score} from {TRUSTPILOT.count} reviews
+                    </span>
                   </span>
                 </span>
                 <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden />
@@ -133,11 +127,10 @@ export default async function ReviewsPage() {
             </div>
           </div>
 
-          {/* trust strip */}
-          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-border-subtle pt-6 text-sm font-medium text-text">
+          <ul className="mt-12 flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6 text-sm text-inverse/75">
             {TRUST.map((t) => (
               <li key={t.text} className="flex items-center gap-2">
-                <t.icon className="h-4 w-4 shrink-0 text-primary" aria-hidden />
+                <t.icon className="h-4 w-4 shrink-0 text-action" aria-hidden />
                 {t.text}
               </li>
             ))}
@@ -152,22 +145,13 @@ export default async function ReviewsPage() {
           <h2 id="themes-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">
             What customers mention most
           </h2>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-px overflow-hidden rounded-[var(--radius-lg)] border border-border-subtle bg-border-subtle sm:grid-cols-2 lg:grid-cols-4">
             {THEMES.map((t, i) => (
-              <Reveal
-                key={t.title}
-                delay={i * 0.05}
-                as="figure"
-                className="flex flex-col rounded-[var(--radius-lg)] border border-border-subtle bg-sunken p-6"
-              >
-                <span className="grid h-11 w-11 place-items-center rounded-full bg-primary/10 text-primary">
-                  <t.icon className="h-5 w-5" aria-hidden />
-                </span>
-                <p className="mt-4 font-display text-lg font-bold text-ink">{t.title}</p>
-                <blockquote className="mt-2 leading-relaxed text-text">&ldquo;&hellip;{t.quote}&hellip;&rdquo;</blockquote>
-                <figcaption className="mt-auto pt-4 text-xs font-semibold uppercase tracking-[0.12em] text-muted">
-                  {t.name} · Google review
-                </figcaption>
+              <Reveal key={t.title} delay={i * 0.05} as="figure" className="flex flex-col bg-surface p-7">
+                <t.icon className="h-6 w-6 text-action-text" aria-hidden />
+                <p className="mt-5 font-display text-xl font-bold text-ink">{t.title}</p>
+                <blockquote className="mt-3 leading-relaxed text-muted">&ldquo;&hellip;{t.quote}&hellip;&rdquo;</blockquote>
+                <figcaption className="mt-auto pt-5 text-sm font-semibold text-ink">{t.name}</figcaption>
               </Reveal>
             ))}
           </div>
@@ -180,51 +164,51 @@ export default async function ReviewsPage() {
           {/* Featured */}
           <Reveal
             as="figure"
-            className="relative overflow-hidden rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-8 md:p-10"
+            className="relative overflow-hidden rounded-[var(--radius-lg)] bg-ink p-8 text-inverse md:p-14"
           >
-            <Quote className="absolute right-6 top-6 h-12 w-12 text-primary/15" aria-hidden />
+            <Quote className="absolute right-8 top-8 hidden h-20 w-20 text-action/25 md:block" aria-hidden />
             <Stars size="h-5 w-5" />
             <span className="sr-only">Rated 5 out of 5.</span>
-            <blockquote className="relative mt-5 max-w-3xl font-display text-2xl font-semibold leading-snug text-ink md:text-3xl">
+            <blockquote className="relative mt-6 max-w-4xl font-display text-2xl font-semibold leading-snug text-inverse md:text-4xl">
               &ldquo;{featured.text}&rdquo;
             </blockquote>
             <figcaption className="mt-6 flex items-center gap-3">
               <Avatar initial={featured.initial} color={featured.color} />
               <span>
-                <span className="block text-sm font-semibold text-ink">{featured.name}</span>
-                <span className="flex items-center gap-1.5 text-xs text-muted">
+                <span className="block text-sm font-semibold text-inverse">{featured.name}</span>
+                <span className="flex items-center gap-1.5 text-xs text-inverse/65">
                   <GoogleG className="h-3.5 w-3.5" /> {featured.source} · {featured.date}
                 </span>
               </span>
             </figcaption>
-            <GoogleReviewsLink className="mt-6" />
           </Reveal>
 
+          <div className="mt-16 flex flex-wrap items-end justify-between gap-4">
+            <h2 className="font-display text-2xl font-bold md:text-3xl">More from our customers</h2>
+            <GoogleReviewsLink />
+          </div>
+
           {/* Masonry */}
-          <div className="mt-6 [column-gap:1.5rem] sm:columns-2 lg:columns-3">
+          <div className="mt-8 [column-gap:1.5rem] sm:columns-2 lg:columns-3">
             {rest.map((r, i) => (
               <Reveal
                 key={r.name}
                 delay={(i % 3) * 0.05}
-                className="mb-6 break-inside-avoid rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-6 shadow-[var(--shadow-sm)]"
+                className="mb-6 break-inside-avoid rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-7"
               >
                 <figure>
-                  <div className="flex items-center justify-between">
-                    <Stars />
-                    <GoogleG className="h-5 w-5" aria-hidden />
-                  </div>
+                  <Stars />
                   <span className="sr-only">Rated 5 out of 5.</span>
-                  <blockquote className="mt-4 leading-relaxed text-text">&ldquo;{r.text}&rdquo;</blockquote>
+                  <blockquote className="mt-5 text-[1.0625rem] leading-relaxed text-text">&ldquo;{r.text}&rdquo;</blockquote>
                   <figcaption className="mt-5 flex items-center gap-3">
                     <Avatar initial={r.initial} color={r.color} />
                     <span>
                       <span className="block text-sm font-semibold text-ink">{r.name}</span>
-                      <span className="text-xs text-muted">
-                        {r.source} · {r.date}
+                      <span className="flex items-center gap-1.5 text-xs text-muted">
+                        <GoogleG className="h-3.5 w-3.5" /> {r.source} · {r.date}
                       </span>
                     </span>
                   </figcaption>
-                  <GoogleReviewsLink className="mt-4" />
                 </figure>
               </Reveal>
             ))}
@@ -262,7 +246,7 @@ export default async function ReviewsPage() {
               <li key={t.slug}>
                 <Link
                   href={`/${t.slug}#local-reviews-h`}
-                  className="group flex items-center justify-between gap-3 rounded-[var(--radius-lg)] border border-border-subtle bg-surface px-5 py-4 shadow-[var(--shadow-sm)] transition-[border-color,box-shadow] hover:border-primary hover:shadow-[var(--shadow-md)]"
+                  className="group flex items-center justify-between gap-3 rounded-[var(--radius-lg)] border border-border-subtle bg-surface px-5 py-4 transition-colors hover:border-ink"
                 >
                   <span className="flex items-center gap-3">
                     <MapPin className="h-5 w-5 shrink-0 text-primary" aria-hidden />

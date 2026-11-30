@@ -15,7 +15,11 @@ export function CtaBand({ showBook = false }: { showBook?: boolean } = {}) {
           price.
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
-          {showBook && <Button href={BOOK_HREF}>Book a boiler service online</Button>}
+          {showBook && (
+            <a href={BOOK_HREF} className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[4px] bg-action px-5 text-base font-bold text-navy transition-colors hover:bg-action-hover">
+              Book a boiler service online
+            </a>
+          )}
           <Button href={SITE.phoneHref} aria-label={`Call JDH Gas on ${SITE.phoneDisplay}`}>
             <Phone className="h-5 w-5" aria-hidden /> Call {SITE.phoneDisplay}
           </Button>
