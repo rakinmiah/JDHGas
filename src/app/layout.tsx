@@ -31,14 +31,14 @@ const SITE_URL = "https://www.jdhgas.co.uk";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Gas Engineer in Burgess Hill | JDH Gas Services",
+  title: "Boiler Service & Gas Engineer in Burgess Hill | JDH Gas",
   description:
     "Heating and hot water experts in Burgess Hill, Haywards Heath, Hassocks and Mid Sussex. Gas Safe registered boiler servicing, repairs and landlord certificates.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: "JDH Gas Services",
-    title: "Gas Engineer in Burgess Hill | JDH Gas Services",
+    title: "Boiler Service & Gas Engineer in Burgess Hill | JDH Gas",
     description:
       "Gas Safe registered heating and hot water experts. Boiler servicing, repairs and landlord gas safety certificates across Burgess Hill and Mid Sussex.",
     url: SITE_URL,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gas Engineer in Burgess Hill | JDH Gas Services",
+    title: "Boiler Service & Gas Engineer in Burgess Hill | JDH Gas",
     description:
       "Gas Safe registered heating and hot water experts. Boiler servicing, repairs and landlord gas safety certificates across Burgess Hill and Mid Sussex.",
   },
