@@ -17,7 +17,7 @@ import { getGoogleReviews } from "@/lib/google-reviews";
 export const metadata: Metadata = {
   title: "Reviews | JDH Gas Services, Burgess Hill",
   description:
-    "What Burgess Hill & Mid Sussex customers say about JDH Gas Services: 5.0 stars on Google. Honest, thorough, Gas Safe registered work.",
+    "Rated 5.0 on Google by customers across Burgess Hill and Mid Sussex. See what they say about our boiler servicing, repairs and gas safety work.",
   alternates: { canonical: "/reviews" },
 };
 

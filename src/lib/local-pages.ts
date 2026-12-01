@@ -654,7 +654,7 @@ export function townMetaTitle(town: Town): string {
 
 /** Town-page meta description. */
 export function townMetaDescription(town: Town): string {
-  return `Gas Safe engineer covering ${town.name} (${town.postcode}): boiler servicing, gas safety certificates, repairs & installs. Rated 5.0. Call ${SITE.phoneDisplay}.`;
+  return `Gas Safe registered heating experts covering ${town.name} (${town.postcode}): boiler servicing, repairs and landlord gas safety certificates. Rated 5.0 on Google.`;
 }
 
 /** Absolute URL for a town page, used in canonical + JSON-LD. */

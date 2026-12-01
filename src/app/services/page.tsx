@@ -17,7 +17,7 @@ import { getGoogleReviews } from "@/lib/google-reviews";
 export const metadata: Metadata = {
   title: "Our Services | JDH Gas Services, Burgess Hill",
   description:
-    "Boiler servicing, landlord gas safety certificates, heating system repairs and gas hob installs in Burgess Hill & Mid Sussex. Gas Safe registered engineer.",
+    "Boiler servicing, heating repairs, landlord gas safety certificates and gas hob fitting across Burgess Hill and Mid Sussex. Gas Safe registered experts.",
   alternates: { canonical: "/services" },
 };
 

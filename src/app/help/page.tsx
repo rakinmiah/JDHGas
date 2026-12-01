@@ -9,7 +9,7 @@ import { HELP_PAGES, helpUrl } from "@/lib/help-content";
 export const metadata: Metadata = {
   title: "Boiler & Heating Help Guides | JDH Gas Services",
   description:
-    "Boiler and heating help from a Gas Safe engineer: losing pressure, no hot water, cold radiators, fault codes and more. What to check, and when to call.",
+    "Boiler and heating help from Gas Safe registered experts: losing pressure, no hot water, cold radiators, fault codes and more. What to check, and when to call.",
   alternates: { canonical: "/help" },
 };
 

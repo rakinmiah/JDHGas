@@ -33,14 +33,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Gas Engineer in Burgess Hill | JDH Gas Services",
   description:
-    "Gas Safe registered gas & heating engineer in Burgess Hill. Boiler servicing, repairs, installs & landlord gas safety certificates. Call or WhatsApp today.",
+    "Heating and hot water experts in Burgess Hill, Haywards Heath, Hassocks and Mid Sussex. Gas Safe registered boiler servicing, repairs and landlord certificates.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: "JDH Gas Services",
     title: "Gas Engineer in Burgess Hill | JDH Gas Services",
     description:
-      "JDH Gas Services: Gas Safe registered boiler servicing, repairs & gas safety certificates across Burgess Hill & Mid Sussex.",
+      "Gas Safe registered heating and hot water experts. Boiler servicing, repairs and landlord gas safety certificates across Burgess Hill and Mid Sussex.",
     url: SITE_URL,
     locale: "en_GB",
   },
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Gas Engineer in Burgess Hill | JDH Gas Services",
     description:
-      "JDH Gas Services: Gas Safe registered boiler servicing, repairs & gas safety certificates across Burgess Hill & Mid Sussex.",
+      "Gas Safe registered heating and hot water experts. Boiler servicing, repairs and landlord gas safety certificates across Burgess Hill and Mid Sussex.",
   },
   // Google Search Console verification — set GOOGLE_SITE_VERIFICATION to the
   // token from GSC's "HTML tag" method to verify ownership (no-op until set).
