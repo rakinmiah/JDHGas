@@ -75,7 +75,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "RH16",
     nearby: ["Lindfield", "Cuckfield", "Wivelsfield"],
     intro:
-      `Need a boiler serviced, a landlord certificate or a gas engineer in Haywards Heath? We're JDH Gas Services, a Gas Safe registered business based a short drive away in Burgess Hill, covering all of Haywards Heath, from the Victorian terraces around the station and Bentswood to the newer homes near the Princess Royal Hospital. Same engineer every visit, honest advice and a proper job done. Call ${SITE.phoneDisplay} to book.`,
+      `Need a boiler serviced, a landlord certificate or a gas engineer in Haywards Heath? We're JDH Gas Services, a Gas Safe registered business based a short drive away in Burgess Hill, covering all of Haywards Heath, from the Victorian terraces around the station and Bentswood to the newer homes near the Princess Royal Hospital. Honest advice and a proper job, every visit. Call ${SITE.phoneDisplay} to book.`,
     areas: [
       "the station & Boltro Road",
       "Bentswood",
@@ -120,7 +120,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "BN6",
     nearby: ["Keymer", "Ditchling", "Hurstpierpoint"],
     intro:
-      `Looking for a gas engineer in Hassocks? We're JDH Gas Services, Gas Safe registered and based just up the road in Burgess Hill, so Hassocks is one of our closest patches: usually a quick trip to Stonepound crossroads, Adastra Park or out towards Keymer. Boiler servicing, landlord certificates, repairs and maintenance, all done properly by the same engineer each time. Call ${SITE.phoneDisplay}.`,
+      `Looking for a gas engineer in Hassocks? We're JDH Gas Services, Gas Safe registered and based just up the road in Burgess Hill, so Hassocks is one of our closest patches: usually a quick trip to Stonepound crossroads, Adastra Park or out towards Keymer. Boiler servicing, landlord certificates, repairs and maintenance, all done properly, with clear advice each time. Call ${SITE.phoneDisplay}.`,
     areas: [
       "Stonepound crossroads",
       "Adastra Park",
@@ -201,7 +201,7 @@ export const LOCAL_TOWNS: Town[] = [
     nearby: ["Hove", "Southwick"],
     coast: true,
     intro:
-      `After a gas engineer in Portslade? We're JDH Gas Services, Gas Safe registered in Burgess Hill, covering Portslade, from the old village up to the seafront, alongside neighbouring Hove. Boiler servicing, landlord certificates, repairs and maintenance, all done by the same engineer with honest advice and a tidy finish. Call ${SITE.phoneDisplay}.`,
+      `After a gas engineer in Portslade? We're JDH Gas Services, Gas Safe registered in Burgess Hill, covering Portslade, from the old village up to the seafront, alongside neighbouring Hove. Boiler servicing, landlord certificates, repairs and maintenance, all done properly, with honest advice and a tidy finish. Call ${SITE.phoneDisplay}.`,
     serviceAngles: {
       "gas-safety-certificate":
         "Landlord CP12 certificates across Portslade and BN41: a digital copy by email, free renewal reminders and access sorted with your tenants.",
@@ -233,7 +233,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "BN6",
     nearby: ["Hassocks", "Sayers Common", "Albourne"],
     intro:
-      `Looking for a Gas Safe engineer in Hurstpierpoint? We're JDH Gas Services, based just over in Burgess Hill, so Hurstpierpoint is one of our closest patches: an easy run to the High Street, Western Road or out towards Sayers Common. Boiler servicing, landlord certificates, repairs and maintenance, all done properly by the same engineer each visit. Call ${SITE.phoneDisplay}.`,
+      `Looking for a Gas Safe engineer in Hurstpierpoint? We're JDH Gas Services, based just over in Burgess Hill, so Hurstpierpoint is one of our closest patches: an easy run to the High Street, Western Road or out towards Sayers Common. Boiler servicing, landlord certificates, repairs and maintenance, all done properly, with clear advice on every visit. Call ${SITE.phoneDisplay}.`,
     areas: ["the High Street", "Western Road", "Cuckfield Road"],
     serviceAngles: {
       "gas-safety-certificate":
@@ -278,7 +278,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "BN7",
     nearby: ["Ringmer", "Kingston", "Ditchling"],
     intro:
-      `Need a Gas Safe engineer in Lewes? We're JDH Gas Services, covering the county town from our Burgess Hill base. Lewes runs from steep-street period houses near the Castle and Cliffe to the newer estates out towards Landport and Nevill, so we see everything from older system boilers to modern combis. Boiler servicing, landlord CP12s, repairs and maintenance: same engineer, honest advice, tidy work. Call ${SITE.phoneDisplay}.`,
+      `Need a Gas Safe engineer in Lewes? We're JDH Gas Services, covering the county town from our Burgess Hill base. Lewes runs from steep-street period houses near the Castle and Cliffe to the newer estates out towards Landport and Nevill, so we see everything from older system boilers to modern combis. Boiler servicing, landlord CP12s, repairs and maintenance: honest advice and tidy work. Call ${SITE.phoneDisplay}.`,
     areas: ["the Castle & Cliffe", "Landport", "Nevill", "Wallands"],
     serviceAngles: {
       "gas-safety-certificate":
@@ -314,7 +314,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "BN5",
     nearby: ["Small Dole", "Woodmancote", "Partridge Green"],
     intro:
-      `After a Gas Safe engineer in Henfield? We're JDH Gas Services, covering Henfield and the surrounding villages from nearby Burgess Hill. From the High Street and village cottages to the newer closes off the Brighton Road, we look after boilers and heating of every age. Servicing, landlord certificates, repairs and maintenance, all done properly by the same engineer with a tidy finish. Call ${SITE.phoneDisplay}.`,
+      `After a Gas Safe engineer in Henfield? We're JDH Gas Services, covering Henfield and the surrounding villages from nearby Burgess Hill. From the High Street and village cottages to the newer closes off the Brighton Road, we look after boilers and heating of every age. Servicing, landlord certificates, repairs and maintenance, all done properly, with a tidy finish. Call ${SITE.phoneDisplay}.`,
     areas: ["the High Street", "Brighton Road", "Small Dole", "Woodmancote"],
     serviceAngles: {
       "gas-safety-certificate":
@@ -346,7 +346,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "RH12",
     nearby: ["Southwater", "Broadbridge Heath", "Roffey"],
     intro:
-      `Need a gas engineer in Horsham? We're JDH Gas Services, Gas Safe registered and based in Burgess Hill, covering Horsham as the north-west edge of our patch. From the older terraces around the town centre and Roffey to the newer developments at Highwood and Kilnwood Vale, we look after boiler servicing, landlord CP12s, repairs and maintenance: same engineer every visit, honest advice and tidy work. Call ${SITE.phoneDisplay} to book.`,
+      `Need a gas engineer in Horsham? We're JDH Gas Services, Gas Safe registered and based in Burgess Hill, covering Horsham as the north-west edge of our patch. From the older terraces around the town centre and Roffey to the newer developments at Highwood and Kilnwood Vale, we look after boiler servicing, landlord CP12s, repairs and maintenance: honest advice and tidy work on every visit. Call ${SITE.phoneDisplay} to book.`,
     areas: [
       "the town centre & Carfax",
       "Roffey",
@@ -422,7 +422,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "BN6",
     nearby: ["Hassocks", "Keymer", "Westmeston"],
     intro:
-      `After a gas engineer in Ditchling? We're JDH Gas Services, Gas Safe registered in nearby Burgess Hill, and Ditchling's period cottages and village homes are right on our regular route out towards the Downs. For an annual boiler service, a landlord certificate or a repair, you get the same engineer every time and an honest, tidy job. Call ${SITE.phoneDisplay} to book.`,
+      `After a gas engineer in Ditchling? We're JDH Gas Services, Gas Safe registered in nearby Burgess Hill, and Ditchling's period cottages and village homes are right on our regular route out towards the Downs. For an annual boiler service, a landlord certificate or a repair, you get honest advice and a careful, tidy job every time. Call ${SITE.phoneDisplay} to book.`,
     serviceAngles: {
       "gas-safety-certificate":
         "Landlord CP12 certificates across Ditchling and BN6, with a digital copy by email and a free reminder when your renewal's due.",
@@ -447,7 +447,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "RH16",
     nearby: ["Haywards Heath", "Cuckfield"],
     intro:
-      `Looking for a Gas Safe engineer in Lindfield? We're JDH Gas Services, based a short drive away in Burgess Hill. Lindfield's conservation-area homes and High Street properties are only minutes from Haywards Heath and well within our patch. Boiler servicing, landlord certificates, repairs and maintenance, done properly by the same engineer each visit. Call ${SITE.phoneDisplay}.`,
+      `Looking for a Gas Safe engineer in Lindfield? We're JDH Gas Services, based a short drive away in Burgess Hill. Lindfield's conservation-area homes and High Street properties are only minutes from Haywards Heath and well within our patch. Boiler servicing, landlord certificates, repairs and maintenance, done properly, with clear advice on every visit. Call ${SITE.phoneDisplay}.`,
     serviceAngles: {
       "gas-safety-certificate":
         "CP12 landlord certificates across Lindfield and RH16: straightforward, digital, with a free renewal reminder.",
@@ -472,7 +472,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "RH17",
     nearby: ["Haywards Heath", "Burgess Hill", "Ditchling"],
     intro:
-      `Need a boiler engineer in Wivelsfield? We're JDH Gas Services, Gas Safe registered just down the road in Burgess Hill, so Wivelsfield and Wivelsfield Green are part of our everyday coverage. Boiler servicing, landlord CP12s, repairs and maintenance: same engineer every time, honest advice, proper work. Call ${SITE.phoneDisplay} to get booked in.`,
+      `Need a boiler engineer in Wivelsfield? We're JDH Gas Services, Gas Safe registered just down the road in Burgess Hill, so Wivelsfield and Wivelsfield Green are part of our everyday coverage. Boiler servicing, landlord CP12s, repairs and maintenance: honest advice and proper work, every time. Call ${SITE.phoneDisplay} to get booked in.`,
     serviceAngles: {
       "gas-safety-certificate":
         "Landlord gas safety certificates across Wivelsfield and Wivelsfield Green, with a digital copy by email and a free renewal reminder.",
@@ -498,7 +498,7 @@ export const LOCAL_TOWNS: Town[] = [
     postcode: "BN6",
     nearby: ["Hassocks", "Ditchling"],
     intro:
-      `Looking for a gas engineer in Keymer? We're JDH Gas Services, Gas Safe registered and based nearby in Burgess Hill. Keymer blends straight into Hassocks at the foot of the Downs, so it's one of our closest and quickest areas to reach. Boiler servicing, landlord certificates, repairs and maintenance, all done properly by the same engineer. Call ${SITE.phoneDisplay}.`,
+      `Looking for a gas engineer in Keymer? We're JDH Gas Services, Gas Safe registered and based nearby in Burgess Hill. Keymer blends straight into Hassocks at the foot of the Downs, so it's one of our closest and quickest areas to reach. Boiler servicing, landlord certificates, repairs and maintenance, all done properly and explained clearly. Call ${SITE.phoneDisplay}.`,
     serviceAngles: {
       "gas-safety-certificate":
         "CP12 landlord certificates across Keymer and BN6: flexible tenant access, a same-day digital certificate where we can, and a free renewal reminder.",
@@ -532,7 +532,7 @@ export const WAVE_2_TOWNS: Town[] = [
     nearby: ["Shoreham-by-Sea", "Sompting"],
     coast: true,
     intro:
-      `Looking for a Gas Safe engineer in Lancing? We're JDH Gas Services, based in Burgess Hill and covering Lancing, between Shoreham and Worthing, as the western edge of our coastal patch. Boiler servicing, landlord CP12s, repairs and maintenance, done properly by the same engineer every time. Call ${SITE.phoneDisplay} to book in.`,
+      `Looking for a Gas Safe engineer in Lancing? We're JDH Gas Services, based in Burgess Hill and covering Lancing, between Shoreham and Worthing, as the western edge of our coastal patch. Boiler servicing, landlord CP12s, repairs and maintenance, done properly, with clear advice every time. Call ${SITE.phoneDisplay} to book in.`,
     serviceAngles: {
       "gas-safety-certificate":
         "CP12 landlord certificates across Lancing and BN15, with a digital certificate by email and a free renewal reminder.",
