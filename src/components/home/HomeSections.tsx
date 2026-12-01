@@ -45,7 +45,7 @@ export function BookingBand() {
         </div>
         <div>
           <p className="max-w-[44ch] text-base leading-relaxed text-neutral sm:text-lg">
-            Pick a date for your annual boiler service online. We confirm a time with you, Monday to Friday, carry
+            Pick a date for your annual boiler service online. We confirm a time with you, any day of the week, carry
             out every check and leave a record of the work.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">

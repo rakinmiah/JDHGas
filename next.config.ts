@@ -9,8 +9,8 @@ const nextConfig: NextConfig = {
     return [
       // /areas is now the area hub page. Any old /areas/<town> URLs fold into it.
       { source: "/areas/:slug+", destination: "/areas", permanent: true },
-      // Gallery / "Our work" page was removed
-      { source: "/gallery", destination: "/", permanent: true },
+      // The old gallery URL now points at the Recent work page (Dec 2026)
+      { source: "/gallery", destination: "/recent-work", permanent: true },
     ];
   },
 };

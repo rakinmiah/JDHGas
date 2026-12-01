@@ -42,7 +42,7 @@ export async function UtilityBar() {
         )}
         <p className={`${item} hidden lg:inline-flex`}>
           {tick}
-          {`Monday to Friday · ${SITE.locality} & Mid Sussex`}
+          {`7 days a week · ${SITE.locality} & Mid Sussex`}
         </p>
       </div>
     </div>

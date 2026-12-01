@@ -53,6 +53,7 @@ const DESKTOP_NAV = [
   { label: "Areas", href: "/areas" },
   { label: "Help", href: "/help" },
   { label: "Reviews", href: "/reviews" },
+  { label: "Our work", href: "/recent-work" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];
@@ -194,7 +195,7 @@ export function SiteHeader() {
                     <Link
                       href={item.href}
                       aria-current={active ? "page" : undefined}
-                      className={`text-[0.9375rem] font-semibold text-navy transition-colors hover:text-action-text ${
+                      className={`whitespace-nowrap text-[0.9375rem] font-semibold text-navy transition-colors hover:text-action-text ${
                         active ? "underline decoration-action decoration-2 underline-offset-[10px]" : ""
                       }`}
                     >
@@ -354,7 +355,7 @@ export function SiteHeader() {
                 </a>
               </div>
               <p className="mt-6 text-sm text-steel">
-                Monday to Friday · Gas Safe {SITE.gasSafe}
+                7 days a week · Gas Safe {SITE.gasSafe}
               </p>
             </div>
           </div>,

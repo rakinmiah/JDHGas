@@ -16,6 +16,7 @@ import { LOCAL_TOWNS } from "@/lib/local-pages";
 const COMPANY = [
   { label: "About us", href: "/about" },
   { label: "Reviews", href: "/reviews" },
+  { label: "Recent work", href: "/recent-work" },
   { label: "Help and advice", href: "/help" },
   { label: "Book a boiler service", href: "/book" },
   { label: "Contact", href: "/contact" },

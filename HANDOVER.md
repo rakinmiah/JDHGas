@@ -100,8 +100,9 @@ These are commitments to the client, not preferences:
    has confirmed it (his GBP owner-reply sign-off names the town — that's the source).
 2. **Never claim a photo was taken in a town.** `photoAlt` describes *Jamie*
    ("engineer covering Hove, servicing a boiler") — never "photographed in Hove".
-3. **No "24/7" or guaranteed-emergency claims.** Jamie works Mon–Fri, some evenings,
-   not guaranteed. This was explicitly corrected once already.
+3. **No "24/7" or guaranteed-emergency claims.** Opening hours (set by Jamie,
+   1 Dec 2026): Mon–Fri 8am–6pm, Sat–Sun 8am–2pm, matching Google and Bing. "7 days a week" is fine;
+   "24/7" or guaranteed response times are not. This was explicitly corrected once already.
 4. **No street address published** — locality level only (he's home-based; the GBP
    address should stay hidden).
 5. **Don't imitate the official Gas Safe Register logo.** `GasSafeBadge` is a tasteful

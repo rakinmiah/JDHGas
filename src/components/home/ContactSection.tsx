@@ -45,7 +45,7 @@ export function ContactSection({
                 <Phone className="h-5 w-5 shrink-0 text-white" aria-hidden />
                 <span className="flex-1">
                   <span className={title}>{SITE.phoneDisplay}</span>
-                  <span className="text-sm text-navy-muted">Call us, Monday to Friday</span>
+                  <span className="text-sm text-navy-muted">Call us, 7 days a week</span>
                 </span>
               </a>
             </li>

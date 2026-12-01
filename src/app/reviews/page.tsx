@@ -247,7 +247,10 @@ export default async function ReviewsPage() {
           <p className="eyebrow">Our work</p>
           <h2 id="jobs-h" className="mt-2 font-display text-2xl font-bold md:text-3xl">Recent jobs</h2>
           <p className="mt-2 max-w-xl text-muted">
-            Serviced, tested and left tidy. Every one of these is our own work, not a stock photo.
+            Serviced, tested and left tidy. Every one of these is our own work, not a stock photo.{" "}
+            <Link href="/recent-work" className="font-semibold text-ink underline decoration-action underline-offset-4 hover:decoration-2">
+              See all our recent work
+            </Link>
           </p>
           <ul className="relative -mx-5 mt-8 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-3 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4">
             {JOBS.map((j) => (

@@ -22,7 +22,7 @@ export const SITE = {
   // (getGoogleReviews). Never display this count directly. Updated to the live
   // figure on 24 Nov 2026.
   rating: { value: "5.0", count: 113 },
-  hours: "Mon–Fri",
+  hours: "Mon–Fri 8am–6pm · Sat–Sun 8am–2pm",
   // Gas Safe Register: the site blocks automated requests, so this is the
   // homepage. Swap for a deep "check an engineer" URL once one is confirmed
   // by hand (website-plan/rebrand/HOMEPAGE-PLAN.md, A5).
@@ -66,6 +66,7 @@ export const NAV = [
   { label: "Areas", href: "/areas" },
   { label: "About", href: "/about" },
   { label: "Reviews", href: "/reviews" },
+  { label: "Our work", href: "/recent-work" },
   { label: "Contact", href: "/contact" },
 ] as const;
 
@@ -259,7 +260,7 @@ export const FAQS: HomeFaq[] = [
   },
   {
     q: "How do I book?",
-    a: `Book a boiler service online, or call ${SITE.phoneDisplay} or WhatsApp us for anything else. We work Monday to Friday.`,
+    a: `Book a boiler service online, or call ${SITE.phoneDisplay} or WhatsApp us for anything else. We work 7 days a week: 8am to 6pm on weekdays and 8am to 2pm at weekends.`,
     links: [
       { text: "Book a boiler service online", href: "/book" },
       { text: SITE.phoneDisplay, href: SITE.phoneHref },

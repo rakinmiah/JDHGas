@@ -23,7 +23,7 @@ export async function YourEngineer() {
   const facts = [
     { icon: BadgeCheck, text: "Works on every major boiler make" },
     { icon: MapPin, text: `Based in ${SITE.locality}, covering Mid Sussex` },
-    { icon: Clock, text: "Works Monday to Friday" },
+    { icon: Clock, text: "Open 7 days a week" },
     ...(SITE.tradingSince ? [{ icon: Clock, text: `Trading since ${SITE.tradingSince}` }] : []),
   ];
 

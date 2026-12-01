@@ -145,7 +145,7 @@ export default async function HelpPage({ params }: { params: Promise<{ slug: str
                 <Link href="/services/boiler-repairs" className="font-semibold text-inverse underline decoration-flame underline-offset-4 hover:decoration-2">
                   boiler and heating repairs in Burgess Hill
                 </Link>{" "}
-                and across Mid Sussex, Mon to Fri with some evenings.
+                and across Mid Sussex, 7 days a week.
               </p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <Button href={whatsappLink} variant="whatsapp" className="flex-1 sm:flex-none">

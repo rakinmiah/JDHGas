@@ -26,7 +26,7 @@ export function CtaBand({ showBook = false }: { showBook?: boolean } = {}) {
           <Button href={SITE.whatsappHref} variant="whatsapp">WhatsApp</Button>
         </div>
         <p className="mt-4 text-sm text-inverse/70">
-          Monday to Friday, across Burgess Hill &amp; Mid Sussex.
+          7 days a week, across Burgess Hill &amp; Mid Sussex.
         </p>
       </div>
     </section>
