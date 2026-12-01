@@ -205,7 +205,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       },
       {
         heading: "Response times",
-        body: "We work 7 days a week (8am to 6pm on weekdays, 8am to 2pm at weekends) and prioritise breakdowns where we can, often getting to you the same or next day. We'll always be upfront about when we can get there.",
+        body: "We work Monday to Saturday (8am to 6pm on weekdays, 8am to 2pm on Saturdays) and prioritise breakdowns where we can, often getting to you the same or next day. We'll always be upfront about when we can get there.",
       },
     ],
     faqs: [

@@ -67,7 +67,7 @@ export function SiteFooter() {
                 <a href={SITE.phoneHref} className="font-display text-xl font-extrabold tracking-[-0.02em] hover:underline hover:underline-offset-4">
                   {SITE.phoneDisplay}
                 </a>
-                <span className="ml-2 text-navy-muted">Mon to Fri</span>
+                <span className="ml-2 text-navy-muted">Mon to Sat</span>
               </li>
               <li>
                 <a href={SITE.mobileHref} className="text-white/85 hover:text-white hover:underline hover:underline-offset-4">

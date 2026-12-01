@@ -12,7 +12,7 @@ import { WORK_GROUPS, WORK_PHOTO_COUNT } from "@/lib/recent-work";
 export const metadata: Metadata = {
   title: "Recent Work | JDH Gas Services, Burgess Hill",
   description:
-    "Photos from our own boiler servicing, testing and repair jobs across Burgess Hill and Mid Sussex. Worcester Bosch, Vaillant, Ideal, Baxi, Glow-worm and more.",
+    "Photos from our own boiler servicing jobs across Burgess Hill and Mid Sussex: Worcester Bosch, Vaillant, Ideal, Glow-worm and more, serviced and left tidy.",
   alternates: { canonical: "/recent-work" },
 };
 
@@ -35,8 +35,8 @@ export default function RecentWorkPage() {
               Real jobs, done properly
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-inverse/75">
-              Every photo here is from one of our own jobs across Burgess Hill and Mid Sussex: servicing,
-              testing and repairs on all the major makes. No stock photos.
+              Every photo here is from one of our own jobs across Burgess Hill and Mid Sussex: boilers
+              serviced, tested and left tidy on all the major makes. No stock photos.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link

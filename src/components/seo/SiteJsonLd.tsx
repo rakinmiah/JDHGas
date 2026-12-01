@@ -49,7 +49,7 @@ export async function SiteJsonLd() {
       },
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Saturday", "Sunday"],
+        dayOfWeek: ["Saturday"],
         opens: "08:00",
         closes: "14:00",
       },

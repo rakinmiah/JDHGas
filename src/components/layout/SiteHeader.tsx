@@ -355,7 +355,7 @@ export function SiteHeader() {
                 </a>
               </div>
               <p className="mt-6 text-sm text-steel">
-                7 days a week · Gas Safe {SITE.gasSafe}
+                Monday to Saturday · Gas Safe {SITE.gasSafe}
               </p>
             </div>
           </div>,
