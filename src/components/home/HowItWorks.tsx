@@ -59,7 +59,7 @@ export function HowItWorks() {
             },
             {
               title: "Your service",
-              text: "Flue gas analysis, pressure checks and safety tests. It usually takes 30 to 60 minutes.",
+              text: "A full service with the casing off: flue gas analysis, internal checks and safety tests. It takes 1 to 2 hours.",
             },
             {
               title: "Your record",

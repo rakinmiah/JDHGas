@@ -32,7 +32,7 @@ export const SITE = {
   // Gated facts. Each renders nothing (or its honest fallback) until Jamie
   // confirms it. Claim IDs refer to website-plan/rebrand/00-intake.md.
   prices: {
-    servicingFrom: null as number | null, // C15
+    servicingFrom: null as number | null, // C15: Jamie chose no price on the site (2 Dec 2026)
     cp12From: null as number | null, // C16
   },
   companyNumber: null as string | null, // C21

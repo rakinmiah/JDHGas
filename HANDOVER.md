@@ -12,8 +12,8 @@ Read this first, then `AGENTS.md`. Deeper reference lives in `design-system/`,
 **JDH Gas Services** — Jamie Hannah, a sole-trader **Gas Safe registered engineer
 (reg. 977838)** based in **Burgess Hill, West Sussex**. Homeowners + landlords.
 
-- Services: boiler servicing (**no prices on the site** since Nov 2026: Jamie quotes on
-  enquiry; the old new-customer offer is gone), landlord gas
+- Services: boiler servicing (**no price on the site**, Jamie's decision 2 Dec 2026: the page sells on value and
+  BookLion shows the price at booking; he is not VAT registered), landlord gas
   safety certificates (CP12), boiler & heating repairs, boiler/heating
   installation, gas hob & cooker installs.
 - Phone **01444 670 101** (office landline, the main number since 20 Nov 2026: every call
@@ -214,6 +214,11 @@ Ellerton). Map pins + postcode prefixes updated (RH17 → Cuckfield; RH13 → "l
 ---
 
 ## 10. Open threads
+
+0. **BookLion widget showed "Online booking is not available yet" (checked 2 Dec 2026).** Jamie says he still
+   uses BookLion, so the site keeps it (`BOOKING_LIVE = true` in `src/lib/booking.ts`). Check the BookLion
+   settings if the message persists. Arrival is a four-hour slot chosen at booking (Jamie, 2 Dec 2026);
+   the servicing page and `/book` both say so. The site shows no service price by choice.
 
 1. **Chris Jarvest review (Lindfield)** — Jamie's reply confirms Lindfield, but the
    review *text* hasn't been captured yet. Lindfield is the one new town with no

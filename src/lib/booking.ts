@@ -17,3 +17,7 @@ export const BOOKING_EMBED_URL = `${BOOKING_PAGE_URL}?embed=1`;
 
 /** Our own booking page, which every "Book online" CTA points to. */
 export const BOOK_HREF = "/book";
+
+/** Jamie still takes servicing bookings through BookLion (confirmed 2 Dec 2026).
+ *  Set false to make the servicing page lead with Call instead of Book online. */
+export const BOOKING_LIVE = true;

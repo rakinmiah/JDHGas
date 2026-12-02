@@ -24,7 +24,23 @@ export type ServiceContent = {
   imageAlt: string;
   serviceType: string;
   faqs: Faq[];
+  /** Optional "from" price (GBP). Shown in the hero facts row and the Service schema offer. */
+  priceFrom?: number;
+  /** Short facts row under the hero: what a buyer (or an AI answer) needs at a glance. */
+  glance?: { label: string; value: string }[];
+  /** A short evidence section with cited figures (GEO: statistics + cited sources lift AI visibility). */
+  evidence?: { heading: string; body: string; points: { text: string; source: Source }[] };
+  /** Per-make warranty rules, each linked to the manufacturer's own terms. */
+  warranty?: { heading: string; body: string; makes: { make: string; rule: string; source: Source }[] };
+  /** Verbatim Google reviews about this service only (never paraphrased). Town only when confirmed. */
+  serviceReviews?: { heading: string; items: { name: string; town?: string; text: string }[] };
+  /** Pages the facts on this page come from, listed at the foot of the page. */
+  sources?: Source[];
+  /** Who checked the page and when (freshness + expertise signal), shown with the sources. */
+  reviewed?: string;
 };
+
+export type Source = { label: string; href: string };
 
 export const SERVICE_CONTENT: ServiceContent[] = [
   {
@@ -32,37 +48,140 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     navTitle: "Boiler servicing",
     eyebrow: "Boiler servicing",
     h1: "Boiler servicing in Burgess Hill",
+    // No price on the page (Jamie, 2 Dec 2026): the page sells on value; the
+    // price is given at booking (BookLion) or on the phone.
     metaTitle: "Boiler Service in Burgess Hill | JDH Gas Services",
     metaDescription:
-      "Annual boiler servicing in Burgess Hill from Gas Safe registered experts. Full safety and efficiency checks on every major make, with clear advice afterwards.",
-    lead: "A boiler service is an annual safety and efficiency check carried out by a Gas Safe registered engineer. We inspect and test your boiler's key components, check it's burning safely, and flag anything that needs attention, so small issues are caught before they become breakdowns.",
+      "Full Gas Safe boiler servicing in Burgess Hill and Mid Sussex. 1 to 2 hours with the casing off, flue gas analysis and a written record for your warranty.",
+    lead: "A JDH Gas boiler service is a full service with the casing off, and it takes 1 to 2 hours. We check the internal parts, run a flue gas analysis and test every safety device. You choose a four-hour arrival slot when you book, and you get a written record that keeps your manufacturer's warranty valid.",
     image: "/images/work/bosch-service.jpg",
     imageAlt: "A JDH Gas Services engineer servicing the internals of a boiler during an annual service in Burgess Hill",
     serviceType: "Boiler Servicing",
+    glance: [
+      { label: "Every service", value: "Flue gas analysis" },
+      { label: "Time on site", value: "1 to 2 hours" },
+      { label: "Arrival", value: "In the four-hour slot you book" },
+      { label: "Gas Safe registered", value: "No. 977838" },
+    ],
     blocks: [
       {
-        heading: "What's included in your service",
-        body: "Every service is done by the book, with no rushing and no skipped steps. We take our time and explain anything we find in clear, everyday terms.",
+        heading: "What we check on every service",
+        body: "We follow your boiler manufacturer's service instructions, step by step, with the casing off. That is why a service with us takes 1 to 2 hours. This is what it covers on a typical gas boiler.",
         bullets: [
-          "Full visual inspection of the boiler and its installation",
-          "Flue gas analysis and combustion readings to confirm it's burning safely",
-          "Gas pressure and flow checks",
-          "Testing of controls, seals and safety devices",
-          "Checking the casing, fans and heat exchanger",
-          "A clear summary of the boiler's condition and any recommendations",
+          "We ask how the boiler has been running, then fire it up and watch it work before we open it.",
+          "Flue gas analysis. We measure carbon monoxide, carbon dioxide and oxygen in the flue with a calibrated combustion analyser, and check the readings against the manufacturer's limits.",
+          "We check the flue along its full length, including the joints and the outside terminal, so fumes can leave safely.",
+          "We test the gas pressure and gas rate at the boiler against its data plate.",
+          "With the casing off, we inspect the burner, electrodes, fan, seals and heat exchanger, and clean them where needed.",
+          "We clear the condensate trap and check the pipe, which is the part most likely to freeze in a cold snap.",
+          "We test the safety devices, the controls and the system pressure.",
+          "You get a written service record with the readings we took. We also complete the service page in your boiler's Benchmark record, where it has one.",
         ],
       },
       {
+        heading: "Your appointment",
+        body: "You pick a four-hour arrival slot when you book, and we arrive within it. Please make sure we can reach the boiler and see where the flue comes out. If we find anything that needs fixing, we tell you what it is and the price before doing any extra work.",
+      },
+      {
         heading: "When to book",
-        body: "Late summer to autumn is the ideal time. It gets your boiler ready before the winter workload, and beats the cold-snap rush. If it's been more than 12 months, or you've just moved in, it's worth booking in.",
+        body: "Book once every 12 months, on or before the date of your last service. Late summer and early autumn are the easiest times to get a slot before winter.",
       },
     ],
+    evidence: {
+      heading: "Why the flue gas check matters",
+      body: "A boiler can heat the house normally and still burn badly. The analyser is the only way to see what is coming out of the flue, so we never skip it.",
+      points: [
+        {
+          text: "The Health and Safety Executive advises that gas appliances, flues and pipework are serviced at least once a year by a Gas Safe registered engineer.",
+          source: { label: "HSE: gas safety FAQs", href: "https://www.hse.gov.uk/gas/domestic/faqs.htm" },
+        },
+        {
+          text: "A 2022 study of 750 accidental carbon monoxide deaths in England and Wales (1998 to 2019) found piped mains gas was the most common source, at 36% of cases where the source was known.",
+          source: { label: "Close et al., IJERPH 2022", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8998445" },
+        },
+        {
+          text: "In the same study, central heating boilers were involved in 40% of the mains gas deaths. Fumes not venting properly was the most common reason recorded (39%), and a blocked flue or air intake accounted for 17%.",
+          source: { label: "Close et al., IJERPH 2022", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8998445" },
+        },
+      ],
+    },
+    warranty: {
+      heading: "Keeping your boiler warranty valid",
+      body: "Most boiler makers only honour their guarantee if the boiler has been serviced every year. This is what the main makes we work on say in their own terms.",
+      makes: [
+        {
+          make: "Worcester Bosch",
+          rule: "Asks for evidence that the annual service was done when you make a guarantee claim. Not meeting the terms invalidates the guarantee.",
+          source: { label: "Worcester Bosch terms", href: "https://www.worcester-bosch.co.uk/service-engineer-terms-and-conditions" },
+        },
+        {
+          make: "Vaillant",
+          rule: "The boiler must be serviced every year by a Gas Safe registered engineer, with the service recorded in the Benchmark logbook.",
+          source: { label: "Vaillant guarantee terms", href: "https://www.vaillant.co.uk/service/your-guarantee/domestic-boiler-guarantee/" },
+        },
+        {
+          make: "Ideal",
+          rule: "Its Max range terms say the boiler must be serviced by a Gas Safe registered engineer at the end of each 12 months after installation, or the warranty lapses.",
+          source: { label: "Ideal Max warranty terms", href: "https://idealheating.com/max-confidence-warranty-terms-and-conditions" },
+        },
+        {
+          make: "Baxi",
+          rule: "Recommends a service at least once a year to keep your warranty valid.",
+          source: { label: "Baxi servicing advice", href: "https://www.baxi.co.uk/help-and-advice/faqs/what-happens-at-a-boiler-service" },
+        },
+      ],
+    },
+    // Word-for-word Google reviews that mention servicing. Towns come from
+    // Jamie's owner replies (seo/review-locations.md); no town where unconfirmed.
+    serviceReviews: {
+      heading: "What customers say about their service",
+      items: [
+        {
+          name: "Clare O",
+          town: "Haywards Heath",
+          text: "Jamie arrived within the time frame given and was friendly, polite and efficient - did the boiler service and discussed the outcome. Really good experience and would recommend 😊 thanks so much!",
+        },
+        {
+          name: "Suriani Hulbert",
+          town: "Horsham",
+          text: "Excellent service. Jamie carried out a very thorough inspection and identified issue with our external water flow that had been missed by four previous engineers during their annual services. Professional and meticulous throughout. Highly recommend.",
+        },
+        {
+          name: "Andy Wagstaff",
+          town: "Hurstpierpoint",
+          text: "Jamie serviced our boiler and did a really good job. He is very conscientious, polite and his communication from start to finish was excellent. Recommended.",
+        },
+        {
+          name: "Josh Cuthbert",
+          text: "Outstanding service from JDH! I recently had Jamie round for an annual boiler service and could not fault him — on time, super polite with real professionalism. I won't be going anywhere else.",
+        },
+        {
+          name: "Nasim Pakdel",
+          text: "Outstanding service from JDH. Jamie was on time, professional and very polite during the annual boiler service. I highly recommend JDH and will definitely be a returning customer.",
+        },
+      ],
+    },
     faqs: [
-      { q: "How much is a boiler service?", a: "It depends on your boiler and what it needs, so call or WhatsApp and we'll give you a clear price before booking. It's a full Gas Safe check. If anything needs repairing, we'll always give you a clear quote before doing any extra work." },
-      { q: "How long does a boiler service take?", a: "A standard boiler service usually takes 30–60 minutes, depending on the make and how accessible the boiler is. We won't rush it. A proper service is worth doing well." },
-      { q: "How often should a boiler be serviced?", a: "Once every 12 months by a Gas Safe registered engineer. It keeps the boiler safe and efficient, and most manufacturer warranties require an annual service to stay valid." },
-      { q: "Do I need a service to keep my warranty valid?", a: "In most cases yes. Boiler manufacturers usually require proof of an annual service to honour the warranty. We'll leave you with a record of the work either way." },
+      { q: "How much is a boiler service?", a: "You see the full price when you book online, or we tell you on the phone, before anything is booked. It covers everything listed on this page, and we are not VAT registered, so there is no VAT to add. If a part needs replacing, you get the price first and we only go ahead if you agree." },
+      { q: "How long does a boiler service take?", a: "With us, 1 to 2 hours. The Energy Saving Trust says a service can take around 40 minutes to an hour. We take longer because we open the boiler up, check and clean the internal parts, and record every reading." },
+      { q: "What time will you arrive?", a: "Within the four-hour slot you choose when you book. Please make sure we can get to the boiler and see where the flue comes out." },
+      { q: "How often should a boiler be serviced?", a: "Once every 12 months. The Health and Safety Executive advises an annual service by a Gas Safe registered engineer, and most boiler warranties require one." },
+      { q: "Do I need a service to keep my boiler warranty?", a: "For most makes, yes. Worcester Bosch, Vaillant and Ideal all make an annual service a condition of their guarantee, and Baxi recommends one to keep the warranty valid. We give you a written record each time." },
+      { q: "What is flue gas analysis?", a: "We put an analyser probe into the boiler's flue to measure carbon monoxide, carbon dioxide and oxygen. The readings show whether the boiler is burning gas safely and cleanly. We check them against the manufacturer's limits and write them on your service record." },
+      { q: "Is a boiler service the same as a landlord gas safety certificate?", a: "No. A service maintains the boiler. A landlord gas safety certificate (CP12) is a legal safety check of every gas appliance in a rented home. Landlords need the certificate every year." },
+      { q: "Which boilers do you service?", a: "All the major makes, including Worcester Bosch, Vaillant, Ideal, Baxi and Bosch. We also service heat pumps; call us for a price." },
+      { q: "Which areas do you cover?", a: "We're based in Burgess Hill and service boilers across Haywards Heath, Hassocks, Hurstpierpoint, Cuckfield, Lindfield, Ditchling, Keymer, Wivelsfield, Henfield, Horsham, Lewes, Hove and Portslade." },
       { q: "What is a strip-down service?", a: "It's a deeper clean that goes further than the annual service. We open the boiler up, clean the heat exchanger and burner properly and replace the seals and electrodes that wear with heat. It's usually worth doing every four to five years alongside your annual service." },
+    ],
+    reviewed: "Checked by Jamie Hannah, Gas Safe registered engineer (No. 977838), December 2026.",
+    sources: [
+      { label: "Health and Safety Executive: gas safety FAQs", href: "https://www.hse.gov.uk/gas/domestic/faqs.htm" },
+      { label: "Close et al. (2022), fatal carbon monoxide poisoning in England and Wales, 1998 to 2019", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8998445" },
+      { label: "Worcester Bosch: service engineer terms and conditions", href: "https://www.worcester-bosch.co.uk/service-engineer-terms-and-conditions" },
+      { label: "Vaillant: domestic boiler guarantee terms", href: "https://www.vaillant.co.uk/service/your-guarantee/domestic-boiler-guarantee/" },
+      { label: "Ideal Heating: Max warranty terms and conditions", href: "https://idealheating.com/max-confidence-warranty-terms-and-conditions" },
+      { label: "Baxi: what happens at a boiler service", href: "https://www.baxi.co.uk/help-and-advice/faqs/what-happens-at-a-boiler-service" },
+      { label: "Energy Saving Trust: boiler service explained", href: "https://energysavingtrust.org.uk/boiler-service-explained/" },
     ],
   },
   {
@@ -212,8 +331,28 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       { q: "Why won't my boiler fire up?", a: "Common causes are low pressure, a tripped lockout/fault code, a frozen condensate pipe in winter, or a faulty component like the ignition or fan. Send us the make and any fault code and we'll know where to start." },
       { q: "Why is my boiler losing pressure?", a: "Usually a small leak somewhere in the system or a failed expansion vessel. If you're topping it up often, it's worth getting looked at before it causes bigger problems." },
       { q: "Should I repair or replace my boiler?", a: "It depends on the boiler's age, the fault and the repair cost. As a rough guide, if a boiler is over ~12 years old and facing an expensive repair, replacement is often the better value, but we'll give you honest advice for your situation." },
-      { q: "Do you repair all makes of boiler?", a: "Yes. We work on all the major makes including Worcester Bosch, Vaillant, Ideal, Baxi and Glow-worm." },
+      { q: "Do you repair all makes of boiler?", a: "Yes. We work on all the major makes including Worcester Bosch, Vaillant, Ideal, Baxi and Bosch." },
     ],
+    // Repair-only reviews (word for word) so this page reads as the repairs
+    // page, not a second servicing page (Search Console, Dec 2026: phone
+    // searches for "boiler service burgess hill" were being shown this page).
+    serviceReviews: {
+      heading: "What customers say about our repairs",
+      items: [
+        {
+          name: "Mortimer Mouse",
+          text: "Jamie arranged to fix my boiler very promptly. He arranged the part needed before arriving and diagnosed the problem efficiently and conscientiously. He also spotted another issue that hadn't been noticed by other engineers and remediated. Would thoroughly recommend Jamie for all boiler engineering work.",
+        },
+        {
+          name: "Emma Buckwell",
+          text: "Jamie came through Ovo to look at our boiler after the first guy couldn't fix it. He managed to get our heating working again and sorted the problem. Jamie is a very polite, friendly young man and very professional. Would certainly recommend him. Left it tidy too.",
+        },
+        {
+          name: "Ellie Naicker",
+          text: "Outstanding service from Jamie! He came out to look at my boiler, arrived promptly and was extremely helpful. Ordered the part and came back not even a day later to fit. Definitely would recommend to anyone — thank you so much again!",
+        },
+      ],
+    },
   },
   {
     slug: "boiler-heating-installation",
