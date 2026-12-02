@@ -59,7 +59,7 @@ export function HowItWorks() {
             },
             {
               title: "Your service",
-              text: "A full service with the casing off: flue gas analysis, internal checks and safety tests. It takes 1 to 2 hours.",
+              text: "Flue gas analysis, internal checks and safety tests. Your first service is a full strip-down, taking 1 to 2 hours.",
             },
             {
               title: "Your record",

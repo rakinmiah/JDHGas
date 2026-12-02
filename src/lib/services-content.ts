@@ -50,30 +50,30 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     h1: "Boiler servicing in Burgess Hill",
     // No price on the page (Jamie, 2 Dec 2026): the page sells on value; the
     // price is given at booking (BookLion) or on the phone.
-    metaTitle: "Boiler Service in Burgess Hill, Full Strip-Down | JDH Gas",
+    metaTitle: "Boiler Service in Burgess Hill | JDH Gas Services",
     metaDescription:
-      "Every boiler service is a full strip-down: burner and heat exchanger cleaned, flue gas analysis, 1 to 2 hours. Gas Safe, Burgess Hill and Mid Sussex.",
-    lead: "Every JDH Gas boiler service is a full strip-down service. We take the boiler apart, clean the burner and heat exchanger, run a flue gas analysis and test every safety device, so it takes 1 to 2 hours. You choose a four-hour arrival slot when you book, and you get a written record that keeps your manufacturer's warranty valid.",
+      "Gas Safe boiler servicing in Burgess Hill and Mid Sussex. Your first service is a full strip-down, with flue gas analysis and a written record for your warranty.",
+    lead: "Your first boiler service with JDH Gas is a full strip-down. We take the boiler apart, clean the burner and heat exchanger, run a flue gas analysis and test every safety device, which takes 1 to 2 hours. You choose a four-hour arrival slot when you book, and you get a written record that keeps your manufacturer's warranty valid.",
     image: "/images/work/bosch-service.jpg",
     imageAlt: "A JDH Gas Services engineer servicing the internals of a boiler during an annual service in Burgess Hill",
     serviceType: "Boiler Servicing",
     glance: [
-      { label: "Every service", value: "Full strip-down" },
-      { label: "Time on site", value: "1 to 2 hours" },
+      { label: "First service", value: "Full strip-down, 1 to 2 hours" },
+      { label: "Every service", value: "Flue gas analysis" },
       { label: "Arrival", value: "In the four-hour slot you book" },
       { label: "Gas Safe registered", value: "No. 977838" },
     ],
     blocks: [
       {
-        heading: "What we do on every service",
-        body: "Every service is a full strip-down, done to your boiler manufacturer's instructions. That is why it takes 1 to 2 hours. This is what it covers on a typical gas boiler.",
+        heading: "What we do on your first service",
+        body: "Your first service with us is a full strip-down, done to your boiler manufacturer's instructions. That is why it takes 1 to 2 hours. This is what it covers on a typical gas boiler.",
         bullets: [
           "We ask how the boiler has been running, then fire it up and watch it work before we open it.",
           "Flue gas analysis. We measure carbon monoxide, carbon dioxide and oxygen in the flue with a calibrated combustion analyser, and check the readings against the manufacturer's limits.",
           "We check the flue along its full length, including the joints and the outside terminal, so fumes can leave safely.",
           "We test the gas pressure and gas rate at the boiler against its data plate.",
           "We strip the boiler down. The fan and gas valve assembly come out, then the burner, so we can clean the heat exchanger properly.",
-          "We check the seals, gaskets, spark electrode and flame sensor. If any are worn, we show you and give you the price before fitting new ones.",
+          "We check the seals, gaskets, spark electrode and flame sensor. If any are worn, we show you and give you a quote before fitting new ones.",
           "We take out and clean the condensate trap, and check the pipe, which is the part most likely to freeze in a cold snap.",
           "We check the expansion vessel and recharge it to the right pressure if it needs it, then check the system pressure.",
           "We put the boiler back together, test the safety devices and controls, and run it again.",
@@ -165,7 +165,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     },
     faqs: [
       { q: "How much is a boiler service?", a: "You see the full price when you book online, or we tell you on the phone, before anything is booked. It covers everything listed on this page, and we are not VAT registered, so there is no VAT to add. If a part needs replacing, you get the price first and we only go ahead if you agree." },
-      { q: "How long does a boiler service take?", a: "With us, 1 to 2 hours. The Energy Saving Trust says a service can take around 40 minutes to an hour. We take longer because every service is a full strip-down: we take the boiler apart, clean the burner and heat exchanger, and record every reading." },
+      { q: "How long does a boiler service take?", a: "Your first service with us takes 1 to 2 hours. The Energy Saving Trust says a service can take around 40 minutes to an hour. Ours takes longer because the first one is a full strip-down: we take the boiler apart, clean the burner and heat exchanger, and record every reading." },
       { q: "What time will you arrive?", a: "Within the four-hour slot you choose when you book. Please make sure we can get to the boiler and see where the flue comes out." },
       { q: "How often should a boiler be serviced?", a: "Once every 12 months. The Health and Safety Executive advises an annual service by a Gas Safe registered engineer, and most boiler warranties require one." },
       { q: "Do I need a service to keep my boiler warranty?", a: "For most makes, yes. Worcester Bosch, Vaillant and Ideal all make an annual service a condition of their guarantee, and Baxi recommends one to keep the warranty valid. We give you a written record each time." },
@@ -173,7 +173,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       { q: "Is a boiler service the same as a landlord gas safety certificate?", a: "No. A service maintains the boiler. A landlord gas safety certificate (CP12) is a legal safety check of every gas appliance in a rented home. Landlords need the certificate every year." },
       { q: "Which boilers do you service?", a: "All the major makes, including Worcester Bosch, Vaillant, Ideal, Baxi, Bosch and Glow-worm. We also service heat pumps; call us for a price." },
       { q: "Which areas do you cover?", a: "We're based in Burgess Hill and service boilers across Haywards Heath, Hassocks, Hurstpierpoint, Cuckfield, Lindfield, Ditchling, Keymer, Wivelsfield, Henfield, Horsham, Lewes, Hove and Portslade." },
-      { q: "Is this a strip-down service?", a: "Yes. Every service we do is a full strip-down. We take out the burner, clean the heat exchanger and check the seals and electrodes, as well as running the flue gas analysis. You don't need to book a separate strip-down." },
+      { q: "Is it a strip-down service?", a: "Your first service with us is. We take out the burner, clean the heat exchanger and check the seals and electrodes, as well as running the flue gas analysis. You don't need to book a separate strip-down." },
     ],
     reviewed: "Checked by Jamie Hannah, Gas Safe registered engineer (No. 977838), December 2026.",
     sources: [

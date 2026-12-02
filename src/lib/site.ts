@@ -74,7 +74,7 @@ export const SERVICES = [
   {
     title: "Boiler servicing",
     blurb:
-      "A full strip-down service every year that keeps your boiler running safely and your warranty valid.",
+      "Yearly servicing that keeps your warranty valid, starting with a full strip-down on your first visit.",
     href: "/services/boiler-servicing",
     icon: "Flame",
   },
