@@ -221,7 +221,8 @@ Ellerton). Map pins + postcode prefixes updated (RH17 → Cuckfield; RH13 → "l
    the servicing page and `/book` both say so. The site shows no service price by choice.
    **Strip-down merged into servicing (2 Dec 2026):** a customer's FIRST service is a full strip-down taking 1 to
    2 hours (Jamie); later years differ, so copy must never say "every service is a strip-down". Parts are quoted
-   separately and are not mentioned beyond "we give you a quote first". so `/services/boiler-strip-down-service` 308-redirects to `/services/boiler-servicing`
+   separately and are not mentioned beyond "we give you a quote first". The old
+   `/services/boiler-strip-down-service` 308-redirects to `/services/boiler-servicing`
    (`next.config.ts`). The old page had 0 Search Console impressions in 16 months.
 
 1. **Chris Jarvest review (Lindfield)** — Jamie's reply confirms Lindfield, but the
