@@ -29,7 +29,7 @@ const AREAS: { name: string; href: string }[] = [
 ];
 
 /** Icons a service block's cards can reference by name. */
-const CARD_ICONS: Record<string, LucideIcon> = { Volume2, Timer, Thermometer, RotateCcw, TrendingUp, Flame, Cog };
+const CARD_ICONS: Record<string, LucideIcon> = { Volume2, Timer, Thermometer, RotateCcw, TrendingUp, Flame, Cog, CalendarCheck, ClipboardCheck, Wrench };
 
 const ICON_BY_SLUG: Record<string, LucideIcon> = {
   "boiler-servicing": Flame,

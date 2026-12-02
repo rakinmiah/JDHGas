@@ -81,6 +81,27 @@ export const SERVICE_CONTENT: ServiceContent[] = [
         ],
       },
       {
+        heading: "After your first service",
+        body: "What you get when you stay with us each year.",
+        cards: [
+          {
+            title: "A reminder when it's due",
+            body: "We remind you when your next service is due, so you don't miss a year and your warranty stays protected.",
+            icon: "CalendarCheck",
+          },
+          {
+            title: "Your boiler's history on file",
+            body: "We keep a record of every visit and compare each year's readings with the last, so we spot a boiler that's starting to drift.",
+            icon: "ClipboardCheck",
+          },
+          {
+            title: "First call on breakdowns",
+            body: "If your boiler breaks down, our service customers come first when we're busy in winter.",
+            icon: "Wrench",
+          },
+        ],
+      },
+      {
         heading: "Your appointment",
         body: "You pick a four-hour arrival slot when you book, and we arrive within it. Please make sure we can reach the boiler and see where the flue comes out. If we find anything that needs fixing, we tell you what it is and the price before doing any extra work.",
       },
