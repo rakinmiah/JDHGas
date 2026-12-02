@@ -50,31 +50,33 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     h1: "Boiler servicing in Burgess Hill",
     // No price on the page (Jamie, 2 Dec 2026): the page sells on value; the
     // price is given at booking (BookLion) or on the phone.
-    metaTitle: "Boiler Service in Burgess Hill | JDH Gas Services",
+    metaTitle: "Boiler Service in Burgess Hill, Full Strip-Down | JDH Gas",
     metaDescription:
-      "Full Gas Safe boiler servicing in Burgess Hill and Mid Sussex. 1 to 2 hours with the casing off, flue gas analysis and a written record for your warranty.",
-    lead: "A JDH Gas boiler service is a full service with the casing off, and it takes 1 to 2 hours. We check the internal parts, run a flue gas analysis and test every safety device. You choose a four-hour arrival slot when you book, and you get a written record that keeps your manufacturer's warranty valid.",
+      "Every boiler service is a full strip-down: burner and heat exchanger cleaned, flue gas analysis, 1 to 2 hours. Gas Safe, Burgess Hill and Mid Sussex.",
+    lead: "Every JDH Gas boiler service is a full strip-down service. We take the boiler apart, clean the burner and heat exchanger, run a flue gas analysis and test every safety device, so it takes 1 to 2 hours. You choose a four-hour arrival slot when you book, and you get a written record that keeps your manufacturer's warranty valid.",
     image: "/images/work/bosch-service.jpg",
     imageAlt: "A JDH Gas Services engineer servicing the internals of a boiler during an annual service in Burgess Hill",
     serviceType: "Boiler Servicing",
     glance: [
-      { label: "Every service", value: "Flue gas analysis" },
+      { label: "Every service", value: "Full strip-down" },
       { label: "Time on site", value: "1 to 2 hours" },
       { label: "Arrival", value: "In the four-hour slot you book" },
       { label: "Gas Safe registered", value: "No. 977838" },
     ],
     blocks: [
       {
-        heading: "What we check on every service",
-        body: "We follow your boiler manufacturer's service instructions, step by step, with the casing off. That is why a service with us takes 1 to 2 hours. This is what it covers on a typical gas boiler.",
+        heading: "What we do on every service",
+        body: "Every service is a full strip-down, done to your boiler manufacturer's instructions. That is why it takes 1 to 2 hours. This is what it covers on a typical gas boiler.",
         bullets: [
           "We ask how the boiler has been running, then fire it up and watch it work before we open it.",
           "Flue gas analysis. We measure carbon monoxide, carbon dioxide and oxygen in the flue with a calibrated combustion analyser, and check the readings against the manufacturer's limits.",
           "We check the flue along its full length, including the joints and the outside terminal, so fumes can leave safely.",
           "We test the gas pressure and gas rate at the boiler against its data plate.",
-          "With the casing off, we inspect the burner, electrodes, fan, seals and heat exchanger, and clean them where needed.",
-          "We clear the condensate trap and check the pipe, which is the part most likely to freeze in a cold snap.",
-          "We test the safety devices, the controls and the system pressure.",
+          "We strip the boiler down. The fan and gas valve assembly come out, then the burner, so we can clean the heat exchanger properly.",
+          "We check the seals, gaskets, spark electrode and flame sensor. If any are worn, we show you and give you the price before fitting new ones.",
+          "We take out and clean the condensate trap, and check the pipe, which is the part most likely to freeze in a cold snap.",
+          "We check the expansion vessel and recharge it to the right pressure if it needs it, then check the system pressure.",
+          "We put the boiler back together, test the safety devices and controls, and run it again.",
           "You get a written service record with the readings we took. We also complete the service page in your boiler's Benchmark record, where it has one.",
         ],
       },
@@ -163,7 +165,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     },
     faqs: [
       { q: "How much is a boiler service?", a: "You see the full price when you book online, or we tell you on the phone, before anything is booked. It covers everything listed on this page, and we are not VAT registered, so there is no VAT to add. If a part needs replacing, you get the price first and we only go ahead if you agree." },
-      { q: "How long does a boiler service take?", a: "With us, 1 to 2 hours. The Energy Saving Trust says a service can take around 40 minutes to an hour. We take longer because we open the boiler up, check and clean the internal parts, and record every reading." },
+      { q: "How long does a boiler service take?", a: "With us, 1 to 2 hours. The Energy Saving Trust says a service can take around 40 minutes to an hour. We take longer because every service is a full strip-down: we take the boiler apart, clean the burner and heat exchanger, and record every reading." },
       { q: "What time will you arrive?", a: "Within the four-hour slot you choose when you book. Please make sure we can get to the boiler and see where the flue comes out." },
       { q: "How often should a boiler be serviced?", a: "Once every 12 months. The Health and Safety Executive advises an annual service by a Gas Safe registered engineer, and most boiler warranties require one." },
       { q: "Do I need a service to keep my boiler warranty?", a: "For most makes, yes. Worcester Bosch, Vaillant and Ideal all make an annual service a condition of their guarantee, and Baxi recommends one to keep the warranty valid. We give you a written record each time." },
@@ -171,7 +173,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       { q: "Is a boiler service the same as a landlord gas safety certificate?", a: "No. A service maintains the boiler. A landlord gas safety certificate (CP12) is a legal safety check of every gas appliance in a rented home. Landlords need the certificate every year." },
       { q: "Which boilers do you service?", a: "All the major makes, including Worcester Bosch, Vaillant, Ideal, Baxi, Bosch and Glow-worm. We also service heat pumps; call us for a price." },
       { q: "Which areas do you cover?", a: "We're based in Burgess Hill and service boilers across Haywards Heath, Hassocks, Hurstpierpoint, Cuckfield, Lindfield, Ditchling, Keymer, Wivelsfield, Henfield, Horsham, Lewes, Hove and Portslade." },
-      { q: "What is a strip-down service?", a: "It's a deeper clean that goes further than the annual service. We open the boiler up, clean the heat exchanger and burner properly and replace the seals and electrodes that wear with heat. It's usually worth doing every four to five years alongside your annual service." },
+      { q: "Is this a strip-down service?", a: "Yes. Every service we do is a full strip-down. We take out the burner, clean the heat exchanger and check the seals and electrodes, as well as running the flue gas analysis. You don't need to book a separate strip-down." },
     ],
     reviewed: "Checked by Jamie Hannah, Gas Safe registered engineer (No. 977838), December 2026.",
     sources: [
@@ -182,77 +184,6 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       { label: "Ideal Heating: Max warranty terms and conditions", href: "https://idealheating.com/max-confidence-warranty-terms-and-conditions" },
       { label: "Baxi: what happens at a boiler service", href: "https://www.baxi.co.uk/help-and-advice/faqs/what-happens-at-a-boiler-service" },
       { label: "Energy Saving Trust: boiler service explained", href: "https://energysavingtrust.org.uk/boiler-service-explained/" },
-    ],
-  },
-  {
-    slug: "boiler-strip-down-service",
-    navTitle: "Boiler strip-down service",
-    eyebrow: "Strip-down service",
-    h1: "Boiler strip-down service in Burgess Hill",
-    metaTitle: "Boiler Strip-Down Service in Burgess Hill | JDH Gas Services",
-    metaDescription:
-      "A full boiler strip-down service in Burgess Hill by Gas Safe registered JDH Gas Services. Deep clean of the heat exchanger and burner, with worn seals and electrodes replaced.",
-    lead: "A strip-down service goes further than an annual service. We take the boiler apart, clean the heat exchanger and burner properly, and replace the seals and electrodes that wear down with heat over the years. It's usually recommended every four to five years as per manufacturer's instructions, alongside your annual service, to keep an older boiler running efficiently and prolong its life.",
-    image: "/images/work/strip-down-service.jpg",
-    imageAlt:
-      "A JDH Gas Services engineer cleaning the internals of a stripped-down boiler",
-    serviceType: "Boiler Strip-Down Service",
-    blocks: [
-      {
-        heading: "How it differs from your annual service",
-        body: "Your annual service is a safety and efficiency check: we inspect, test and take readings to catch problems early. A strip-down goes further. We open the boiler up, clean the parts a standard service can't reach, and replace the consumables that wear out with heat. You still need the annual service every 12 months. This sits alongside it, every four or five years.",
-      },
-      {
-        heading: "What's involved",
-        body: "It's a longer, more hands-on job than a standard service, and it's done in a set order so nothing gets missed.",
-        bullets: [
-          "Draining down and safely isolating the boiler",
-          "Recharging the expansion vessel back to the right pressure",
-          "Removing the fan and gas valve assembly",
-          "Taking out the burner and cleaning the main heat exchanger properly",
-          "Replacing the heat exchanger seal, combustion seals and gaskets",
-          "Replacing the spark electrode and flame sensing device",
-          "Removing and cleaning the condensate trap",
-          "A full annual service on top: combustion readings, gas pressures, controls and safety devices",
-        ],
-      },
-      {
-        heading: "Signs your boiler might be due one",
-        body: "Boilers rarely fail overnight. They get gradually worse, and most people put up with it far longer than they need to.",
-        cards: [
-          {
-            title: "Banging or kettling",
-            body: "Rumbling, banging or whistling usually means buildup on the heat exchanger.",
-            icon: "Volume2",
-          },
-          {
-            title: "Frequent resets",
-            body: "A boiler that keeps locking out can point to a worn electrode or flame sensor.",
-            icon: "RotateCcw",
-          },
-          {
-            title: "Rising energy bills",
-            body: "Creeping up with no real change in how you use the heating.",
-            icon: "TrendingUp",
-          },
-          {
-            title: "Sooting or dark marks",
-            body: "Any discolouration around the boiler casing is worth looking at.",
-            icon: "Flame",
-          },
-        ],
-      },
-      {
-        heading: "Booking it in",
-        body: "The easiest way is alongside your annual service, so it's one visit. Late summer and autumn are ideal, before the heating goes on for winter. Not sure if yours is due? Send us the make, model and rough age and we'll give you an honest answer.",
-      },
-    ],
-    faqs: [
-      { q: "Do I still need an annual service if I've had a strip-down?", a: "Yes. Your boiler still needs a Gas Safe service every 12 months, and most manufacturer warranties depend on it. A strip-down is extra care every few years, not a replacement for the annual check." },
-      { q: "Will a strip-down fix a noisy boiler?", a: "Often, yes. Banging and kettling noises are usually caused by buildup on the heat exchanger, and cleaning it properly clears that. Sometimes the noise is coming from sludge in the wider system instead, which needs a different fix. We'll check before recommending anything." },
-      { q: "How do I know if my boiler needs one?", a: "Age is the main thing. If it's four or five years old or more and has never had one, it's worth considering, especially if you've noticed noises, slower heating or rising bills. Send us the make and model and we'll tell you straight." },
-      { q: "Is it worth doing on an older boiler?", a: "Not always, and we'd rather be honest about it. If a boiler is near the end of its life or parts are getting hard to find, you may be better putting the money towards a replacement. We'll give you our honest view before you commit to anything." },
-      { q: "What's the difference between this and a powerflush?", a: "A strip-down cleans the boiler itself. A powerflush cleans the pipework and radiators, clearing sludge out of the wider system. They fix different problems, and a boiler that keeps struggling sometimes needs the system looking at rather than the boiler. We'll tell you which one you actually need." },
     ],
   },
   {

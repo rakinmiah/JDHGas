@@ -168,7 +168,9 @@ export function ServicesV2() {
   const by = (slug: string) => HOME_SERVICES.find((s) => s.slug === slug)!;
   const svc = by("boiler-servicing");
   const cp12 = by("gas-safety-certificate");
-  const strip = by("boiler-strip-down-service");
+  // The strip-down is now part of every service (2 Dec 2026), so this link only
+  // shows if a separate strip-down service is ever listed again.
+  const strip = HOME_SERVICES.find((s) => s.slug === "boiler-strip-down-service");
   const row2 = ["boiler-repairs", "boiler-heating-installation", "gas-appliances"].map(by);
   return (
     <section aria-labelledby="services-h" className={`bg-sunken ${SECTION_Y}`}>
@@ -193,13 +195,13 @@ export function ServicesV2() {
                 >
                   {svc.action.label} <ArrowRight className="h-4 w-4" aria-hidden />
                 </Link>
-                <p className="mt-4 text-sm text-neutral">
+                {strip && <p className="mt-4 text-sm text-neutral">
                   Older boiler?{" "}
                   <Link href={strip.href} className="font-semibold text-navy underline underline-offset-4 hover:text-action-text">
                     Strip-down service
                   </Link>{" "}
                   every four to five years.
-                </p>
+                </p>}
               </div>
             </div>
           </article>

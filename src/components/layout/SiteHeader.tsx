@@ -40,11 +40,10 @@ function Logo({ inverse = false, strap = false }: { inverse?: boolean; strap?: b
 
 /** The services behind the desktop "Services" menu, in the homepage's order. */
 const SERVICE_MENU = [
-  { title: "Boiler servicing", line: "Annual safety and efficiency check, bookable online.", href: "/services/boiler-servicing" },
+  { title: "Boiler servicing", line: "A full strip-down service every year, bookable online.", href: "/services/boiler-servicing" },
   { title: "Boiler repairs", line: "No heat, lost pressure, fault codes or odd noises.", href: "/services/boiler-repairs" },
   { title: "New boilers", line: "Like-for-like swaps or a full new system, fixed quote.", href: "/services/boiler-heating-installation" },
   { title: "Landlord certificates (CP12)", line: "Annual gas safety checks, certificate sent digitally.", href: "/services/gas-safety-certificate" },
-  { title: "Strip-down service", line: "A deeper clean and new seals, for older boilers.", href: "/services/boiler-strip-down-service" },
   { title: "Gas hobs and cookers", line: "Fitted, connected and tightness-tested.", href: "/services/gas-appliances" },
 ];
 

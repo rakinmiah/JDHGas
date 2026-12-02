@@ -74,7 +74,7 @@ export const SERVICES = [
   {
     title: "Boiler servicing",
     blurb:
-      "Annual servicing that keeps your boiler running safely and your warranty valid.",
+      "A full strip-down service every year that keeps your boiler running safely and your warranty valid.",
     href: "/services/boiler-servicing",
     icon: "Flame",
   },
@@ -91,13 +91,6 @@ export const SERVICES = [
       "CP12 certificates for landlords, plus gas safety checks for homeowners.",
     href: "/services/gas-safety-certificate",
     icon: "ClipboardCheck",
-  },
-  {
-    title: "Boiler strip-down service",
-    blurb:
-      "A deeper clean every four to five years, stripping the boiler down to clear what a standard service can't reach.",
-    href: "/services/boiler-strip-down-service",
-    icon: "Cog",
   },
   {
     title: "Gas hob installs",
@@ -117,7 +110,6 @@ export const SERVICES = [
 
 export const SERVICE_OPTIONS = [
   "Boiler servicing",
-  "Boiler strip-down service",
   "Landlord gas safety certificate (CP12)",
   "Heating system repair",
   "Boiler or heating installation",
