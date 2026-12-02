@@ -13,22 +13,17 @@ import { CoverageMap } from "@/components/home/CoverageMap";
 import { Reveal } from "@/components/ui/Reveal";
 import { SERVICE_CONTENT, getService } from "@/lib/services-content";
 import { HELP_PAGES } from "@/lib/help-content";
+import { LOCAL_TOWNS } from "@/lib/local-pages";
 import { ServiceAreaPersonalizer } from "@/components/personalization/AreaPersonalization";
 import { SITE, OG_IMAGE, TWITTER_IMAGE } from "@/lib/site";
 import { BOOK_HREF } from "@/lib/booking";
 
-const AREAS = [
-  "Burgess Hill",
-  "Haywards Heath",
-  "Hassocks",
-  "Cuckfield",
-  "Ditchling",
-  "Lindfield",
-  "Wivelsfield",
-  "Keymer",
-  "Hove",
-  "Portslade",
-  "Lancing",
+/** Burgess Hill (the homepage owns it) + every live town page, so the
+ *  service pages pass link weight to the towns and back (internal-linking
+ *  pass, Dec 2026 plan). Held towns like Lancing have no page, so no chip. */
+const AREAS: { name: string; href: string }[] = [
+  { name: "Burgess Hill", href: "/" },
+  ...LOCAL_TOWNS.map((t) => ({ name: t.name, href: `/${t.slug}` })),
 ];
 
 /** Icons a service block's cards can reference by name. */
@@ -74,7 +69,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "@type": "Service",
     serviceType: s.serviceType,
     provider: { "@id": `${SITE.url}/#business` },
-    areaServed: ["Burgess Hill", "Haywards Heath", "Hassocks", "Cuckfield", "Hove", "Portslade", "Lancing"],
+    areaServed: AREAS.map((a) => a.name),
     description: s.metaDescription,
   };
 
@@ -252,12 +247,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </p>
             <ul className="mt-6 flex flex-wrap gap-2">
               {AREAS.map((a) => (
-                <li
-                  key={a}
-                  className="inline-flex items-center gap-1.5 rounded-[var(--radius-pill)] border border-border-subtle bg-surface px-3.5 py-1.5 text-sm font-medium"
-                >
-                  <MapPin className="h-3.5 w-3.5 text-primary" aria-hidden />
-                  {a}
+                <li key={a.name}>
+                  <Link
+                    href={a.href}
+                    className="inline-flex items-center gap-1.5 rounded-[var(--radius-pill)] border border-border-subtle bg-surface px-3.5 py-1.5 text-sm font-medium transition-colors hover:border-primary hover:text-primary"
+                  >
+                    <MapPin className="h-3.5 w-3.5 text-primary" aria-hidden />
+                    {a.name}
+                  </Link>
                 </li>
               ))}
             </ul>

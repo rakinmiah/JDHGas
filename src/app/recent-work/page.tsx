@@ -78,6 +78,19 @@ export default function RecentWorkPage() {
                   {g.title}
                 </h2>
                 <p className="mt-2 max-w-xl text-muted">{g.intro}</p>
+                {gi === 0 && (
+                  <p className="mt-2 max-w-xl text-muted">
+                    See what&rsquo;s in{" "}
+                    <Link href="/services/boiler-servicing" className="font-semibold text-primary underline-offset-4 hover:underline">
+                      our boiler service
+                    </Link>
+                    , or how we handle{" "}
+                    <Link href="/services/boiler-repairs" className="font-semibold text-primary underline-offset-4 hover:underline">
+                      boiler and heating repairs
+                    </Link>
+                    .
+                  </p>
+                )}
               </div>
               <p className="text-sm text-muted">{g.photos.length} photos</p>
             </div>

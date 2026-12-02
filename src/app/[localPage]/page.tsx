@@ -35,6 +35,14 @@ import { getGoogleReviews } from "@/lib/google-reviews";
 
 export const dynamicParams = false;
 
+/** Descriptive anchor text for the in-section service links: varied,
+ *  specific anchors beat a generic "More about…" (Zyppy internal-link study,
+ *  Dec 2026 plan). */
+const SERVICE_LINK_TEXT: Record<string, string> = {
+  "gas-safety-certificate": "What a landlord gas safety check covers",
+  "boiler-servicing": "What our boiler service includes",
+};
+
 const ALSO_ICONS: Record<string, LucideIcon> = {
   "boiler-repairs": Wrench,
   "boiler-heating-installation": Hammer,
@@ -251,7 +259,7 @@ export default async function LocalTownPage({
                     area={town.name}
                     className="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary-hover"
                   >
-                    More about {svc.navTitle}
+                    {SERVICE_LINK_TEXT[svc.slug] ?? `More about ${svc.navTitle.toLowerCase()}`}
                     <ArrowRight className="h-4 w-4" aria-hidden />
                   </AreaLink>
                 </div>
