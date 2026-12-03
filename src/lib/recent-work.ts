@@ -5,7 +5,8 @@
  * - Never add a stock or web-found photo here (the two Vaillant photos in
  *   /images/home came from the web and are deliberately left out).
  * - Boilers and mats only: Jamie asked (1 Dec 2026) for no photos with him in
- *   them on this page. Near-duplicate shots are left out; add new jobs at the
+ *   them on this page. Near-duplicate shots are left out (the Ideal install shot duplicated the
+ *   Ideal Logic one, so Jamie swapped it for his flue gas test, 3 Dec 2026); add new jobs at the
  *   top of their group so the page stays current.
  */
 export type WorkPhoto = {
@@ -34,7 +35,7 @@ export const WORK_GROUPS: WorkGroup[] = [
       { src: "/images/work/area-glowworm-kitchen.jpg", w: 1050, h: 1400, caption: "Glow-worm boiler, service complete" },
       { src: "/images/work/area-worcester-kitchen-cupboard.jpg", w: 1206, h: 1606, caption: "Worcester boiler, checked and tested" },
       { src: "/images/work/vaillant-ecofit-kitchen.jpg", w: 1200, h: 1600, caption: "Vaillant ecoFIT boiler, service complete" },
-      { src: "/images/work/ideal-install.jpg", w: 1200, h: 1600, caption: "Ideal combi, finished and tidy" },
+      { src: "/images/work/flue-gas-analysis-ideal.jpg", w: 1200, h: 1600, caption: "Flue gas analysis on an Ideal boiler" },
       { src: "/images/work/vaillant-install.jpg", w: 1200, h: 1600, caption: "Vaillant boiler, job finished" },
     ],
   },
