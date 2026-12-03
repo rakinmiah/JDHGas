@@ -112,7 +112,9 @@ export async function Hero({
     <div className={`relative min-h-[320px] overflow-hidden sm:min-h-[400px] lg:min-h-0 ${extra}`}>
       <Image
         src="/images/jdh-van.jpg"
-        alt="The JDH Gas Services van in navy livery"
+        // Decorative backdrop: empty alt so Google can't lift "the van" into
+        // the search snippet (Jamie, 3 Dec 2026). The headline carries the meaning.
+        alt=""
         fill
         preload
         sizes={sizes}
