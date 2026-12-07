@@ -5,7 +5,8 @@
  * - Never add a stock or web-found photo here (the two Vaillant photos in
  *   /images/home came from the web and are deliberately left out).
  * - Boilers and mats only: Jamie asked (1 Dec 2026) for no photos with him in
- *   them on this page. Near-duplicate shots are left out (the Ideal install shot duplicated the
+ *   them on this page. Exception: he sent the Worcester settings shot himself
+ *   for this page (7 Dec 2026). Near-duplicate shots are left out (the Ideal install shot duplicated the
  *   Ideal Logic one, so Jamie swapped it for his flue gas test, 3 Dec 2026); add new jobs at the
  *   top of their group so the page stays current.
  */
@@ -29,6 +30,8 @@ export const WORK_GROUPS: WorkGroup[] = [
     title: "Serviced, tested and left tidy",
     intro: "Finished jobs on every major make, each one with our JDH mat down.",
     photos: [
+      { src: "/images/work/worcester-kitchen-tidy.jpg", w: 1200, h: 1600, caption: "Worcester Bosch boiler, finished and left tidy" },
+      { src: "/images/work/worcester-settings-check.jpg", w: 1200, h: 1600, caption: "Setting up and testing a Worcester Bosch boiler" },
       { src: "/images/work/worcester-greenstar-cupboard.jpg", w: 1200, h: 1600, caption: "Worcester Greenstar, serviced and left tidy" },
       { src: "/images/work/area-ideal-logic-cupboard.jpg", w: 1206, h: 1600, caption: "Ideal Logic combi, serviced and tidy" },
       { src: "/images/work/area-bosch-open-service.jpg", w: 1400, h: 1050, caption: "Bosch boiler opened up for a full service" },
