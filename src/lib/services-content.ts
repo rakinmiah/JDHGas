@@ -248,7 +248,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       },
       {
         heading: "The price",
-        body: "From £109. The price depends on how many gas appliances the property has, so tell us that when you get in touch and we confirm the price before we book you in.",
+        body: "From £109. The price depends on how many gas appliances the property has, so tell us that when you get in touch and we confirm the price before we book you in. We don't check gas fires, so please tell us if the property has one.",
       },
       {
         heading: "Renew early, keep your date",
@@ -314,6 +314,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       { q: "When do my tenants need a copy?", a: "Existing tenants within 28 days of the check, and new tenants before they move in. You can email it if the tenant agrees, but they can ask for a paper copy." },
       { q: "What happens if an appliance fails?", a: "We explain what's wrong and give you a quote to put it right. If an appliance is dangerous, we have to make it safe there and then, which can mean turning it off, and we tell you and your tenant why." },
       { q: "What if my tenant won't let you in?", a: "We let you know straight away. You must not force entry. HSE expects landlords to keep trying and keep a record: a notice at the property, a letter explaining the check, and copies of your messages." },
+      { q: "Do you check gas fires?", a: "No, we don't work on gas fires. If the property has one, please tell us before booking, because the fire also needs checking each year by an engineer qualified to work on gas fires." },
       { q: "Do homeowners need a gas safety certificate?", a: "No. A CP12 is a legal requirement only for landlords. Homeowners don't need one, but a yearly gas safety check or boiler service is still well worth having." },
     ],
     sources: [
