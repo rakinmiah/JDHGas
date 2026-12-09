@@ -22,14 +22,15 @@ export const metadata: Metadata = {
 };
 
 /** Real job photos fronting each service card. */
-const PHOTO_BY_SLUG: Record<string, { src: string; alt: string }> = {
+const PHOTO_BY_SLUG: Record<string, { src: string; alt: string; pos?: string }> = {
   "boiler-strip-down-service": {
     src: "/images/work/heat-exchanger-clean.jpg",
     alt: "A boiler heat exchanger cleaned during a strip-down service",
   },
   "gas-safety-certificate": {
-    src: "/images/work/manometer.jpg",
-    alt: "Gas pressure test during a landlord gas safety check",
+    src: "/images/work/cp12-worcester-check.jpg",
+    alt: "An engineer checking the controls on a Worcester boiler, with a gas hob below",
+    pos: "50% 20%",
   },
   "boiler-repairs": {
     src: "/images/work/analyser-worcester.jpg",
@@ -111,6 +112,7 @@ export default async function ServicesHub() {
                         fill
                         sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 23vw"
                         className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        style={photo.pos ? { objectPosition: photo.pos } : undefined}
                       />
                     </div>
                   )}
