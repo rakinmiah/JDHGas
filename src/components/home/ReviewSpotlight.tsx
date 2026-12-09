@@ -42,7 +42,7 @@ export function ReviewSpotlight({ reviews }: { reviews: R[] }) {
             }`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={x.photo} alt="" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
+            <img src={x.photo} alt={`${x.name}, Google reviewer`} referrerPolicy="no-referrer" className="h-full w-full object-cover" />
           </button>
         ))}
       </div>

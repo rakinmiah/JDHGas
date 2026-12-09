@@ -43,7 +43,7 @@ export function HeroSocialProof({
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   src={r.photo}
-                  alt=""
+                  alt={`${r.name}, Google reviewer`}
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"

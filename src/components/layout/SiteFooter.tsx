@@ -55,8 +55,8 @@ export function SiteFooter() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[minmax(0,4fr)_minmax(0,3fr)_minmax(0,4fr)_minmax(0,2.5fr)] lg:gap-12">
           {/* Brand and contact */}
           <div>
-            <Link href="/" className="inline-flex items-center gap-2.5 font-display text-lg font-extrabold tracking-[-0.02em]">
-              <Image src="/shield-logo.png" alt="" width={40} height={40} className="h-9 w-9 object-contain" />
+            <Link href="/" aria-label="JDH Gas Services home" className="inline-flex items-center gap-2.5 font-display text-lg font-extrabold tracking-[-0.02em]">
+              <Image src="/shield-logo.png" alt="JDH Gas Services logo" width={40} height={40} className="h-9 w-9 object-contain" />
               JDH Gas Services
             </Link>
             <p className="mt-4 max-w-xs text-[14.5px] leading-relaxed text-navy-muted">

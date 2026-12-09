@@ -123,7 +123,7 @@ export function ReviewRow({
                 <span aria-hidden className="h-10 w-10 shrink-0 overflow-hidden rounded-full bg-grey">
                   {/* Google profile photo; no-referrer or googleusercontent can refuse it. */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={r.photo} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
+                  <img src={r.photo} alt={`${r.name}, Google reviewer`} loading="lazy" decoding="async" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
                 </span>
                 <span className="leading-tight">
                   <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-navy">{r.name}</span>

@@ -18,7 +18,7 @@ function Logo({ inverse = false, strap = false }: { inverse?: boolean; strap?: b
     >
       <Image
         src="/shield-logo.png"
-        alt=""
+        alt="JDH Gas Services logo"
         width={44}
         height={44}
         loading="eager"
