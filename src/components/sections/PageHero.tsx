@@ -16,6 +16,7 @@ export function PageHero({
   crumbs,
   image,
   imageAlt,
+  imagePosition,
   rating,
   reviewCount,
   reviews,
@@ -27,6 +28,8 @@ export function PageHero({
   crumbs: Crumb[];
   image?: string;
   imageAlt?: string;
+  /** CSS object-position for the hero photo, e.g. "50% 20%" to keep a face in a portrait shot. */
+  imagePosition?: string;
   rating?: string;
   reviewCount?: number;
   reviews?: DisplayReview[];
@@ -130,6 +133,7 @@ export function PageHero({
                 priority
                 sizes="(max-width: 768px) 92vw, 50vw"
                 className="object-cover"
+                style={imagePosition ? { objectPosition: imagePosition } : undefined}
               />
             </div>
           </div>

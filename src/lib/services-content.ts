@@ -22,6 +22,8 @@ export type ServiceContent = {
   blocks: ServiceBlock[];
   image: string;
   imageAlt: string;
+  /** Optional focus point for the hero crop (CSS object-position). */
+  imagePosition?: string;
   serviceType: string;
   faqs: Faq[];
   /** Optional "from" price (GBP). Shown in the hero facts row and the Service schema offer. */
@@ -219,8 +221,10 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     metaDescription:
       "Landlord gas safety certificates (CP12) in Burgess Hill and Mid Sussex from £109. Gas Safe registered, a digital certificate, and we arrange tenant access.",
     lead: "A landlord gas safety certificate (CP12) from JDH Gas starts at £109. By law, every gas appliance and flue you provide in a rented home must be checked every 12 months by a Gas Safe registered engineer. We do the check across Burgess Hill and Mid Sussex, arrange access with your tenants, and email you the certificate.",
-    image: "/images/work/manometer.jpg",
-    imageAlt: "A JDH Gas Services engineer from Burgess Hill pressure-testing the gas supply during a landlord gas safety check",
+    image: "/images/work/cp12-worcester-check.jpg",
+    imageAlt: "A JDH Gas Services engineer from Burgess Hill checking the controls on a Worcester boiler, with a gas hob below and the JDH Gas Safe mat on the worktop",
+    // Portrait photo: keep the engineer and the boiler controls in the landscape crop.
+    imagePosition: "50% 20%",
     serviceType: "Gas Safety Certificate (CP12)",
     glance: [
       { label: "Price", value: "From £109" },
