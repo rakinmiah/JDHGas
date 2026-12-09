@@ -229,6 +229,12 @@ Ellerton). Map pins + postcode prefixes updated (RH17 → Cuckfield; RH13 → "l
    `.github/workflows/indexnow.yml`, which submits every sitemap URL to api.indexnow.org after each successful
    Vercel Production deployment (or by hand: Actions → IndexNow → Run workflow). Bing Webmaster Tools then shows
    submissions under IndexNow. Don't rotate the key without updating both files.
+   **Page dates (Dec 2026):** the sitemap's `<lastmod>` comes from `src/lib/page-dates.json`, not the build
+   time. **After editing page content, run `npm run page-dates` and commit the JSON.** Each page's date moves
+   only when its own content changes (its entry in services-content/local-pages/help-content, or a fixed
+   page's own files; see `scripts/page-dates.mjs`). IndexNow then submits only pages dated on or after its
+   last successful run, so a deploy with no content change submits nothing. `npm run build` warns if the
+   JSON is out of step; `--seed` rebuilds every date from git history (needs a full clone).
    **Image alts (Dec 2026):** logos and reviewer photos now carry alt text for Bing's "alt missing" notice; all
    sit in aria-hidden wrappers or labelled controls. The homepage van photo keeps `alt=""` on purpose (Jamie).
 

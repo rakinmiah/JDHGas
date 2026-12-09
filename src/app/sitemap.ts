@@ -3,9 +3,14 @@ import { SITE } from "@/lib/site";
 import { SERVICE_CONTENT } from "@/lib/services-content";
 import { LOCAL_TOWNS } from "@/lib/local-pages";
 import { HELP_PAGES } from "@/lib/help-content";
+import PAGE_DATES from "@/lib/page-dates.json";
+
+// Real last-changed dates (scripts/page-dates.mjs). A page missing from the
+// file is new, so the build date is honest for it.
+const DATES: Record<string, { date: string }> = PAGE_DATES;
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const now = new Date().toISOString().slice(0, 10);
   // /terms and /cookie-policy are noindexed (Aug 2026 data panel) so they must
   // not be submitted here: sitemap + noindex together trigger GSC's
   // "excluded by noindex" indexing-issue emails.
@@ -34,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticRoutes, ...serviceRoutes, ...localRoutes, ...helpRoutes].map((path) => ({
     url: `${SITE.url}${path}`,
-    lastModified: now,
+    lastModified: DATES[path]?.date ?? now,
     changeFrequency: "monthly",
     priority: priority(path),
   }));

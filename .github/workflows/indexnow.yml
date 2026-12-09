@@ -7,13 +7,23 @@
 # hand from the Actions tab ("Run workflow"). The key is public by design: it
 # only proves we own the site, and lives at /f67ba55857a62386d9664fa33aa2f6a8.txt.
 #
-# It submits every URL in the sitemap (about 35). That is small, but IndexNow is
-# meant for changed pages, so don't run it by hand when nothing has changed.
+# It submits only pages whose sitemap <lastmod> is on or after the day of the
+# last successful submission. Those dates come from src/lib/page-dates.json
+# (scripts/page-dates.mjs), so a deploy that changes no page content submits
+# nothing. Running it by hand with "all pages" ticked submits the whole sitemap.
 name: IndexNow
 
 on:
   deployment_status:
   workflow_dispatch:
+    inputs:
+      all:
+        description: Submit every page in the sitemap, not just changed ones
+        type: boolean
+        default: false
+
+permissions:
+  actions: read
 
 jobs:
   submit:
@@ -31,13 +41,42 @@ jobs:
       - name: Check the key file is live
         run: curl -fsS "$SITE/$KEY.txt" | grep -qx "$KEY"
 
-      - name: Submit the sitemap URLs to IndexNow
+      - name: Find the last successful submission
+        id: since
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl -fsS "$SITE/sitemap.xml" \
-            | grep -o '<loc>[^<]*</loc>' | sed -e 's/<loc>//' -e 's#</loc>##' \
-            | jq -R . | jq -s . > urls.json
-          echo "Submitting $(jq length urls.json) URLs"
+          since=""
+          if [ "${{ github.event_name }}" != workflow_dispatch ] || [ "${{ inputs.all }}" != true ]; then
+            since=$(gh run list -R "$GITHUB_REPOSITORY" --workflow indexnow.yml --status success \
+              --limit 20 --json databaseId,createdAt \
+              --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID)][0].createdAt // \"\"" | cut -c1-10)
+          fi
+          echo "since=$since" >> "$GITHUB_OUTPUT"
+          echo "Submitting pages changed on or after: ${since:-(all pages)}"
+
+      - name: Submit the changed URLs to IndexNow
+        env:
+          SINCE: ${{ steps.since.outputs.since }}
+        run: |
+          set -euo pipefail
+          curl -fsS "$SITE/sitemap.xml" > sitemap.xml
+          python3 - <<'PY' > urls.json
+          import json, os, xml.etree.ElementTree as ET
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          since = os.environ.get("SINCE", "")
+          urls = []
+          for u in ET.parse("sitemap.xml").getroot().findall("s:url", ns):
+              loc = u.findtext("s:loc", namespaces=ns).strip()
+              mod = (u.findtext("s:lastmod", default="", namespaces=ns) or "")[:10]
+              if not since or not mod or mod >= since:
+                  urls.append(loc)
+          print(json.dumps(urls))
+          PY
+          n=$(jq length urls.json)
+          if [ "$n" = 0 ]; then echo "No page changed since $SINCE: nothing to submit."; exit 0; fi
+          echo "Submitting $n URLs:"; jq -r '.[]' urls.json
           jq -n --arg host "$HOST" --arg key "$KEY" --arg loc "$SITE/$KEY.txt" \
             --slurpfile urls urls.json \
             '{host: $host, key: $key, keyLocation: $loc, urlList: $urls[0]}' > body.json
