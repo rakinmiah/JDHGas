@@ -234,7 +234,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
         body: "Every gas appliance and flue you provide, and the pipework that feeds them. This is what that covers in a typical rented home.",
         bullets: [
           "We test the gas installation for leaks with a tightness test, so you know the pipework is sound.",
-          "We check each gas appliance you provide, such as the boiler, gas fire, hob or cooker, is working safely at the right gas pressure or gas rate.",
+          "We check each gas appliance you provide, such as the boiler, hob or cooker, is working safely at the right gas pressure or gas rate.",
           "We check every flue runs and ends safely, and test that fumes clear properly, so they leave the property instead of coming back into the room.",
           "We check each appliance has the air supply and ventilation it needs to burn safely.",
           "We test the safety devices that shut the gas off if something goes wrong.",
