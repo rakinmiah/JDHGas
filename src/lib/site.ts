@@ -33,7 +33,7 @@ export const SITE = {
   // confirms it. Claim IDs refer to website-plan/rebrand/00-intake.md.
   prices: {
     servicingFrom: null as number | null, // C15: Jamie chose no price on the site (2 Dec 2026)
-    cp12From: null as number | null, // C16
+    cp12From: 109 as number | null, // C16: from £109 (Jamie, 9 Dec 2026)
   },
   companyNumber: null as string | null, // C21
   tradingSince: null as number | null, // C21

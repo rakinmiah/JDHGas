@@ -212,39 +212,119 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     navTitle: "Gas safety certificates (CP12)",
     eyebrow: "Landlord gas safety certificates",
     h1: "Landlord gas safety certificates (CP12) in Burgess Hill",
-    metaTitle: "Landlord Gas Safety Certificate, Burgess Hill | JDH",
+    // Price shown (Jamie, 9 Dec 2026): from £109. AI answers for landlord
+    // searches picked firms that publish a CP12 price (AI check, 2 Dec 2026).
+    priceFrom: 109,
+    metaTitle: "Landlord Gas Safety Certificate (CP12) Burgess Hill | JDH",
     metaDescription:
-      "Landlord gas safety certificates (CP12) in Burgess Hill and Mid Sussex. Gas Safe registered checks, a digital certificate and a reminder before the next is due.",
-    lead: "A CP12, the Landlord Gas Safety Certificate, is a legal requirement. UK landlords must have every gas appliance, pipe and flue in a rented property checked every 12 months by a Gas Safe registered engineer. We carry out CP12 checks across Burgess Hill and Mid Sussex, with a digital certificate sent straight to you.",
+      "Landlord gas safety certificates (CP12) in Burgess Hill and Mid Sussex from £109. Gas Safe registered, a digital certificate, and we arrange tenant access.",
+    lead: "A landlord gas safety certificate (CP12) from JDH Gas starts at £109. By law, every gas appliance and flue you provide in a rented home must be checked every 12 months by a Gas Safe registered engineer. We do the check across Burgess Hill and Mid Sussex, arrange access with your tenants, and email you the certificate.",
     image: "/images/work/manometer.jpg",
     imageAlt: "A JDH Gas Services engineer from Burgess Hill pressure-testing the gas supply during a landlord gas safety check",
     serviceType: "Gas Safety Certificate (CP12)",
+    glance: [
+      { label: "Price", value: "From £109" },
+      { label: "Tenant access", value: "We arrange it for you" },
+      { label: "Certificate", value: "Digital, by email" },
+      { label: "Gas Safe registered", value: "No. 977838" },
+    ],
     blocks: [
       {
-        heading: "What the law requires",
+        heading: "What we check on a CP12",
+        body: "Every gas appliance and flue you provide, and the pipework that feeds them. This is what that covers in a typical rented home.",
         bullets: [
-          "An annual check of all gas appliances, pipework and flues (every 12 months)",
-          "A copy of the certificate given to existing tenants within 28 days of the check",
-          "A copy given to any new tenant before they move in",
-          "Records kept for at least two years",
+          "We test the gas installation for leaks with a tightness test, so you know the pipework is sound.",
+          "We check each gas appliance you provide, such as the boiler, gas fire, hob or cooker, is working safely at the right gas pressure or gas rate.",
+          "We check every flue runs and ends safely, and test that fumes clear properly, so they leave the property instead of coming back into the room.",
+          "We check each appliance has the air supply and ventilation it needs to burn safely.",
+          "We test the safety devices that shut the gas off if something goes wrong.",
+          "If something fails, we explain what it means and give you a quote to put it right. If an appliance is dangerous, the Gas Safe rules mean we have to make it safe there and then, and we tell you and your tenant why.",
+          "When the check is done, we email you the certificate. It lists every appliance checked, the results, and anything that needs action.",
         ],
       },
       {
-        heading: "For landlords and letting agents",
-        body: "One property or a whole portfolio, we make CP12s straightforward: a digital certificate by email, a reminder when your next one is due, and we're happy to liaise directly with tenants or your agent to arrange access.",
+        heading: "Tenant access, sorted",
+        body: "Send us the address and your tenant's contact details, and we agree a time with them directly, so you don't need to be there. If the property is managed by a letting agent, we can work with the agent instead. If we can't get in, we let you know straight away.",
       },
       {
-        heading: "Homeowners",
-        body: "You don't legally need a CP12 if you own your home, but an annual gas safety check is a sensible way to be sure your appliances are safe. Just ask and we'll sort it.",
+        heading: "The price",
+        body: "From £109. The price depends on how many gas appliances the property has, so tell us that when you get in touch and we confirm the price before we book you in.",
+      },
+      {
+        heading: "Renew early, keep your date",
+        body: "The check can be done up to two months before your current certificate runs out and still keep the same expiry date, so you lose nothing by booking early. We send a reminder when your next one is due.",
       },
     ],
+    evidence: {
+      heading: "What the law asks of landlords",
+      body: "These duties come from the Gas Safety (Installation and Use) Regulations 1998. Each point links to where the Health and Safety Executive (HSE) sets it out.",
+      points: [
+        {
+          text: "Every gas appliance and flue you provide needs a safety check every 12 months by a Gas Safe registered engineer.",
+          source: { label: "HSE: what needs a gas safety check", href: "https://www.hse.gov.uk/gas/landlords/safetycheckswhat.htm" },
+        },
+        {
+          text: "Existing tenants must get a copy of the record within 28 days of the check, and new tenants before they move in. An emailed copy is fine if the tenant agrees, but they can ask for paper.",
+          source: { label: "HSE: gas safety records", href: "https://www.hse.gov.uk/gas/landlords/gassaferecord.htm" },
+        },
+        {
+          text: "Keep each record for at least two years. A check done up to two months early keeps the original deadline.",
+          source: { label: "HSE: gas safety records", href: "https://www.hse.gov.uk/gas/landlords/gassaferecord.htm" },
+        },
+        {
+          text: "Appliances your tenant owns are their responsibility, but the pipework that feeds them is still yours.",
+          source: { label: "HSE: what needs a gas safety check", href: "https://www.hse.gov.uk/gas/landlords/safetycheckswhat.htm" },
+        },
+        {
+          text: "If a tenant won't give access, you must not force entry. HSE expects repeated, recorded attempts: a notice left at the property, a letter explaining the check, and copies of your correspondence.",
+          source: { label: "HSE: dealing with tenants", href: "https://www.hse.gov.uk/gas/landlords/dealing.htm" },
+        },
+        {
+          text: "Breaking the rules is a criminal offence. In the Crown Court, the maximum penalty is imprisonment, an unlimited fine, or both.",
+          source: { label: "HSE: landlords' duties (INDG285)", href: "https://books.hse.gov.uk/gempdf/indg285.pdf" },
+        },
+        {
+          text: "Section 21 'no fault' evictions ended in England on 1 May 2026, so older advice linking the gas certificate to a section 21 notice is out of date. The yearly check itself has not changed.",
+          source: { label: "GOV.UK: Renters' Rights Act roadmap", href: "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector" },
+        },
+      ],
+    },
+    // Word-for-word Google reviews that mention a gas safety certificate.
+    // Hove for Eros Negri is confirmed (seo/review-locations.md); Jeff
+    // Brockett's town is not, so none is shown.
+    serviceReviews: {
+      heading: "What customers say about our gas safety checks",
+      items: [
+        {
+          name: "Jeff Brockett",
+          text: "Jamie did boiler service and gas certificate.\nEfficient and thorough with the service and explained everything well. Jamie is very well mannered and I am more than happy to recommend.",
+        },
+        {
+          name: "Eros Negri",
+          town: "Hove",
+          text: "Fantastic service from Jamie! Communication was clear from the start, he arrived on time, and was professional, clean, and tidy throughout. He carefully explained everything and carried out the gas hob swap as well as a gas safety certificate efficiently. Highly skilled and reliable - couldn't recommend him more.",
+        },
+      ],
+    },
     faqs: [
-      { q: "What is a CP12 / landlord gas safety certificate?", a: "A CP12 is the Landlord Gas Safety Certificate. By law, landlords must have every gas appliance, pipe and flue in a rented property checked every 12 months by a Gas Safe registered engineer." },
-      { q: "How long is a gas safety certificate valid?", a: "A CP12 is valid for 12 months and must be renewed annually. You must give tenants a copy within 28 days of the check, and keep records for at least two years." },
-      { q: "Do homeowners need a gas safety certificate?", a: "No. A CP12 is a legal requirement only for landlords. Homeowners aren't required to have one, but an annual gas safety check is still well worth having." },
-      { q: "What does a CP12 cover?", a: "It covers all fixed gas appliances (boiler, cooker, fire), the gas pipework and the flues, checking they're safe, correctly installed and burning properly." },
-      { q: "How much is a landlord gas safety certificate?", a: "It depends on how many gas appliances need checking. Send us your postcode and the number of appliances and we'll give you a clear price." },
+      { q: "How much is a landlord gas safety certificate?", a: "From £109. The price depends on how many gas appliances the property has. Tell us that when you get in touch and we confirm the price before we book you in." },
+      { q: "Do you arrange access with my tenants?", a: "Yes. We contact your tenants, or your letting agent, and agree a time that suits them, so you don't need to be at the property." },
+      { q: "What is a CP12?", a: "A CP12 is the Landlord Gas Safety Certificate, also called a landlord gas safety record. By law, landlords must have every gas appliance and flue they provide in a rented home checked every 12 months by a Gas Safe registered engineer." },
+      { q: "How long is a gas safety certificate valid?", a: "12 months. You can have the next check done up to two months early and keep the same expiry date, so booking early costs you nothing." },
+      { q: "When do my tenants need a copy?", a: "Existing tenants within 28 days of the check, and new tenants before they move in. You can email it if the tenant agrees, but they can ask for a paper copy." },
+      { q: "What happens if an appliance fails?", a: "We explain what's wrong and give you a quote to put it right. If an appliance is dangerous, we have to make it safe there and then, which can mean turning it off, and we tell you and your tenant why." },
+      { q: "What if my tenant won't let you in?", a: "We let you know straight away. You must not force entry. HSE expects landlords to keep trying and keep a record: a notice at the property, a letter explaining the check, and copies of your messages." },
+      { q: "Do homeowners need a gas safety certificate?", a: "No. A CP12 is a legal requirement only for landlords. Homeowners don't need one, but a yearly gas safety check or boiler service is still well worth having." },
     ],
+    sources: [
+      { label: "HSE: landlords' responsibility for gas safety", href: "https://www.hse.gov.uk/gas/landlords/index.htm" },
+      { label: "HSE: what needs a gas safety check", href: "https://www.hse.gov.uk/gas/landlords/safetycheckswhat.htm" },
+      { label: "HSE: gas safety check records", href: "https://www.hse.gov.uk/gas/landlords/gassaferecord.htm" },
+      { label: "HSE: dealing with tenants", href: "https://www.hse.gov.uk/gas/landlords/dealing.htm" },
+      { label: "HSE: a guide to landlords' duties (INDG285)", href: "https://books.hse.gov.uk/gempdf/indg285.pdf" },
+      { label: "GOV.UK: implementing the Renters' Rights Act 2025", href: "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector" },
+    ],
+    reviewed: "Checked by Jamie Hannah, Gas Safe registered engineer (No. 977838), December 2026.",
   },
   {
     slug: "boiler-repairs",
