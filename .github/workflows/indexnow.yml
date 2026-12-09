@@ -1,0 +1,48 @@
+# Tells Bing (and the other IndexNow engines: Yandex, Seznam, Naver) about the
+# site's pages as soon as a new version is live, instead of waiting for a crawl.
+# Bing's index also feeds Copilot and ChatGPT search, so this keeps AI answers
+# closer to what the site says now.
+#
+# Runs when Vercel reports a successful Production deployment, and can be run by
+# hand from the Actions tab ("Run workflow"). The key is public by design: it
+# only proves we own the site, and lives at /f67ba55857a62386d9664fa33aa2f6a8.txt.
+#
+# It submits every URL in the sitemap (about 35). That is small, but IndexNow is
+# meant for changed pages, so don't run it by hand when nothing has changed.
+name: IndexNow
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+jobs:
+  submit:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SITE: https://www.jdhgas.co.uk
+      HOST: www.jdhgas.co.uk
+      KEY: f67ba55857a62386d9664fa33aa2f6a8
+    steps:
+      - name: Check the key file is live
+        run: curl -fsS "$SITE/$KEY.txt" | grep -qx "$KEY"
+
+      - name: Submit the sitemap URLs to IndexNow
+        run: |
+          set -euo pipefail
+          curl -fsS "$SITE/sitemap.xml" \
+            | grep -o '<loc>[^<]*</loc>' | sed -e 's/<loc>//' -e 's#</loc>##' \
+            | jq -R . | jq -s . > urls.json
+          echo "Submitting $(jq length urls.json) URLs"
+          jq -n --arg host "$HOST" --arg key "$KEY" --arg loc "$SITE/$KEY.txt" \
+            --slurpfile urls urls.json \
+            '{host: $host, key: $key, keyLocation: $loc, urlList: $urls[0]}' > body.json
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @body.json)
+          echo "IndexNow answered HTTP $code"
+          # 200 = accepted, 202 = accepted, key still being checked.
+          if [ "$code" != 200 ] && [ "$code" != 202 ]; then cat resp.txt; exit 1; fi

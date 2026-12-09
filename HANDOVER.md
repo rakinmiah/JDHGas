@@ -225,6 +225,13 @@ Ellerton). Map pins + postcode prefixes updated (RH17 → Cuckfield; RH13 → "l
    `/services/boiler-strip-down-service` 308-redirects to `/services/boiler-servicing`
    (`next.config.ts`). The old page had 0 Search Console impressions in 16 months.
 
+0b. **IndexNow (Dec 2026).** Key file `public/f67ba55857a62386d9664fa33aa2f6a8.txt` (public by design) and
+   `.github/workflows/indexnow.yml`, which submits every sitemap URL to api.indexnow.org after each successful
+   Vercel Production deployment (or by hand: Actions → IndexNow → Run workflow). Bing Webmaster Tools then shows
+   submissions under IndexNow. Don't rotate the key without updating both files.
+   **Image alts (Dec 2026):** logos and reviewer photos now carry alt text for Bing's "alt missing" notice; all
+   sit in aria-hidden wrappers or labelled controls. The homepage van photo keeps `alt=""` on purpose (Jamie).
+
 1. **Chris Jarvest review (Lindfield)** — Jamie's reply confirms Lindfield, but the
    review *text* hasn't been captured yet. Lindfield is the one new town with no
    review. Needs the full text from the GBP reviews screen (never invent it).
