@@ -226,8 +226,8 @@ Ellerton). Map pins + postcode prefixes updated (RH17 → Cuckfield; RH13 → "l
    (`next.config.ts`). The old page had 0 Search Console impressions in 16 months.
 
 0b. **IndexNow (Dec 2026).** Key file `public/f67ba55857a62386d9664fa33aa2f6a8.txt` (public by design) and
-   `.github/workflows/indexnow.yml`, which submits every sitemap URL to api.indexnow.org after each successful
-   Vercel Production deployment (or by hand: Actions → IndexNow → Run workflow). Bing Webmaster Tools then shows
+   `.github/workflows/indexnow.yml`, which submits changed sitemap URLs to api.indexnow.org after each successful
+   Vercel Production deployment (or by hand: Actions → IndexNow → Run workflow; tick "all pages" to send everything). Bing Webmaster Tools then shows
    submissions under IndexNow. Don't rotate the key without updating both files.
    **Page dates (Dec 2026):** the sitemap's `<lastmod>` comes from `src/lib/page-dates.json`, not the build
    time. **After editing page content, run `npm run page-dates` and commit the JSON.** Each page's date moves
