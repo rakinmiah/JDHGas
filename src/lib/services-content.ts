@@ -55,7 +55,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       "Gas Safe boiler servicing in Burgess Hill and Mid Sussex. Your first service is a full strip-down, with flue gas analysis and a written record for your warranty.",
     lead: "Your first boiler service with JDH Gas is a full strip-down. We take the boiler apart, clean the burner and heat exchanger, run a flue gas analysis and test every safety device, which takes 1 to 2 hours. You choose a four-hour arrival slot when you book, and you get a written record that keeps your manufacturer's warranty valid.",
     image: "/images/work/bosch-service.jpg",
-    imageAlt: "A JDH Gas Services engineer servicing the internals of a boiler during an annual service in Burgess Hill",
+    imageAlt: "A JDH Gas Services engineer from Burgess Hill servicing the internals of a boiler during an annual service",
     serviceType: "Boiler Servicing",
     glance: [
       { label: "First service", value: "Full strip-down, 1 to 2 hours" },
@@ -217,7 +217,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       "Landlord gas safety certificates (CP12) in Burgess Hill and Mid Sussex. Gas Safe registered checks, a digital certificate and a reminder before the next is due.",
     lead: "A CP12, the Landlord Gas Safety Certificate, is a legal requirement. UK landlords must have every gas appliance, pipe and flue in a rented property checked every 12 months by a Gas Safe registered engineer. We carry out CP12 checks across Burgess Hill and Mid Sussex, with a digital certificate sent straight to you.",
     image: "/images/work/manometer.jpg",
-    imageAlt: "Gas pressure test being carried out as part of a landlord gas safety check in Burgess Hill",
+    imageAlt: "A JDH Gas Services engineer from Burgess Hill pressure-testing the gas supply during a landlord gas safety check",
     serviceType: "Gas Safety Certificate (CP12)",
     blocks: [
       {
@@ -256,7 +256,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       "Boiler and heating repairs in Burgess Hill from Gas Safe registered experts. No heating, no hot water, leaks, pressure loss or fault codes, on all major makes.",
     lead: "If your boiler's stopped, your heating's gone cold or you've lost hot water, we carry out fast, reliable repairs on boilers and full heating systems, on every major make. Tell us what's happening (a photo of the boiler and any fault code helps) and we'll get you booked in quickly and give you an honest answer on what it needs.",
     image: "/images/work/analyser-worcester.jpg",
-    imageAlt: "Diagnosing a boiler fault with a flue gas analyser during a repair in Burgess Hill",
+    imageAlt: "A JDH Gas Services engineer from Burgess Hill diagnosing a boiler fault with a flue gas analyser",
     serviceType: "Heating System & Boiler Repair",
     blocks: [
       {
@@ -316,7 +316,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       "Boiler and heating installation in Burgess Hill by Gas Safe registered JDH Gas Services. Honest advice, a clear fixed quote and a careful, tidy install.",
     lead: "From a like-for-like boiler swap to a full new heating system, fitted properly. We specialise in Glow-worm, Vaillant, Ideal and Worcester Bosch, and we'll help you choose the right boiler for your home and budget, with honest advice and a clear, fixed quote before any work starts.",
     image: "/images/work/ideal-install.jpg",
-    imageAlt: "A new boiler freshly installed by JDH Gas in Burgess Hill",
+    imageAlt: "A new boiler installed by JDH Gas Services of Burgess Hill",
     serviceType: "Boiler Installation",
     blocks: [
       {
@@ -360,7 +360,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       "Gas hob and cooker fitting in Burgess Hill by Gas Safe registered JDH Gas Services. Safe connection, tightness testing and removal of your old appliance.",
     lead: "By law, gas hobs and cookers must be installed by a Gas Safe registered engineer. We fit new gas hobs and cookers, safely remove old ones, and tightness-test the connection so you know it's safe to use. Happy to fit an appliance you've already bought. Just send us the details.",
     image: "/images/work/gas-hob.jpg",
-    imageAlt: "Newly installed gas hob safety-checked and tested by JDH Gas in Burgess Hill",
+    imageAlt: "A newly installed gas hob, safety-checked and tested by JDH Gas Services of Burgess Hill",
     serviceType: "Gas Appliance Installation",
     blocks: [
       {
