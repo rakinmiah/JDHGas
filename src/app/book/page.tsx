@@ -84,6 +84,18 @@ export default function BookPage() {
           <div className="mx-auto max-w-3xl">
             <h2 id="booking-h" className="sr-only">Booking calendar</h2>
             <BookingWidget />
+            {/* The number inside the ServiceM8 frame can't start a call (browsers
+                block tel: links in embedded frames), so this one sits outside it. */}
+            <p className="mt-3 text-center text-sm text-inverse/70">
+              Prefer to book by phone?{" "}
+              <a
+                href={SITE.phoneHref}
+                aria-label={`Call JDH Gas on ${SITE.phoneDisplay}`}
+                className="inline-flex items-center gap-1.5 font-semibold text-inverse underline underline-offset-2 hover:text-flame"
+              >
+                <Phone className="h-3.5 w-3.5" aria-hidden /> {SITE.phoneDisplay}
+              </a>
+            </p>
             <p className="mt-3 text-center text-sm text-inverse/70 md:hidden">
               Need a repair, certificate or install instead?{" "}
               <Link href="/contact" className="font-semibold text-inverse underline underline-offset-2">
