@@ -6,7 +6,7 @@
  *   /images/home came from the web and are deliberately left out).
  * - Boilers and mats only: Jamie asked (1 Dec 2026) for no photos with him in
  *   them on this page. Exception: he sent the Worcester settings shot himself
- *   for this page (7 Dec 2026). Near-duplicate shots are left out (the Ideal install shot duplicated the
+ *   for this page (7 Dec 2026), and the boiler controls shot (his hand only) for /services and this page (10 Dec 2026), cropped above the mat so the old mobile number isn't the number people read. Near-duplicate shots are left out (the Ideal install shot duplicated the
  *   Ideal Logic one, so Jamie swapped it for his flue gas test, 3 Dec 2026); add new jobs at the
  *   top of their group so the page stays current.
  */
@@ -30,6 +30,7 @@ export const WORK_GROUPS: WorkGroup[] = [
     title: "Serviced, tested and left tidy",
     intro: "Finished jobs on every major make, each one with our JDH mat down.",
     photos: [
+      { src: "/images/work/boiler-control-check.jpg", w: 1500, h: 1000, caption: "Checking the boiler controls after a service" },
       { src: "/images/work/worcester-kitchen-tidy.jpg", w: 1200, h: 1600, caption: "Worcester Bosch boiler, finished and left tidy" },
       { src: "/images/work/worcester-settings-check.jpg", w: 1200, h: 1600, caption: "Setting up and testing a Worcester Bosch boiler" },
       { src: "/images/work/worcester-greenstar-cupboard.jpg", w: 1200, h: 1600, caption: "Worcester Greenstar, serviced and left tidy" },
