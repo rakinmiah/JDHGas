@@ -64,7 +64,7 @@ export default async function ServicesHub() {
         crumbs={[{ label: "Services", href: "/services" }]}
         image="/images/work/services-hero-worcester-controls.jpg"
         imageAlt="A JDH Gas Services engineer checking the controls on a Worcester Bosch boiler after a service"
-        imagePosition="50% 28%"
+        imagePosition="50% 10%"
         rating={rating}
         reviewCount={count}
         reviews={reviews}
