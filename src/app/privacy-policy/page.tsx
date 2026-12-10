@@ -46,7 +46,7 @@ export default function PrivacyPolicy() {
       <ul>
         <li><strong>Resend</strong>: delivers enquiry emails to us.</li>
         <li><strong>Vercel</strong>: hosts this website.</li>
-        <li><strong>QuoteLion (GrowthLion, a trading name of Off The Tools Ltd)</strong>: runs the online booking calendar on the booking page (/book). If you book a boiler service there, the details you enter are collected and processed by them to arrange your visit.</li>
+        <li><strong>ServiceM8</strong>: runs the online booking calendar on the booking page (/book), and Stripe takes the card payment through it. If you book a boiler service there, the details you enter are collected and processed by them to arrange your visit and take your payment.</li>
         <li><strong>CARTO and OpenStreetMap</strong>: supply the background images on our coverage maps. Your browser fetches them directly, so they receive your IP address, as any website you load does. They don&apos;t set cookies.</li>
         <li><strong>Google Analytics</strong>: provides anonymous website usage statistics. It uses cookies only if you accept them; if you decline, it still collects anonymous, cookieless measurements that don&apos;t identify you.</li>
         <li><strong>Microsoft Clarity</strong>: provides anonymised heatmaps and session insights, only if you accept. It masks all text and form fields, so nothing you type is recorded, and it does not identify you.</li>

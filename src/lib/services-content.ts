@@ -51,7 +51,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     eyebrow: "Boiler servicing",
     h1: "Boiler servicing in Burgess Hill",
     // No price on the page (Jamie, 2 Dec 2026): the page sells on value; the
-    // price is given at booking (BookLion) or on the phone.
+    // price is given at booking (ServiceM8) or on the phone.
     metaTitle: "Boiler Service in Burgess Hill | JDH Gas Services",
     metaDescription:
       "Gas Safe boiler servicing in Burgess Hill and Mid Sussex. Your first service is a full strip-down, with flue gas analysis and a written record for your warranty.",
