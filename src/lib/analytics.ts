@@ -12,12 +12,11 @@
 //   phone_click      a call CTA was pressed       (any tel: link, site-wide)
 //   enquiry_submit   an enquiry form was sent      ({ form: "contact" | "home_enquiry" })
 //
-// Online booking (/book, the QuoteLion widget) adds intent signals. They are
-// NOT conversions: the widget never tells us a booking was completed, so
-// confirmed bookings only exist in QuoteLion / ServiceM8.
+// Online booking (/book, the ServiceM8 booking page) adds one intent signal. It is
+// NOT a conversion: ServiceM8 never tells us a booking was completed, so
+// confirmed bookings only exist in ServiceM8. (booking_start / booking_step were
+// BookLion-only and stopped firing when /book moved to ServiceM8, Dec 2026.)
 //
-//   booking_start          first step change inside the booking widget
-//   booking_step           every step change ({ step: 1, 2, 3… screens deep })
 //   booking_open_external  the "open it in a new tab" fallback link
 //
 // Homepage intent signals (also not conversions), fired declaratively by the
