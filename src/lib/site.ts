@@ -15,6 +15,8 @@ export const SITE = {
   gasSafe: "977838",
   instagram: "https://www.instagram.com/jdhgasservices/",
   facebook: "https://www.facebook.com/JDHGasServices/",
+  // Checkatrade profile (member since Dec 2026). In SiteJsonLd sameAs so Google and AI tools tie it to this business.
+  checkatrade: "https://www.checkatrade.com/trades/jdhgasservices",
   locality: "Burgess Hill",
   region: "West Sussex",
   postcodeArea: "RH15",
