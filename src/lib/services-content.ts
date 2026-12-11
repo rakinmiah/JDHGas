@@ -294,19 +294,25 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       ],
     },
     // Word-for-word Google reviews that mention a gas safety certificate.
-    // Hove for Eros Negri is confirmed (seo/review-locations.md); Jeff
-    // Brockett's town is not, so none is shown.
+    // Towns confirmed by Jamie (owner-reply sign-offs, and in chat 11 Dec 2026
+    // for Susana Lourenço); see seo/review-locations.md.
     serviceReviews: {
       heading: "What customers say about our gas safety checks",
       items: [
         {
           name: "Jeff Brockett",
+          town: "Burgess Hill",
           text: "Jamie did boiler service and gas certificate.\nEfficient and thorough with the service and explained everything well. Jamie is very well mannered and I am more than happy to recommend.",
         },
         {
           name: "Eros Negri",
           town: "Hove",
           text: "Fantastic service from Jamie! Communication was clear from the start, he arrived on time, and was professional, clean, and tidy throughout. He carefully explained everything and carried out the gas hob swap as well as a gas safety certificate efficiently. Highly skilled and reliable - couldn't recommend him more.",
+        },
+        {
+          name: "Susana Lourenço",
+          town: "Ardingly",
+          text: "Really happy with the service!  Jamie was friendly, professional and approachable, with great communication throughout. He carried out the annual gas safety check and boiler service thoroughly and efficiently, taking the time to explain everything clearly. Would highly recommend",
         },
       ],
     },
@@ -387,6 +393,15 @@ export const SERVICE_CONTENT: ServiceContent[] = [
         {
           name: "Ellie Naicker",
           text: "Outstanding service from Jamie! He came out to look at my boiler, arrived promptly and was extremely helpful. Ordered the part and came back not even a day later to fit. Definitely would recommend to anyone — thank you so much again!",
+        },
+        {
+          name: "susan swinney",
+          text: "Jamie was so polite and professional. He fixed the leak in our boiler and left the job spotlessly clean.  He kept us informed of when he would be coming.  No hesitation in recommending Jamie for any boiler work",
+        },
+        {
+          name: "Rachel Halliday",
+          town: "Burgess Hill",
+          text: "Can’t fault Jamie what so ever. What a lovely guy. He has completed a fault and a service on my boiler on different occasions. Easy to book in, turns up promptly with a message prior to say he is on his way.\nLeaves the place clean and tidy once finished. Highly recommend",
         },
       ],
     },

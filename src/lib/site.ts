@@ -166,7 +166,7 @@ export const REVIEWS = [
     color: "#b45309",
     date: "May 2026",
     source: "Google review",
-    text: "Fantastic service from Jamie! Communication was clear from the start, he arrived on time, and was professional, clean and tidy throughout. He carefully explained everything and carried out the gas hob swap.",
+    text: "Fantastic service from Jamie! Communication was clear from the start, he arrived on time, and was professional, clean, and tidy throughout. He carefully explained everything and carried out the gas hob swap as well as a gas safety certificate efficiently. Highly skilled and reliable - couldn't recommend him more.",
   },
   {
     name: "Ellie Naicker",

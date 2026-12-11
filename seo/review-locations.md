@@ -117,3 +117,28 @@ _For refreshing the site's review set. All 5★. `[…]` = clamped behind "See m
 - **3 long reviews still clamped** (full text not captured): Marie-Louise Lerm (#28), Carla Baldry (#33). _(Chris Pasmore #35 and the rest came through full.)_ If we want to feature these, Jamie can click "See more" on them and I'll grab the rest — but none are town-tagged, so not blocking.
 - **Star-only (no text):** Ilona Mathie, Kevin Murray, John Piggott, Simon Hemsworth.
 - **Privacy:** the public profile shows the full street address (247 Chantonbury Rd, RH15 9HQ). The site stays locality-level; switching the GBP to a service-area business would hide the street address if Jamie prefers.
+
+---
+
+## 11 Dec 2026 update (newest 50 Google reviews read on Google Maps; profile shows 5.0 from 115)
+
+Town sources: **Jamie in chat (11 Dec 2026)** for the newest reviews, and **owner-reply sign-offs** ("Jamie JDH Gas Services <Town>") for older ones. Text copied word for word from Google.
+
+| Reviewer (as on Google) | Town | Source | Used on |
+|---|---|---|---|
+| Paul S | Haywards Heath | Jamie, chat | `/haywards-heath` |
+| Cobie VH | Haywards Heath | Jamie, chat | `/haywards-heath` |
+| John Carter | Haywards Heath | Jamie, chat | not used (short) |
+| Carole Clayton | Haywards Heath | Jamie, chat | not used (asks her service-plan company to send Jamie, confusing for direct customers) |
+| Nicole Wood | Haywards Heath | owner reply | `/haywards-heath` |
+| Emma Covey | Haywards Heath | owner reply | `/haywards-heath` |
+| Philippe Grevoz | Hassocks | Jamie, chat | `/hassocks` |
+| NIGEL | Hassocks | Jamie, chat | not used (short) |
+| Adam | Hassocks | owner reply | `/hassocks` |
+| Sabrina Edwards | Lewes | owner reply | `/lewes` |
+| Susana Lourenço | Ardingly (near Haywards Heath) | Jamie, chat | CP12 page |
+| Rachel Halliday | Burgess Hill | Jamie, chat | repairs page |
+| Jeff Brockett | Burgess Hill | owner reply | CP12 page (town now shown) |
+| Stuart Ralph | Burgess Hill | owner reply | not used yet |
+| Ryan Ivatt, Gez Wilmot | Brighton | Jamie, chat | not used (no Brighton page; Gez's text shows clipped on Maps) |
+| susan swinney | not known | | repairs page (no town shown) |

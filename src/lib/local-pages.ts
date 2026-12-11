@@ -102,6 +102,22 @@ export const LOCAL_TOWNS: Town[] = [
         name: "Clare O",
         text: "Jamie arrived within the time frame given and was friendly, polite and efficient - did the boiler service and discussed the outcome. Really good experience and would recommend 😊 thanks so much!",
       },
+      {
+        name: "Paul S",
+        text: "What a great service, excellent communication, before during and after. Couldn’t recommend Jamie highly enough.",
+      },
+      {
+        name: "Cobie VH",
+        text: "Jamie’s has great communication. Extremely polite and helpful. Very thorough work and I wouldn’t have known he was here most of the time. Very tidy and considerate. I highly recommend Jamie.",
+      },
+      {
+        name: "Nicole Wood",
+        text: "Jamie completed a boiler service and notified me of a leak. He contacted the cover provider and got authorisation to proceed with the work which he was able to do straight away. He was very friendly and professional, I wouldn't hesitate to use him again or recommend to others.",
+      },
+      {
+        name: "Emma Covey",
+        text: "Jamie did a fantastic job and not only identified some issues with our boiler but worked with the mains gas supplier to resolve everything.   Very personable and efficient.",
+      },
     ],
     faqs: [
       {
@@ -148,6 +164,14 @@ export const LOCAL_TOWNS: Town[] = [
       {
         name: "Ann Karlsson",
         text: "Jamie was very professional and turned up on time. He also carried out some work which was needed.",
+      },
+      {
+        name: "Philippe Grevoz",
+        text: "A very committed and determined engineer. The issue with my boiler was complex and new to him but instead of giving up or handing the problem over to someone else he studied and tested things until it was fixed!",
+      },
+      {
+        name: "Adam",
+        text: "Jamie conducted my annual boiler service. Easy to book with good communication prior to the visit. Thorough and friendly service. Easy to recommend.",
       },
     ],
     faqs: [
@@ -303,6 +327,10 @@ export const LOCAL_TOWNS: Town[] = [
       {
         name: "Gary Eke",
         text: "Jamie first visited us under our Ovo cover to fix a fault with our boiler that was left over from a previous plumber. He was extremely professional, personable and friendly, not to mention meticulous. After carefully working through the faults, he was able to find the cause of the problem and came back at the earliest opportunity with a replacement part to solve the problem. We have already had him back to fix an issue with our radiators! Can't recommend Jamie highly enough.",
+      },
+      {
+        name: "Sabrina Edwards",
+        text: "Jamie was excellent, did a very thorough job with our boiler service & even had an unexpected replacement part to hand right away! We recommend him highly & will call him first for any issues with our system.",
       },
     ],
     faqs: [
