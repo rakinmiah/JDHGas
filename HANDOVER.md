@@ -12,8 +12,8 @@ Read this first, then `AGENTS.md`. Deeper reference lives in `design-system/`,
 **JDH Gas Services** — Jamie Hannah, a sole-trader **Gas Safe registered engineer
 (reg. 977838)** based in **Burgess Hill, West Sussex**. Homeowners + landlords.
 
-- Services: boiler servicing (**no price on the site**, Jamie's decision 2 Dec 2026: the page sells on value and
-  BookLion shows the price at booking; he is not VAT registered), landlord gas
+- Services: boiler servicing (**from £109 shown**, Jamie 14 Dec 2026: in-depth service £109, 1 to 1.5 hours, or full
+  strip-down £139, 1.5 to 2.5 hours; only "from £109" appears on the site; he is not VAT registered), landlord gas
   safety certificates (CP12), boiler & heating repairs, boiler/heating
   installation, gas hob & cooker installs.
 - Phone **01444 670 101** (office landline, the main number since 20 Nov 2026: every call
@@ -219,8 +219,9 @@ Ellerton). Map pins + postcode prefixes updated (RH17 → Cuckfield; RH13 → "l
    uses BookLion, so the site keeps it (`BOOKING_LIVE = true` in `src/lib/booking.ts`). Check the BookLion
    settings if the message persists. Arrival is a four-hour slot chosen at booking (Jamie, 2 Dec 2026);
    the servicing page and `/book` both say so. The site shows no service price by choice.
-   **Strip-down merged into servicing (2 Dec 2026):** a customer's FIRST service is a full strip-down taking 1 to
-   2 hours (Jamie); later years differ, so copy must never say "every service is a strip-down". Parts are quoted
+   **Servicing options (14 Dec 2026, replaces the 2 Dec model):** two choices, in-depth (£109, 1 to 1.5 hours, full
+   safety checks) and full strip-down (£139, 1.5 to 2.5 hours, "goes the extra mile"). The first visit is NOT always
+   a strip-down. The site shows only "from £109". Parts are quoted
    separately and are not mentioned beyond "we give you a quote first". The old
    `/services/boiler-strip-down-service` 308-redirects to `/services/boiler-servicing`
    (`next.config.ts`). The old page had 0 Search Console impressions in 16 months.

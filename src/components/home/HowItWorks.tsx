@@ -59,7 +59,7 @@ export function HowItWorks() {
             },
             {
               title: "Your service",
-              text: "Flue gas analysis, internal checks and safety tests. Your first service is a full strip-down, taking 1 to 2 hours.",
+              text: "Flue gas analysis, internal checks and safety tests. An in-depth service takes 1 to 1.5 hours, a full strip-down 1.5 to 2.5.",
             },
             {
               title: "Your record",

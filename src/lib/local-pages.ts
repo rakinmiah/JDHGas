@@ -89,7 +89,7 @@ export const LOCAL_TOWNS: Town[] = [
       "gas-safety-certificate":
         "Haywards Heath has a busy rental market around the station and town centre, so we keep landlord CP12s simple: a digital certificate by email, a free reminder when the next one's due, and we'll arrange access directly with your tenants or letting agent.",
       "boiler-servicing":
-        "Haywards Heath homes run from older floor-standing boilers in the Victorian terraces to modern combis on the newer estates. Whatever the age, your first service with us is a full strip-down: 1 to 2 hours with the burner out and the heat exchanger cleaned, plus a flue gas analysis and a written record for your warranty.",
+        "Haywards Heath homes run from older floor-standing boilers in the Victorian terraces to modern combis on the newer estates. Whatever the age, every service with us includes full safety checks, a flue gas analysis and a written record for your warranty, from £109. For a deeper clean, a full strip-down takes the burner out and cleans the heat exchanger.",
     },
     blurb:
       "Victorian terraces by the station, newer estates, and simple CP12s for the town's busy rental market.",
@@ -130,7 +130,7 @@ export const LOCAL_TOWNS: Town[] = [
       },
       {
         q: "What does a boiler service in Haywards Heath include?",
-        a: "Your first service with us is a full strip-down. We take out the burner, clean the heat exchanger, check the seals and electrodes, and run a flue gas analysis. It takes 1 to 2 hours, and you get a written record that keeps your manufacturer's warranty valid.",
+        a: "Every service includes full safety checks, a flue gas analysis and a written record that keeps your manufacturer's warranty valid. Our in-depth service starts at £109 and takes 1 to 1.5 hours. A full strip-down goes further: we take out the burner, clean the heat exchanger and check the seals and electrodes, which takes 1.5 to 2.5 hours.",
       },
     ],
   },
@@ -152,7 +152,7 @@ export const LOCAL_TOWNS: Town[] = [
       "gas-safety-certificate":
         "Plenty of Hassocks homes near the station are let to Brighton and London commuters, so we keep landlord CP12s painless: flexible access around tenants, a digital certificate the same day where we can, and a reminder before the next one's due.",
       "boiler-servicing":
-        "Hassocks is only a few minutes from our Burgess Hill base, so your engineer isn't rushing between jobs. Your first service with us is a full strip-down taking 1 to 2 hours, with every reading written down and the record kept on file for next year.",
+        "Hassocks is only a few minutes from our Burgess Hill base, so your engineer isn't rushing between jobs. Every service, from £109, comes with full safety checks and every reading written down, with the record kept on file for next year.",
     },
     blurb:
       "One of our closest patches, only a quick trip from Burgess Hill, Stonepound to the Keymer side.",
@@ -185,7 +185,7 @@ export const LOCAL_TOWNS: Town[] = [
       },
       {
         q: "How long does a boiler service take in Hassocks?",
-        a: "Your first service with us takes 1 to 2 hours, because it's a full strip-down: the boiler is opened up, the burner and heat exchanger are cleaned, and every reading is recorded. We remind you when the next one is due.",
+        a: "Our in-depth service takes 1 to 1.5 hours, and a full strip-down, where the burner and heat exchanger are cleaned, takes 1.5 to 2.5 hours. Every reading is recorded, and we remind you when the next one is due.",
       },
     ],
   },

@@ -34,7 +34,7 @@ export const SITE = {
   // Gated facts. Each renders nothing (or its honest fallback) until Jamie
   // confirms it. Claim IDs refer to website-plan/rebrand/00-intake.md.
   prices: {
-    servicingFrom: null as number | null, // C15: Jamie chose no price on the site (2 Dec 2026)
+    servicingFrom: 109 as number | null, // C15: from £109 shown (Jamie, 14 Dec 2026)
     cp12From: 109 as number | null, // C16: from £109 (Jamie, 9 Dec 2026)
   },
   companyNumber: null as string | null, // C21
@@ -76,7 +76,7 @@ export const SERVICES = [
   {
     title: "Boiler servicing",
     blurb:
-      "Yearly servicing that keeps your warranty valid, starting with a full strip-down on your first visit.",
+      "Yearly servicing from £109 that keeps your warranty valid: an in-depth service or a full strip-down.",
     href: "/services/boiler-servicing",
     icon: "Flame",
   },
@@ -229,7 +229,7 @@ export const FAQS: HomeFaq[] = [
     q: "How much is a boiler service?",
     a:
       SITE.prices.servicingFrom != null
-        ? `A boiler service starts from £${SITE.prices.servicingFrom}. The exact price depends on your boiler, and you'll know it before you book. If anything needs repairing, you get a clear quote before any extra work.`
+        ? `A boiler service starts from £${SITE.prices.servicingFrom} for our in-depth service. You choose between that and a full strip-down when you book, and see the price before you pay. If anything needs repairing, you get a clear quote before any extra work.`
         : "It depends on your boiler. Call or WhatsApp us and we'll give you a price before you book. If anything needs fixing, you'll get a quote before we do any extra work.",
   },
   {
