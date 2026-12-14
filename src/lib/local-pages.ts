@@ -248,8 +248,8 @@ export const LOCAL_TOWNS: Town[] = [
     photoPosition: "50% 100%",
     reviews: [
       {
-        name: "Emma Buckwell",
-        text: "Jamie came through Ovo to look at our boiler after the first guy couldn't fix it. He managed to get our heating working again and sorted the problem. Jamie is a very polite, friendly young man and very professional. Would certainly recommend him. Left it tidy too.",
+        name: "Kieron McKeown",
+        text: "Jamie was great from start to finish! Service was above expected and finished result was exactly what we needed",
       },
     ],
     faqs: [
