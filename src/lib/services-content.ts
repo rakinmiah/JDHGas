@@ -387,8 +387,9 @@ export const SERVICE_CONTENT: ServiceContent[] = [
           text: "Jamie arranged to fix my boiler very promptly. He arranged the part needed before arriving and diagnosed the problem efficiently and conscientiously. He also spotted another issue that hadn't been noticed by other engineers and remediated. Would thoroughly recommend Jamie for all boiler engineering work.",
         },
         {
-          name: "Emma Buckwell",
-          text: "Jamie came through Ovo to look at our boiler after the first guy couldn't fix it. He managed to get our heating working again and sorted the problem. Jamie is a very polite, friendly young man and very professional. Would certainly recommend him. Left it tidy too.",
+          name: "Philippe Grevoz",
+          town: "Hassocks",
+          text: "A very committed and determined engineer. The issue with my boiler was complex and new to him but instead of giving up or handing the problem over to someone else he studied and tested things until it was fixed!",
         },
         {
           name: "Ellie Naicker",

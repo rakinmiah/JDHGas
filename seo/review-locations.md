@@ -144,3 +144,4 @@ Town sources: **Jamie in chat (11 Dec 2026)** for the newest reviews, and **owne
 | susan swinney | not known | | repairs page (no town shown) |
 
 **14 Dec 2026:** `/portslade` now shows **Kieron McKeown** (Portslade: Jamie in chat, and his GBP owner reply signs off "Portslade"; text copied word for word from Google Maps) instead of Emma Buckwell, at Jamie's request. Emma's review stays on the repairs page and in the general list, with no town shown.
+**14 Dec 2026 (later):** Emma Buckwell also removed from the repairs page at Jamie's request; replaced by **Philippe Grevoz** (Hassocks, confirmed 11 Dec). Emma's review now only appears in the general fallback list in `site.ts`.
