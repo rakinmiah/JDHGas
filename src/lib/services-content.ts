@@ -52,8 +52,8 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     h1: "Boiler servicing in Burgess Hill",
     // From £109 shown (Jamie, 14 Dec 2026), replacing the no-price decision of
     // 2 Dec. Two options: in-depth (£109, 1 to 1.5 hours) and full strip-down
-    // (£139, 1.5 to 2.5 hours); only "from £109" is shown, the strip-down price
-    // appears at booking. The first visit is NOT always a strip-down.
+    // (£139, 1.5 to 2.5 hours); both prices shown, "from £109" leads (Jamie,
+    // 14 Dec 2026). The first visit is NOT always a strip-down.
     priceFrom: 109,
     metaTitle: "Boiler Service in Burgess Hill from £109 | JDH Gas",
     metaDescription:
@@ -80,7 +80,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
           },
           {
             title: "Full strip-down service",
-            body: "Everything in the in-depth service, and we go the extra mile: the boiler is taken apart and cleaned inside. Takes 1.5 to 2.5 hours.",
+            body: "Everything in the in-depth service, and we go the extra mile: the boiler is taken apart and cleaned inside. Takes 1.5 to 2.5 hours. £139.",
             icon: "Cog",
           },
           {
@@ -211,7 +211,7 @@ export const SERVICE_CONTENT: ServiceContent[] = [
       ],
     },
     faqs: [
-      { q: "How much is a boiler service?", a: "From £109 for our in-depth service. You choose between the in-depth service and a full strip-down when you book, and see the price before you pay. We are not VAT registered, so there is no VAT to add. If a part needs replacing, you get the price first and we only go ahead if you agree." },
+      { q: "How much is a boiler service?", a: "£109 for our in-depth service, or £139 for a full strip-down. You choose when you book. We are not VAT registered, so there is no VAT to add. If a part needs replacing, you get the price first and we only go ahead if you agree." },
       { q: "How long does a boiler service take?", a: "Our in-depth service takes 1 to 1.5 hours, and a full strip-down 1.5 to 2.5 hours. The Energy Saving Trust says a service can take around 40 minutes to an hour. Ours take longer because we run full safety checks and record every reading." },
       { q: "What time will you arrive?", a: "Within the four-hour slot you choose when you book. Please make sure we can get to the boiler and see where the flue comes out." },
       { q: "How often should a boiler be serviced?", a: "Once every 12 months. The Health and Safety Executive advises an annual service by a Gas Safe registered engineer, and most boiler warranties require one." },

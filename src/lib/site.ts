@@ -229,7 +229,7 @@ export const FAQS: HomeFaq[] = [
     q: "How much is a boiler service?",
     a:
       SITE.prices.servicingFrom != null
-        ? `A boiler service starts from £${SITE.prices.servicingFrom} for our in-depth service. You choose between that and a full strip-down when you book, and see the price before you pay. If anything needs repairing, you get a clear quote before any extra work.`
+        ? `A boiler service starts from £${SITE.prices.servicingFrom} for our in-depth service, or £139 for a full strip-down. You choose when you book. If anything needs repairing, you get a clear quote before any extra work.`
         : "It depends on your boiler. Call or WhatsApp us and we'll give you a price before you book. If anything needs fixing, you'll get a quote before we do any extra work.",
   },
   {
