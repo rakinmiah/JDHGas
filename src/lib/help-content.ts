@@ -363,7 +363,7 @@ export const HELP_PAGES: HelpPage[] = [
       "What Worcester Bosch fault codes EA, E9, C6 and 1017 mean on Greenstar i, CDi, Ri, 4000 and 8000 boilers, how to reset each, and when to call an engineer.",
     eyebrow: "Worcester Bosch help",
     h1: "Worcester Bosch fault codes explained",
-    lead: "Worcester Bosch Greenstar boilers are in homes all over Mid Sussex, and these are the codes we get called about most. A couple you can safely sort yourself in a few minutes, especially in a cold snap. The rest mean the boiler needs a Gas Safe engineer, and resetting it again and again won't change that.",
+    lead: "What the common Worcester Bosch Greenstar fault codes mean, taken from Worcester's own manuals. A couple you can safely sort yourself in a few minutes, especially in a cold snap. The rest mean the boiler needs a Gas Safe engineer, and resetting it again and again won't change that.",
     causes: [
       {
         heading: "Before you do anything",
