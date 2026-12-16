@@ -371,7 +371,7 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         heading: "Reading a Worcester code",
-        body: "It depends on the age of your Greenstar. The Greenstar i and Si show two letters with a three-digit number, such as EA and 227. The CDi shows just two characters, such as EA or C6, with the reset button flashing. The newer Greenstar 4000 and 8000 show the number with a short message. The older Greenstar Ri has no screen at all: the blue mains light flashes when there is a fault.",
+        body: "It depends on the age of your Greenstar. The Greenstar i shows two letters with a three-digit number, such as EA and 227. The CDi shows just two characters, such as EA or C6, with the reset button flashing. The newer Greenstar 4000 and 8000 show the number with a short message. The older Greenstar Ri has no screen at all: the blue mains light flashes when there is a fault.",
       },
       {
         heading: "How to reset a Greenstar",
@@ -387,7 +387,7 @@ export const HELP_PAGES: HelpPage[] = [
       {
         code: "EA / 227",
         meaning: "No flame detected. The boiler tried to light and couldn't sense a flame. Shown as EA on a CDi, EA 227 on a Greenstar i, and 227 on a 4000 or 8000.",
-        advice: "Check your other gas appliances work and any prepayment meter has credit. In frost, check the condensate pipe. Then one reset. If it comes back, it's the ignition or flame sensing parts or the gas valve, which is an engineer job.",
+        advice: "Check your gas is on: your other gas appliances work and any prepayment meter has credit. In frost, check the condensate pipe, and check the flue outlet outside isn't blocked, if it's safe to look. Then one reset. If it comes back, it's the ignition or flame sensing parts or the gas valve, which is an engineer job.",
       },
       {
         code: "E9 / E9 224",
@@ -396,7 +396,7 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         code: "1017 / 2971",
-        meaning: "System pressure too low (Greenstar 4000 and 8000). The 8000 shows LoPr when it drops to 0.2 bar.",
+        meaning: "System pressure too low (Greenstar 4000). A Greenstar 8000 Life shows LoPr instead when the pressure drops to 0.2 bar.",
         advice: "Safe to sort yourself: top the system up to between 1 and 1.5 bar using the filling loop. Our boiler losing pressure guide shows how. If you keep having to top it up, there's a leak to find.",
       },
       {
