@@ -360,7 +360,7 @@ export const HELP_PAGES: HelpPage[] = [
     navTitle: "Worcester Bosch fault codes",
     metaTitle: "Worcester Bosch Fault Codes Explained (EA 227) | JDH Gas",
     metaDescription:
-      "What Worcester Bosch fault codes EA 227, E9 224, 1017 and 228 mean, which you can sort yourself, how to reset a Greenstar, and when to call an engineer.",
+      "What Worcester Bosch fault codes EA, E9, C6 and 1017 mean on Greenstar i, CDi, Ri, 4000 and 8000 boilers, how to reset each, and when to call an engineer.",
     eyebrow: "Worcester Bosch help",
     h1: "Worcester Bosch fault codes explained",
     lead: "Worcester Bosch Greenstar boilers are in homes all over Mid Sussex, and these are the codes we get called about most. A couple you can safely sort yourself in a few minutes, especially in a cold snap. The rest mean the boiler needs a Gas Safe engineer, and resetting it again and again won't change that.",
@@ -371,11 +371,11 @@ export const HELP_PAGES: HelpPage[] = [
       },
       {
         heading: "Reading a Worcester code",
-        body: "Older Greenstar boilers, like the Greenstar i, Si and CDi, show two letters with a three-digit number, such as EA and 227. Newer ones, like the Greenstar 4000 and 8000, show the number with a short message. Both parts matter, so note them both.",
+        body: "It depends on the age of your Greenstar. The Greenstar i and Si show two letters with a three-digit number, such as EA and 227. The CDi shows just two characters, such as EA or C6, with the reset button flashing. The newer Greenstar 4000 and 8000 show the number with a short message. The older Greenstar Ri has no screen at all: the blue mains light flashes when there is a fault.",
       },
       {
         heading: "How to reset a Greenstar",
-        body: "On a Greenstar i, press the reset button once. On a Greenstar 4000, press the arrow keys until Reset shows. On a Greenstar 8000 Life, press both arrow keys together until the fault clears. Give it two or three minutes to restart. One reset is enough: if the code comes back, there's a fault to find.",
+        body: "Greenstar i: press the reset button once. Greenstar CDi: hold the reset button for three seconds (five seconds after thawing a frozen condensate pipe). Greenstar Ri: turn the heating temperature knob anticlockwise to RESET, hold it there for about five seconds, then turn it back to your usual setting. Greenstar 4000: press the arrow keys until Reset shows. Greenstar 8000 Life: press both arrow keys together until the fault clears. Give it two or three minutes to restart. One reset is enough: if the fault comes back, there's something to find.",
       },
       {
         heading: "In freezing weather, check the condensate pipe",
@@ -385,13 +385,13 @@ export const HELP_PAGES: HelpPage[] = [
     checks: [],
     faultCodes: [
       {
-        code: "EA 227",
-        meaning: "No flame signal after ignition. The boiler tried to light and couldn't detect a flame.",
+        code: "EA / 227",
+        meaning: "No flame detected. The boiler tried to light and couldn't sense a flame. Shown as EA on a CDi, EA 227 on a Greenstar i, and 227 on a 4000 or 8000.",
         advice: "Check your other gas appliances work and any prepayment meter has credit. In frost, check the condensate pipe. Then one reset. If it comes back, it's the ignition or flame sensing parts or the gas valve, which is an engineer job.",
       },
       {
-        code: "E9 224",
-        meaning: "An overheat thermostat has tripped, on the flue or the heat exchanger.",
+        code: "E9 / E9 224",
+        meaning: "An overheat safety limit has tripped, on the heating flow, flue or heat exchanger.",
         advice: "Check the pressure gauge reads between 1 and 1.5 bar, then try one reset. If it trips again, the boiler is getting too hot for a reason, and it needs an engineer to find out why.",
       },
       {
@@ -400,9 +400,19 @@ export const HELP_PAGES: HelpPage[] = [
         advice: "Safe to sort yourself: top the system up to between 1 and 1.5 bar using the filling loop. Our boiler losing pressure guide shows how. If you keep having to top it up, there's a leak to find.",
       },
       {
-        code: "228",
-        meaning: "Flame signal without a flame present.",
+        code: "C6",
+        meaning: "Fan speed too low (Greenstar CDi).",
+        advice: "A fan fault inside the boiler. Engineer job.",
+      },
+      {
+        code: "F7 / FA / 228",
+        meaning: "A flame is detected when there shouldn't be one, such as with the boiler switched off.",
         advice: "Straight to an engineer. Don't keep resetting this one.",
+      },
+      {
+        code: "Fd",
+        meaning: "The reset button was pressed by mistake (Greenstar CDi).",
+        advice: "Nothing is wrong. Press reset again as normal and the boiler carries on.",
       },
       {
         code: "306",
@@ -427,7 +437,7 @@ export const HELP_PAGES: HelpPage[] = [
     ],
     stopAndCall: [
       "Any code that comes back after one reset.",
-      "228, 306, or anything to do with the gas valve or flame. These are never DIY.",
+      "F7, FA, 228, 306, or anything to do with the gas valve or flame. These are never DIY.",
       "Pressure you have to keep topping up.",
       "A code you don't see here: message us the code and your boiler's model, and we'll tell you what it means.",
     ],
@@ -451,6 +461,8 @@ export const HELP_PAGES: HelpPage[] = [
       { label: "Worcester Bosch: Greenstar 4000 combi user instructions (2020)", href: "https://www.worcester-bosch.co.uk/support/literature/download/6720891170" },
       { label: "Worcester Bosch: Greenstar i combi user instructions (2015)", href: "https://www.worcester-bosch.co.uk/support/literature/download/release/6720806946/12635" },
       { label: "Worcester Bosch: Greenstar 8000 Life combi user instructions (2021)", href: "https://www.worcester-bosch.co.uk/support/literature/download/release/6720883872/45398" },
+      { label: "Worcester Bosch: Greenstar CDi Classic user instructions (2015)", href: "https://www.worcester-bosch.co.uk/support/literature/download/release/6720815728/12509" },
+      { label: "Worcester Bosch: Greenstar Ri user instructions (2010)", href: "https://worcester-bosch.co.uk/support/literature/download/release/6720644685/12680" },
     ],
   },
   {
