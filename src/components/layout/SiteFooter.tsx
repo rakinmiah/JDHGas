@@ -115,6 +115,19 @@ export function SiteFooter() {
             >
               Check the register <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
             </a>
+            <span aria-hidden>·</span>
+            <span>Checkatrade approved member</span>
+            <a
+              href={SITE.checkatrade}
+              target="_blank"
+              rel="noopener"
+              data-track="checkatrade_click"
+              data-location="footer"
+              aria-label="See our reviews on Checkatrade (opens in a new tab)"
+              className="inline-flex items-center gap-0.5 font-semibold text-white hover:underline hover:underline-offset-4"
+            >
+              See our reviews <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+            </a>
             {SITE.companyNumber && (
               <>
                 <span aria-hidden>·</span>
