@@ -45,6 +45,8 @@ export type HelpPage = {
   faqs: HelpFaq[];
   /** Prefilled WhatsApp message so the enquiry arrives with context. */
   whatsappText: string;
+  /** Where the facts come from (manufacturer manuals). Shown at the foot of the page. */
+  sources?: { label: string; href: string }[];
 };
 
 export const HELP_PAGES: HelpPage[] = [
@@ -352,6 +354,104 @@ export const HELP_PAGES: HelpPage[] = [
       },
     ],
     whatsappText: "Hi JDH Gas, I think my condensate pipe is frozen and the boiler has locked out. ",
+  },
+  {
+    slug: "worcester-bosch-boiler-fault-codes",
+    navTitle: "Worcester Bosch fault codes",
+    metaTitle: "Worcester Bosch Fault Codes Explained (EA 227) | JDH Gas",
+    metaDescription:
+      "What Worcester Bosch fault codes EA 227, E9 224, 1017 and 228 mean, which you can sort yourself, how to reset a Greenstar, and when to call an engineer.",
+    eyebrow: "Worcester Bosch help",
+    h1: "Worcester Bosch fault codes explained",
+    lead: "Worcester Bosch Greenstar boilers are in homes all over Mid Sussex, and these are the codes we get called about most. A couple you can safely sort yourself in a few minutes, especially in a cold snap. The rest mean the boiler needs a Gas Safe engineer, and resetting it again and again won't change that.",
+    causes: [
+      {
+        heading: "Before you do anything",
+        body: "Write down the exact code, try one reset at most, and never take the case off the boiler. Everything behind the case is Gas Safe territory by law. If you ever smell gas, skip everything below and call the National Gas Emergency line on 0800 111 999 first.",
+      },
+      {
+        heading: "Reading a Worcester code",
+        body: "Older Greenstar boilers, like the Greenstar i, Si and CDi, show two letters with a three-digit number, such as EA and 227. Newer ones, like the Greenstar 4000 and 8000, show the number with a short message. Both parts matter, so note them both.",
+      },
+      {
+        heading: "How to reset a Greenstar",
+        body: "On a Greenstar i, press the reset button once. On a Greenstar 4000, press the arrow keys until Reset shows. On a Greenstar 8000 Life, press both arrow keys together until the fault clears. Give it two or three minutes to restart. One reset is enough: if the code comes back, there's a fault to find.",
+      },
+      {
+        heading: "In freezing weather, check the condensate pipe",
+        body: "The thin plastic pipe that runs from the boiler to a drain outside can freeze in a cold snap, and the boiler then locks out, often with EA or 227. Worcester's advice: only thaw it if it's at ground level and easy to reach, never at height. Use a hot water bottle, a heat pack or a cloth soaked in hot (not boiling) water, then reset. Our frozen condensate pipe guide walks you through it.",
+      },
+    ],
+    checks: [],
+    faultCodes: [
+      {
+        code: "EA 227",
+        meaning: "No flame signal after ignition. The boiler tried to light and couldn't detect a flame.",
+        advice: "Check your other gas appliances work and any prepayment meter has credit. In frost, check the condensate pipe. Then one reset. If it comes back, it's the ignition or flame sensing parts or the gas valve, which is an engineer job.",
+      },
+      {
+        code: "E9 224",
+        meaning: "An overheat thermostat has tripped, on the flue or the heat exchanger.",
+        advice: "Check the pressure gauge reads between 1 and 1.5 bar, then try one reset. If it trips again, the boiler is getting too hot for a reason, and it needs an engineer to find out why.",
+      },
+      {
+        code: "1017 / 2971",
+        meaning: "System pressure too low (Greenstar 4000 and 8000). The 8000 shows LoPr when it drops to 0.2 bar.",
+        advice: "Safe to sort yourself: top the system up to between 1 and 1.5 bar using the filling loop. Our boiler losing pressure guide shows how. If you keep having to top it up, there's a leak to find.",
+      },
+      {
+        code: "228",
+        meaning: "Flame signal without a flame present.",
+        advice: "Straight to an engineer. Don't keep resetting this one.",
+      },
+      {
+        code: "306",
+        meaning: "Flame signal after the gas supply has closed.",
+        advice: "A gas valve or flame sensing fault. Turn the boiler off and call a Gas Safe engineer. Never touch the gas valve yourself.",
+      },
+      {
+        code: "214",
+        meaning: "The fan shut down during the safety time.",
+        advice: "A fan or wiring fault inside the boiler. Engineer job.",
+      },
+      {
+        code: "232",
+        meaning: "Boiler locked by an external switching contact.",
+        advice: "Something wired to the boiler, such as a control or safety device, has told it to stop. Check your thermostat and controls are switched on. If they are, it needs an engineer.",
+      },
+      {
+        code: "233",
+        meaning: "Boiler identification module or electronics faulty.",
+        advice: "A fault in the boiler's control electronics. Engineer job.",
+      },
+    ],
+    stopAndCall: [
+      "Any code that comes back after one reset.",
+      "228, 306, or anything to do with the gas valve or flame. These are never DIY.",
+      "Pressure you have to keep topping up.",
+      "A code you don't see here: message us the code and your boiler's model, and we'll tell you what it means.",
+    ],
+    faqs: [
+      {
+        q: "What does EA 227 mean on a Worcester boiler?",
+        a: "The boiler tried to light and couldn't detect a flame. In cold weather a frozen condensate pipe is a common cause, so check that first. Otherwise check your gas supply, reset once, and call an engineer if it comes back.",
+      },
+      {
+        q: "Is it safe to keep resetting a Worcester fault code?",
+        a: "One reset is reasonable. After that you're masking a fault, and some codes can't be cleared by a reset at all. Note the code and get it diagnosed.",
+      },
+      {
+        q: "My Worcester is still under guarantee. Should I call you?",
+        a: "If it's under Worcester's guarantee, a Worcester engineer may be your cheapest route, and we'll tell you so. An annual service, which we do, is usually what keeps that guarantee valid.",
+      },
+    ],
+    whatsappText: "Hi JDH Gas, my Worcester Bosch boiler is showing a fault code. ",
+    sources: [
+      { label: "Worcester Bosch: Greenstar 4000 installation and maintenance instructions (2020)", href: "https://worcester-bosch.co.uk/support/literature/download/6720891162" },
+      { label: "Worcester Bosch: Greenstar 4000 combi user instructions (2020)", href: "https://www.worcester-bosch.co.uk/support/literature/download/6720891170" },
+      { label: "Worcester Bosch: Greenstar i combi user instructions (2015)", href: "https://www.worcester-bosch.co.uk/support/literature/download/release/6720806946/12635" },
+      { label: "Worcester Bosch: Greenstar 8000 Life combi user instructions (2021)", href: "https://www.worcester-bosch.co.uk/support/literature/download/release/6720883872/45398" },
+    ],
   },
   {
     slug: "vaillant-boiler-fault-codes",

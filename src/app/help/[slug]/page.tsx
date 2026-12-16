@@ -185,6 +185,20 @@ export default async function HelpPage({ params }: { params: Promise<{ slug: str
               </li>
             ))}
           </ul>
+          {p.sources && p.sources.length > 0 && (
+            <div className="mt-10 border-t border-border-subtle pt-6">
+              <h2 className="font-display text-base font-semibold">Where these facts come from</h2>
+              <ul className="mt-3 space-y-2 text-sm text-muted">
+                {p.sources.map((src) => (
+                  <li key={src.href}>
+                    <a href={src.href} rel="noopener" className="underline decoration-border-strong underline-offset-4 hover:text-primary">
+                      {src.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </section>
 
