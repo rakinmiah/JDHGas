@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
-import { MobileActionBar } from "@/components/layout/MobileActionBar";
+import { MobileActionBarRated } from "@/components/layout/MobileActionBarRated";
 import { SiteJsonLd } from "@/components/seo/SiteJsonLd";
 import { Analytics } from "@/components/analytics/Analytics";
 import { Clarity } from "@/components/analytics/Clarity";
@@ -82,7 +82,7 @@ export default function RootLayout({
           {children}
         </main>
         <SiteFooter />
-        <MobileActionBar />
+        <MobileActionBarRated />
         <CookieBanner />
       </body>
     </html>

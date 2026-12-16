@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Phone } from "lucide-react";
+import { Phone, Star } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { SITE } from "@/lib/site";
 
@@ -12,8 +12,11 @@ import { SITE } from "@/lib/site";
  * (the booking widget, whose own buttons it would cover) or the very bottom
  * of the page, so it never covers the footer. Fixed + transform, so it adds no layout shift. Clicks are
  * picked up by the site-wide GA4 listener (phone_click / whatsapp_click).
+ *
+ * Shows the live Google rating above the buttons (Jan plan: proof at the point
+ * people decide to tap). Rating and count come from the server via props.
  */
-export function MobileActionBar() {
+export function MobileActionBar({ rating, count }: { rating: string; count: number }) {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
@@ -42,6 +45,16 @@ export function MobileActionBar() {
       }`}
       aria-hidden={!show}
     >
+      <p className="mb-2 flex items-center justify-center gap-1.5 text-[13px] font-semibold text-text">
+        <span className="flex" aria-hidden>
+          {Array.from({ length: 5 }).map((_, i) => (
+            <Star key={i} className="h-3.5 w-3.5 fill-gas-safe text-gas-safe" />
+          ))}
+        </span>
+        <span>
+          {rating} on Google <span className="font-normal text-muted">· {count} reviews</span>
+        </span>
+      </p>
       <div className="flex gap-2.5">
         <Button
           href={SITE.phoneHref}

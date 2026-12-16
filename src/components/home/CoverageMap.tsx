@@ -109,7 +109,10 @@ export function CoverageMap({
     let map: import("leaflet").Map | undefined;
     let cancelled = false;
 
-    (async () => {
+    // Load Leaflet only when the map is about to scroll into view. Loading it on
+    // page open competed with the homepage hero photo for the phone's main
+    // thread (Lighthouse, 16 Dec 2026: ~2 s of render delay on the hero).
+    const start = async () => {
       const L = (await import("leaflet")).default;
       if (cancelled) return;
       leaflet.current = L;
@@ -165,10 +168,27 @@ export function CoverageMap({
       }
       setTimeout(() => map?.invalidateSize(), 200);
       setReady(true);
-    })();
+    };
+
+    let io: IntersectionObserver | undefined;
+    if (typeof IntersectionObserver === "undefined") {
+      void start();
+    } else {
+      io = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            io?.disconnect();
+            void start();
+          }
+        },
+        { rootMargin: "600px 0px" },
+      );
+      io.observe(el);
+    }
 
     return () => {
       cancelled = true;
+      io?.disconnect();
       map?.remove();
       mapRef.current = null;
       markers.current = {};
